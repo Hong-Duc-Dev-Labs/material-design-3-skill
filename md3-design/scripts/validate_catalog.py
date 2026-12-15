@@ -6,7 +6,7 @@ Checks:
 - duplicate or missing IDs
 - alternatives and task-rule component references
 - Compose mapping evidence/sources and version-verification fields
-- internal markdown links under references/
+- internal markdown links under references/ and root package docs (SKILL.md)
 - coverage of every Phase 1 M3 snapshot slug (when the snapshot is present);
   falls back to catalog metadata snapshot.slugs when packaged standalone
 
@@ -506,6 +506,15 @@ def validate_catalog(
     links_checked = 0
     if references_dir.exists() and references_dir.is_dir():
         md_files = sorted(references_dir.rglob("*.md"))
+        # Also validate root package docs such as SKILL.md.
+        package_root = references_dir.parent
+        md_files.extend(
+            sorted(
+                path
+                for path in package_root.glob("*.md")
+                if path not in md_files
+            )
+        )
         for md_file in md_files:
             text = md_file.read_text(encoding="utf-8", errors="replace")
             for match in MD_LINK_RE.finditer(text):
