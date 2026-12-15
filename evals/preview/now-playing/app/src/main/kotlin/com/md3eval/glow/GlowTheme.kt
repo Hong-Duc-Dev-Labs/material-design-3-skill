@@ -6,35 +6,34 @@ import androidx.compose.material3.MotionScheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.graphics.Color
 
 fun glowScheme(trackIndex: Int, darkTheme: Boolean): ColorScheme = when (trackIndex % 4) {
     0 -> if (darkTheme) darkColorScheme(
-        primary = Color(0xFFC8BCFF), onPrimary = Color(0xFF2D1481),
-        primaryContainer = Color(0xFF4430C2), onPrimaryContainer = Color(0xFFE7E0FF),
-        secondary = Color(0xFFFFB59D), onSecondary = Color(0xFF641E06),
-        secondaryContainer = Color(0xFF8C351B), onSecondaryContainer = Color(0xFFFFDBCF),
-        tertiary = Color(0xFFC6E66F), onTertiary = Color(0xFF2B3400),
-        tertiaryContainer = Color(0xFF4C5C00), onTertiaryContainer = Color(0xFFE3FBB0),
-        surface = Color(0xFF151120), onSurface = Color(0xFFECE1EA),
-        surfaceContainerLowest = Color(0xFF0F0C18), surfaceContainerLow = Color(0xFF1D1928),
-        surfaceContainer = Color(0xFF221D2E), surfaceContainerHigh = Color(0xFF2D273A),
-        surfaceContainerHighest = Color(0xFF383144), surfaceVariant = Color(0xFF4B4457),
-        onSurfaceVariant = Color(0xFFD0C4D4), outline = Color(0xFF9A8D9F), outlineVariant = Color(0xFF4B4457),
-        inverseSurface = Color(0xFFF2E9F4), inverseOnSurface = Color(0xFF2B2237), inversePrimary = Color(0xFF4F2FD1),
+        primary = Color(0xFFC6BFFF), onPrimary = Color(0xFF2B197C),
+        primaryContainer = Color(0xFF423596), onPrimaryContainer = Color(0xFFE6DEFF),
+        secondary = Color(0xFFC9C3DC), onSecondary = Color(0xFF312E41),
+        secondaryContainer = Color(0xFF484459), onSecondaryContainer = Color(0xFFE6DFF9),
+        tertiary = Color(0xFFFFB1C8), onTertiary = Color(0xFF501D33),
+        tertiaryContainer = Color(0xFF6B334A), onTertiaryContainer = Color(0xFFFFD9E4),
+        surface = Color(0xFF141318), onSurface = Color(0xFFE6E1E9),
+        surfaceContainerLowest = Color(0xFF0F0E13), surfaceContainerLow = Color(0xFF1C1B20),
+        surfaceContainer = Color(0xFF201F25), surfaceContainerHigh = Color(0xFF2B2930),
+        surfaceContainerHighest = Color(0xFF36343B), surfaceVariant = Color(0xFF48454F),
+        onSurfaceVariant = Color(0xFFCAC5D3), outline = Color(0xFF948F9D), outlineVariant = Color(0xFF48454F),
     ) else lightColorScheme(
-        primary = Color(0xFF3A22B8), onPrimary = Color(0xFFFFFFFF),
-        primaryContainer = Color(0xFFE2D9FF), onPrimaryContainer = Color(0xFF18005E),
-        secondary = Color(0xFFB4411F), onSecondary = Color(0xFFFFFFFF),
-        secondaryContainer = Color(0xFFFFD8C9), onSecondaryContainer = Color(0xFF3C0A00),
-        tertiary = Color(0xFF4F6100), onTertiary = Color(0xFFFFFFFF),
-        tertiaryContainer = Color(0xFFDDF36A), onTertiaryContainer = Color(0xFF1A2100),
-        surface = Color(0xFFFBF4E8), onSurface = Color(0xFF1A1430),
-        surfaceContainerLowest = Color(0xFFFFFBF4), surfaceContainerLow = Color(0xFFF5EBDD),
-        surfaceContainer = Color(0xFFEFE3D1), surfaceContainerHigh = Color(0xFFE8DAC6),
-        surfaceContainerHighest = Color(0xFFE1D0BA), surfaceVariant = Color(0xFFEDE0CF),
-        onSurfaceVariant = Color(0xFF54495E), outline = Color(0xFF887B91), outlineVariant = Color(0xFFD8C9C0),
-        inverseSurface = Color(0xFF241B3D), inverseOnSurface = Color(0xFFF7EFE6), inversePrimary = Color(0xFFC8BCFF),
+        primary = Color(0xFF5542BE), onPrimary = Color(0xFFFFFFFF),
+        primaryContainer = Color(0xFFE6DEFF), onPrimaryContainer = Color(0xFF302079),
+        secondary = Color(0xFF605C72), onSecondary = Color(0xFFFFFFFF),
+        secondaryContainer = Color(0xFFE6DFF9), onSecondaryContainer = Color(0xFF302D41),
+        tertiary = Color(0xFF894B62), onTertiary = Color(0xFFFFFFFF),
+        tertiaryContainer = Color(0xFFFFD9E4), onTertiaryContainer = Color(0xFF6B334A),
+        surface = Color(0xFFFCF8FF), onSurface = Color(0xFF1C1B20),
+        surfaceContainerLowest = Color(0xFFFFFFFF), surfaceContainerLow = Color(0xFFF6F2FB),
+        surfaceContainer = Color(0xFFF0ECF5), surfaceContainerHigh = Color(0xFFEAE6F0),
+        surfaceContainerHighest = Color(0xFFE5E1EA), surfaceVariant = Color(0xFFE6E0EC),
+        onSurfaceVariant = Color(0xFF48454F), outline = Color(0xFF797582), outlineVariant = Color(0xFFCAC5D3),
     )
     1 -> if (darkTheme) darkColorScheme(
         primary = Color(0xFFFFB870), onPrimary = Color(0xFF4C2700),
@@ -116,7 +115,7 @@ fun glowScheme(trackIndex: Int, darkTheme: Boolean): ColorScheme = when (trackIn
 @Composable
 fun GlowTheme(trackIndex: Int, darkTheme: Boolean, content: @Composable () -> Unit) {
     MaterialExpressiveTheme(
-        colorScheme = glowScheme(trackIndex, darkTheme),
+        colorScheme = remember(trackIndex, darkTheme) { glowScheme(trackIndex, darkTheme) },
         motionScheme = MotionScheme.expressive(),
         content = content,
     )

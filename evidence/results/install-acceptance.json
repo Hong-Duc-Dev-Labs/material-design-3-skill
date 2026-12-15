@@ -1,9 +1,9 @@
 {
   "zip": "D:/Material Design 3 Skill/evidence/results/dist/md3-design.zip",
-  "zip_sha256": "eeee85fb2f41c89f63f682a022cf57826c0015daed1068cb940492fe3ca21889",
+  "zip_sha256": "a3ab853ea1b5ab9344b8b4a13b5cf94929dd57999c7b987b509f9b06b79d8ec0",
   "archive_members": 64,
   "reference_files": 64,
-  "reference_tree_sha256": "a257b4684a40d0fcc90af2e7f73a8c89225d601177329d0597bc8b425a3f32e2",
+  "reference_tree_sha256": "bf665b37c419037cff6b7700ebde9131aeb7b9c7df05c9032d3b35401e9c2938",
   "checks": [
     {
       "check": "archive has no excluded/secret members",
