@@ -6,7 +6,7 @@ Default role: grouped preferences, forms, toggles, and a prominent primary Save 
 
 - **Hierarchy:** account/profile summary row → grouped sections (Account, Appearance, Notifications, Data & privacy, About) with section headers → primary Save action with a trailing menu.
 - **Interaction:** inline rows with leading icon/title/supporting text and trailing controls; profile edits open a `dialogs` or `bottom-sheets` with `text-fields`; theme/font options use inline `radio-button` or `button-groups` (baseline `segmented-buttons`) or an appearance picker sheet; destructive Clear cache opens a confirmation `dialogs`; Save uses the dual branch:
-  - `expressive_supported`: `split-button` (`SplitButton`) with primary Save + attached menu trigger.
+  - `expressive_supported`: `split-button` (`SplitButtonLayout` + `SplitButtonDefaults.LeadingButton/TrailingButton`) with primary Save + attached menu trigger.
   - `baseline_only`: `buttons` + `menus` (`Button` + `DropdownMenu`) — never collapse both branches into this fallback.
 - **Compact:** sections scroll vertically with clear spacing/`divider`; Save is visibly the most prominent action (pinned bottom or top of the actions group) and does not cover the last row; switches wrap labels without clipping.
 - **Wide (1280×800):** `navigation-rail` with section navigation + detail pane constrained to a reading width (≈≤720dp); do not let switch rows span all 1280dp.
@@ -26,7 +26,7 @@ Default role: grouped preferences, forms, toggles, and a prominent primary Save 
 
 - **Switches:** `switch` (`Switch`) for independent toggles on **all tiers**; never flag or migrate it to a button. Expose checked state and label semantics.
 - **Single-choice options:** `button-groups` on Expressive vs `segmented-buttons` on baseline; `radio-button` lists are valid on all tiers; `chips` can show compact options if labels fit.
-- **Save with options:** dual branch is mandatory — `split-button` on `expressive_supported`, `buttons` + `menus` on `baseline_only`; on `unknown`, inspect first and use the temporary fallback without claiming Expressive support.
+- **Save with options:** `expressive_supported` (Material3 1.5.0+ stable) → `split-button` via `SplitButtonLayout` + `SplitButtonDefaults.LeadingButton/TrailingButton`; never emit the alpha-only top-level `SplitButton`. `baseline_only` → `buttons` + `menus` (`Button` + `DropdownMenu`). On `unknown`, inspect first and use the temporary fallback without claiming Expressive support.
 - **Forms:** `text-fields` with labels, validation errors tied to fields, and Save/Cancel; profile dialog/sheet traps focus and dismisses correctly.
 - **Destructive actions:** Clear cache uses `dialogs` confirmation and a distinct non-color cue; show result via `snackbar` and updated value.
 - **Grouping:** use `lists`, section headers, `divider`, and surface roles; do not wrap every row in an identical card.

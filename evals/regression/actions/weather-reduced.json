@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"assert": {"text": "24°C"}},
+    {"tap": {"text": "Da Nang"}},
+    {"assert": {"text": "29°C"}},
+    {"tap": {"text": "Refresh"}},
+    {"assert": {"text": "Updated just now"}}
+  ]
+}

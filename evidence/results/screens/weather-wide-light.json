@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-15T06:44:20.799747+00:00",
+  "slug": "weather",
+  "variant": "wide-light",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/weather/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "f96e4d76d9e779f7da313f97bff1fcd94f664e4b62892a940132b65ff7b5b82a",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/weather",
+  "source_tree_sha256": "84f37744b26eeb951ee62d6a2bc0025d1e1323adf577d962722cfb8341d0c198",
+  "package": "com.md3eval.skyline",
+  "activity": "com.md3eval.skyline.MainActivity",
+  "screenshot": "weather-wide-light.png",
+  "screenshot_sha256": "f4411fae967066f44722eb5b6055fa73a34903ee2ecad919be917fa40c01c3db",
+  "ui_hierarchy_dumped": true,
+  "start_output": "Stopping: com.md3eval.skyline\r\nStarting: Intent { cmp=com.md3eval.skyline/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.md3eval.skyline/.MainActivity\r\nTotalTime: 6528\r\nWaitTime: 6563\r\nComplete\r\n",
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "wm_density": "Physical density: 320",
+    "night_mode": "no",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

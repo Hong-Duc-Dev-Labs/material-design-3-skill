@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-15T06:42:29.012112+00:00",
+  "slug": "music-player",
+  "variant": "wide-light",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/music-player/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "202f94d36885748532b5c2ff0994db78fc57ea30933f709d6672f39f5004b129",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/music-player",
+  "source_tree_sha256": "ef8c24dc922b76b7014656ea6db187d3fa31e5e236f8a82233f5c4e5d6809ed5",
+  "package": "com.md3eval.pulse",
+  "activity": "com.md3eval.pulse.MainActivity",
+  "screenshot": "music-player-wide-light.png",
+  "screenshot_sha256": "363d97edacb5b4160b1b474f49b5aa10efcd9f383e8c701952019c1d909313da",
+  "ui_hierarchy_dumped": true,
+  "start_output": "Stopping: com.md3eval.pulse\r\nStarting: Intent { cmp=com.md3eval.pulse/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.md3eval.pulse/.MainActivity\r\nTotalTime: 13263\r\nWaitTime: 13279\r\nComplete\r\n",
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "wm_density": "Physical density: 320",
+    "night_mode": "no",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

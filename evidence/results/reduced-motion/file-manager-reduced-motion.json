@@ -1,0 +1,94 @@
+{
+  "recorded_at": "2026-12-15T07:34:34.782128+00:00",
+  "slug": "file-manager",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/file-manager-reduced.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/file-manager/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "c0c48bcfad3e4ef12c5d2cc205fcf1b9b9dab8a21eb795d07420d8a88abb645f",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/file-manager",
+  "source_tree_sha256": "70e81de777ea925a34f5879c17007dffc1b51c357ab50e7947a91791897ec5d3",
+  "package": "com.md3eval.localfiles",
+  "recording": "",
+  "recording_sha256": "",
+  "duration_seconds": 14,
+  "animator_duration_scale": "0",
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "7 items"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "7 items",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[552,374][1888,414]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Select notes.txt"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2104,
+        1264
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "1 selected"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "1 selected",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[120,84][2440,140]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Clear selection"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        56,
+        112
+      ]
+    },
+    {
+      "step": {
+        "assertGone": {
+          "text": "1 selected"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "0"
+  }
+}

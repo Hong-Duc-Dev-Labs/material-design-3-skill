@@ -1,0 +1,12 @@
+{
+  "skill": "md3-design",
+  "version": "1.0.0",
+  "computed_at": "2026-12-15",
+  "tree_sha256": "6ec3ace8de5712a681817d73648b57d202e28e59be7723f49254af178e9c213a",
+  "file_count": 65,
+  "skill_md_lines": 131,
+  "reference_markdown_files": 34,
+  "scripts": 6,
+  "test_files": 6,
+  "note": "Final skill snapshot after ak-xia review, follow-up completion (LICENSE, 0-cruft lint, blinded routing trace), Codex gpt-6.3-astra review fixes, and self-hosted README preview images from evals/preview/now-playing."
+}

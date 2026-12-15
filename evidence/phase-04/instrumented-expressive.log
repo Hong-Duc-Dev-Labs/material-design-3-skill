@@ -1,0 +1,90 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preExpressiveDebugBuild UP-TO-DATE
+> Task :app:generateExpressiveDebugBuildConfig UP-TO-DATE
+> Task :app:generateExpressiveDebugResources UP-TO-DATE
+> Task :app:packageExpressiveDebugResources UP-TO-DATE
+> Task :app:processExpressiveDebugNavigationResources UP-TO-DATE
+> Task :app:parseExpressiveDebugLocalResources UP-TO-DATE
+> Task :app:generateExpressiveDebugRFile UP-TO-DATE
+> Task :app:compileExpressiveDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileExpressiveDebug UP-TO-DATE
+> Task :app:compileExpressiveDebugJavaWithJavac UP-TO-DATE
+> Task :app:checkExpressiveDebugAarMetadata UP-TO-DATE
+> Task :app:mapExpressiveDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileExpressiveDebugNavigationResources UP-TO-DATE
+> Task :app:mergeExpressiveDebugResources UP-TO-DATE
+> Task :app:createExpressiveDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksExpressiveDebug UP-TO-DATE
+> Task :app:processExpressiveDebugMainManifest UP-TO-DATE
+> Task :app:processExpressiveDebugManifest UP-TO-DATE
+> Task :app:processExpressiveDebugManifestForPackage UP-TO-DATE
+> Task :app:processExpressiveDebugResources UP-TO-DATE
+> Task :app:bundleExpressiveDebugClassesToCompileJar UP-TO-DATE
+> Task :app:preExpressiveDebugAndroidTestBuild SKIPPED
+> Task :app:processExpressiveDebugAndroidTestManifest UP-TO-DATE
+> Task :app:generateExpressiveDebugAndroidTestBuildConfig UP-TO-DATE
+> Task :app:generateExpressiveDebugAndroidTestResources UP-TO-DATE
+> Task :app:packageExpressiveDebugAndroidTestResources UP-TO-DATE
+> Task :app:processExpressiveDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:parseExpressiveDebugAndroidTestLocalResources UP-TO-DATE
+> Task :app:generateExpressiveDebugAndroidTestRFile UP-TO-DATE
+> Task :app:compileExpressiveDebugAndroidTestKotlin UP-TO-DATE
+> Task :app:javaPreCompileExpressiveDebugAndroidTest UP-TO-DATE
+> Task :app:compileExpressiveDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:generateExpressiveDebugAssets UP-TO-DATE
+> Task :app:mergeExpressiveDebugAssets UP-TO-DATE
+> Task :app:compressExpressiveDebugAssets UP-TO-DATE
+> Task :app:desugarExpressiveDebugFileDependencies UP-TO-DATE
+> Task :app:dexBuilderExpressiveDebug UP-TO-DATE
+> Task :app:mergeExpressiveDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processExpressiveDebugJavaRes UP-TO-DATE
+> Task :app:mergeExpressiveDebugJavaResource UP-TO-DATE
+> Task :app:checkExpressiveDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexExpressiveDebug UP-TO-DATE
+> Task :app:mergeLibDexExpressiveDebug UP-TO-DATE
+> Task :app:mergeProjectDexExpressiveDebug UP-TO-DATE
+> Task :app:mergeExpressiveDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeExpressiveDebugNativeLibs UP-TO-DATE
+> Task :app:stripExpressiveDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningExpressiveDebug UP-TO-DATE
+> Task :app:writeExpressiveDebugAppMetadata UP-TO-DATE
+> Task :app:writeExpressiveDebugSigningConfigVersions UP-TO-DATE
+> Task :app:packageExpressiveDebug UP-TO-DATE
+> Task :app:createExpressiveDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:generateExpressiveDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeExpressiveDebugAndroidTestAssets UP-TO-DATE
+> Task :app:compressExpressiveDebugAndroidTestAssets UP-TO-DATE
+> Task :app:desugarExpressiveDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:checkExpressiveDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:mapExpressiveDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:compileExpressiveDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:mergeExpressiveDebugAndroidTestResources UP-TO-DATE
+> Task :app:processExpressiveDebugAndroidTestResources UP-TO-DATE
+> Task :app:dexBuilderExpressiveDebugAndroidTest UP-TO-DATE
+> Task :app:mergeExpressiveDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:processExpressiveDebugAndroidTestJavaRes UP-TO-DATE
+> Task :app:mergeExpressiveDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:checkExpressiveDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexExpressiveDebugAndroidTest UP-TO-DATE
+> Task :app:mergeLibDexExpressiveDebugAndroidTest UP-TO-DATE
+> Task :app:mergeProjectDexExpressiveDebugAndroidTest UP-TO-DATE
+> Task :app:mergeExpressiveDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:mergeExpressiveDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripExpressiveDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningExpressiveDebugAndroidTest UP-TO-DATE
+> Task :app:writeExpressiveDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :app:packageExpressiveDebugAndroidTest UP-TO-DATE
+> Task :app:createExpressiveDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+Starting 8 tests on wp_pixel_7_pro(AVD) - 15
+wp_pixel_7_pro(AVD) - 15 Tests 0/8 completed. (0 skipped) (0 failed)
+wp_pixel_7_pro(AVD) - 15 Tests 2/8 completed. (0 skipped) (0 failed)
+> Task :app:connectedExpressiveDebugAndroidTest
+
+wp_pixel_7_pro(AVD) - 15 Tests 4/8 completed. (0 skipped) (0 failed)
+wp_pixel_7_pro(AVD) - 15 Tests 6/8 completed. (0 skipped) (0 failed)
+wp_pixel_7_pro(AVD) - 15 Tests 7/8 completed. (0 skipped) (0 failed)
+Finished 8 tests on wp_pixel_7_pro(AVD) - 15
+
+BUILD SUCCESSFUL in 59s
+71 actionable tasks: 1 executed, 70 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.1/userguide/configuration_cache_enabling.html

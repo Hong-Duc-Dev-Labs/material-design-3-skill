@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"assert": {"text": "Midnight Drive"}},
+    {"tap": {"desc": "Play"}},
+    {"assert": {"text": "Playing"}},
+    {"tap": {"desc": "Pause"}},
+    {"assert": {"text": "Paused"}}
+  ]
+}

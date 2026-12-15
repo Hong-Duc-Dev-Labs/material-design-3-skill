@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-15T06:43:18.359399+00:00",
+  "slug": "clock-timer",
+  "variant": "wide-light",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/clock-timer/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "b6e70bf3e8b0e04b8c43c793519de7db55c864dcfa3b49414cc03141d98874c7",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/clock-timer",
+  "source_tree_sha256": "07c0825b3db2f0c9b1053fc728b0adb2df79aa43011ed2d4cb6a96ccd915b099",
+  "package": "com.md3eval.tempo",
+  "activity": "com.md3eval.tempo.MainActivity",
+  "screenshot": "clock-timer-wide-light.png",
+  "screenshot_sha256": "cfa1efa9e4594b07686439d89e399b2cdaa8065c73a91fc4784dfbb19c1e2fa8",
+  "ui_hierarchy_dumped": true,
+  "start_output": "Stopping: com.md3eval.tempo\r\nStarting: Intent { cmp=com.md3eval.tempo/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.md3eval.tempo/.MainActivity\r\nTotalTime: 12140\r\nWaitTime: 12207\r\nComplete\r\n",
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "wm_density": "Physical density: 320",
+    "night_mode": "no",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

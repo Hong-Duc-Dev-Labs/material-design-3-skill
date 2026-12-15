@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-15T09:43:52.424382+00:00",
+  "slug": "preview-now-playing",
+  "variant": "compact-dark-large-font",
+  "apk": "D:/Material Design 3 Skill/evals/preview/now-playing/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "66ec373029207c9ccc354fe961d8333214b597dcf5151762f52b6d041f2d9603",
+  "source_dir": "D:/Material Design 3 Skill/evals/preview/now-playing",
+  "source_tree_sha256": "f8a59ab8b907858b7e772aa3f1fb3c2b43c7fcd0527d03067443f5b928782856",
+  "package": "com.md3eval.glow",
+  "activity": "com.md3eval.glow.MainActivity",
+  "screenshot": "preview-now-playing-compact-dark-large-font.png",
+  "screenshot_sha256": "f9fc0f1c322190bc83932328de7aeb2175fb344dd7529955634c368972bcc4a9",
+  "ui_hierarchy_dumped": true,
+  "start_output": "Stopping: com.md3eval.glow\r\nStarting: Intent { cmp=com.md3eval.glow/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.md3eval.glow/.MainActivity\r\nTotalTime: 5569\r\nWaitTime: 5572\r\nComplete\r\n",
+  "device": {
+    "serial": "emulator-5554",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 1440x3120",
+    "wm_density": "Physical density: 560",
+    "night_mode": "yes",
+    "font_scale": "2.0",
+    "animator_duration_scale": "null"
+  }
+}

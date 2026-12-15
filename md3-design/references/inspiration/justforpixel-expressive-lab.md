@@ -31,7 +31,7 @@ Build context: Kotlin 2.2.10, Compose BOM `2026.02.01`, `material3 1.5.0-alpha22
 ## Limitations and cautions
 
 - Component playground, not product flows; no adaptive/wide-window layout found; no reduced-motion handling found; only default example tests.
-- Pinned to an alpha Material3; APIs moved in stable 1.5.0 (e.g. SplitButton, ButtonGroup, LoadingIndicator gradients).
+- Pinned to an alpha Material3; APIs moved before stable 1.5.0 (e.g. top-level SplitButton removed, LoadingIndicator gradients still experimental).
 - Custom springs bypass M3 Expressive spring tokens unless intentionally customized.
 
 ## Takeaway for the skill

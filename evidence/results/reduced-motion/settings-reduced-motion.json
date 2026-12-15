@@ -1,0 +1,104 @@
+{
+  "recorded_at": "2026-12-15T08:47:56.851029+00:00",
+  "slug": "settings",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/settings-reduced.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/settings/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "54e1a93063089823ff42c551f320611ac1ca390be4f56406404bc2cf9b311fb9",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/settings",
+  "source_tree_sha256": "81d2c3b026c1ec5ed1d80bc8b071999cb9773642572ad41a0be1921203ccc739",
+  "package": "com.md3eval.studio",
+  "recording": "",
+  "recording_sha256": "",
+  "duration_seconds": 14,
+  "animator_duration_scale": "0",
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "Studio Settings"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Studio Settings",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[672,80][968,136]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Save"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1232,
+        1464
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Settings saved"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Settings saved",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[688,1298][877,1338]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "More save options"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1342,
+        1464
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Save as copy"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Save as copy",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1193,1212][1361,1252]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "0"
+  }
+}

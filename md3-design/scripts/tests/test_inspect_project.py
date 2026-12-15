@@ -63,6 +63,40 @@ class InspectProjectTests(unittest.TestCase):
         self.assertFalse(result["mutates_project"])
         self.assertEqual(before, tree_hash(project))
 
+    def test_prerelease_150_is_unknown_not_expressive_supported(self):
+        for suffix in ("alpha26", "beta01", "rc01"):
+            with self.subTest(suffix=suffix):
+                project = self._project(
+                    f"prerelease-{suffix}",
+                    {
+                        "app/build.gradle.kts": (
+                            "dependencies {\n"
+                            f"    implementation(\"androidx.compose.material3:material3:1.5.0-{suffix}\")\n"
+                            "}\n"
+                        )
+                    },
+                )
+                result = inspect_project.inspect_project(project)
+                self.assertEqual(result["capability_tier"], "unknown")
+                self.assertFalse(result["expressive_supported"])
+                self.assertTrue(any("pre-release" in warning for warning in result["warnings"]))
+
+    def test_stable_boundaries(self):
+        for version, expected in (("1.4.9", "baseline_only"), ("1.5.0", "expressive_supported"), ("1.6.0", "expressive_supported")):
+            with self.subTest(version=version):
+                project = self._project(
+                    f"boundary-{version}",
+                    {
+                        "app/build.gradle.kts": (
+                            "dependencies {\n"
+                            f"    implementation(\"androidx.compose.material3:material3:{version}\")\n"
+                            "}\n"
+                        )
+                    },
+                )
+                result = inspect_project.inspect_project(project)
+                self.assertEqual(result["capability_tier"], expected)
+
     def test_detects_baseline_131(self):
         project = self._project(
             "baseline",

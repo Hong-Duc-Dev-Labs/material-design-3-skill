@@ -5,10 +5,11 @@ Sources (read 2026-12-15):
 - https://m3.material.io/styles/spacing/tokens
 - https://m3.material.io/foundations/layout/understanding-layout/overview (layout overview)
 - https://m3.material.io/foundations/layout/grids-spacing/density (48dp target note)
+- https://m3.material.io/blog/whats-new-at-io26 (I/O 2026 8dp spacing system / spacing tokens)
 
 ## Decisions
 
-1. **Base scale is 8dp:** `space100 = 8dp`. Prefer multiples of 8dp for layout spacing (`8, 16, 24, 32, 40, 48, 64, 96dp`) and section/page rhythm.
+1. **Base scale is 8dp:** `space100 = 8dp`. Prefer multiples of 8dp for layout spacing (`8, 16, 24, 32, 40, 48, 64, 96dp`) and section/page rhythm. M3's I/O 2026 spacing system exposes spacing tokens for margins, padding, and gaps so values can adapt to device type and density; when the project has spacing tokens, use them instead of scattered fixed `dp` values, and keep the 8dp rhythm otherwise.
 2. **Nested units:** M3 also defines smaller values used by components/layouts: `2dp, 4dp, 6dp, 10dp`. Use them only for tight component internals (icon-label gaps, connected groups, slider/badge spacing), not general page spacing.
 3. **Three categories:**
    - **Padding:** space inside a container/component (leading, trailing, top, bottom).

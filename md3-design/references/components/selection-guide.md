@@ -6,7 +6,7 @@ Use this guide to load **only 3–5 relevant components**. Do not read the entir
 
 1. **Check the project tier first** (one command, read-only):
    `python scripts/inspect_project.py /path/to/android-project`
-   - `expressive_supported` → Material3 `1.5.0+` stable. Expressive branch is available.
+   - `expressive_supported` → Material3 `1.5.0+` stable (pairs with Compose UI/foundation 1.12.0). Expressive branch is available; use stable API names (`SplitButtonLayout`, not the alpha-only top-level `SplitButton`).
    - `baseline_only` → Material3 `< 1.5.0`. Use baseline components and fallbacks.
    - `unknown` → run `dependencyInsight` first; do **not** assume Expressive APIs exist.
 2. **Pick the task row** in the tables below.
@@ -64,7 +64,7 @@ Use this guide to load **only 3–5 relevant components**. Do not read the entir
 | Switch views inside a screen | `tabs` | Primary/secondary tabs |
 | Actions docked to an edge | `toolbar-docked` / `bottom-app-bar` | Expressive vs baseline |
 | Floating actions with optional FAB | `toolbar-floating` | Expressive only |
-| Bottom actions on baseline | `bottom-app-bar` | No longer recommended in Expressive |
+| Bottom actions on baseline | `bottom-app-bar` | Not recommended in Expressive |
 
 ### Selection
 
@@ -89,10 +89,11 @@ Use this guide to load **only 3–5 relevant components**. Do not read the entir
 
 ### Save with options (dual branch)
 
-- **`expressive_supported` (Material3 1.5.0+)**: select `split-button` → `SplitButton`.
+- **`expressive_supported` (Material3 1.5.0+ stable)**: select `split-button` → `SplitButtonLayout` + `SplitButtonDefaults.LeadingButton/TrailingButton` (stable, no opt-in; `assets/component-examples/SaveWithOptionsExpressive.kt`).
+- **Alpha-only trap**: top-level `SplitButton(...)` existed only in `1.5.0-alpha26` and was removed before stable; do not emit it or pin the alpha for it. `audit_components.py` flags it.
 - **`baseline_only` (Material3 < 1.5.0)**: select `buttons` + `menus` → `Button` + `DropdownMenu`.
-- **`unknown`**: run `inspect_project.py`; do not write `SplitButton` and do not claim the project is expressive until `1.5.0` is confirmed.
-- **Never** collapse both branches to the fallback. The catalog task rule `save-with-options` and the lookup script return distinct branches; tests assert this.
+- **`unknown`**: run `inspect_project.py`; do not write `SplitButtonLayout` and do not claim the project is expressive until `1.5.0` is confirmed.
+- **Never** collapse both branches silently. The catalog task rule `save-with-options` and the lookup script return distinct branches; tests assert this.
 
 ### Toggle notifications
 
@@ -113,7 +114,7 @@ Use this guide to load **only 3–5 relevant components**. Do not read the entir
 
 | Capability tier | What is available | Source of truth |
 |---|---|---|
-| `expressive_supported` | Material3 `1.5.0+` stable Expressive components and `MaterialTheme.motionScheme` | [api-compatibility.md](../platforms/api-compatibility.md) |
+| `expressive_supported` | Material3 `1.5.0+` stable Expressive components (`SplitButtonLayout`, ButtonGroup, FloatingToolbar, wavy progress, expressive search) and `MaterialTheme.motionScheme` | [api-compatibility.md](../platforms/api-compatibility.md), [android-compose.md](../platforms/android-compose.md) |
 | `baseline_only` | Classic Material3 components; explicit `spring(dampingRatio, stiffness)` fallbacks | [api-compatibility.md](../platforms/api-compatibility.md) |
 | `unknown` | Nothing assumed; run `dependencyInsight` on a trusted project | [inspect_project.py](../../scripts/inspect_project.py) |
 

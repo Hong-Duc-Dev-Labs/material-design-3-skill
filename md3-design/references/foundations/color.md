@@ -20,7 +20,7 @@ Sources (read 2026-12-15):
 6. **Dynamic color:**
    - Baseline static scheme (`lightColorScheme()`/`darkColorScheme()`) is the default; dynamic color is optional personalization.
    - **User-generated** (wallpaper) is best for personalization and showcasing Material features.
-   - **Content-based** (album art, book cover) fits media/content apps, best for contained elements adjacent to the source image (e.g. now-playing hero), not necessarily the whole app chrome.
+   - **Content-based** (album art, book cover) fits media/content apps, best for contained elements adjacent to the source image (e.g. now-playing hero), not necessarily the whole app chrome. Practical workflow (verified pattern from bunpod, ideas only): downscale the artwork (~112px), extract a seed with material-color-utilities quantization/score (`QuantizerCelebi` + `Score`, or Android Palette), derive a content-variant scheme from that seed (`SchemeContent` / `ColorScheme.fromSeed(seed, brightness, dynamicSchemeVariant = content)`), and cache the seed per item. Show a neutral/monochrome fallback while extraction is pending or fails. Tint only the content-adjacent hero/dock; animate a scheme change with an **effects** spec (`snap()` under reduced motion); verify text/icon contrast in light, dark, and dynamic OFF.
    - Multiple sources are possible but require more design control.
    - Android: dynamic schemes require API 31+ (`Build.VERSION_CODES.S`): `dynamicLightColorScheme(context)` / `dynamicDarkColorScheme(context)`.
 7. **Fallback below API 31 or dynamic OFF:** use a static baseline scheme with a chosen seed color (`lightColorScheme(primary = ...)` / `darkColorScheme(...)`), keeping the same role semantics. Never crash or fall back to unstyled defaults.

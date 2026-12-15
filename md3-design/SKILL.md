@@ -1,6 +1,14 @@
 ---
 name: md3-design
-description: Design, redesign, audit, or fix Material 3 (M3 Expressive) Android Jetpack Compose UI. Use for new screens/apps, UI redesigns, component or UI audits, targeted small fixes such as a Switch or row control, and explicitly requested Essentials-style utility UIs. Routes to minimal references per task for English and Vietnamese prompts.
+description: Design, redesign, audit, or fix Material 3 (M3 Expressive) Android Jetpack Compose UI. Use for new screens/apps, UI redesigns, component or UI audits, targeted small fixes such as a Switch or row control, and explicitly requested Essentials-style utility UIs. Routes to minimal references per task for English and Vietnamese prompts. Not for Flutter, web, iOS, or Material Views/XML UI.
+when_to_use: "Use when designing, redesigning, auditing, or fixing Material 3 / M3 Expressive Android Jetpack Compose UI, including single-component fixes and explicitly requested Essentials-style patterns."
+category: design
+keywords: [material-3, m3-expressive, jetpack-compose, android, ui-design, ui-audit]
+argument-hint: "<new-screen|redesign|audit|fix> [brief, path, or component]"
+compatibility: "Target apps: Android Jetpack Compose Material3 1.3+ (baseline) or 1.5+ (Expressive). Scripts: Python 3.9+ standard library on Windows, macOS, Linux."
+license: MIT
+metadata:
+  version: "1.0.0"
 ---
 
 # MD3 Design (Material 3 + M3 Expressive)
@@ -17,13 +25,15 @@ Design task-appropriate Material 3 UI for Android Jetpack Compose. Select compon
 6. **Text-verifiable checks.** State changes, labels, semantics, and layout constraints must be checkable from build logs, UI tests, accessibility dumps, and measurements — not only screenshots.
 7. **Answer in the user's language.** Prompts may be English or Vietnamese; match intent, not exact keywords.
 
+Run the steps in order; each step uses the output of the previous one.
+
 ## Step 1 — Route the request
 
 | Request type | Typical signals | Load ONLY these | Scripts to run |
 |---|---|---|---|
 | New screen / app | "new screen", "design an app", "build a screen" | [creativity/README.md](references/creativity/README.md), [design-workflow.md](references/creativity/design-workflow.md), [expressive-levels.md](references/creativity/expressive-levels.md), **one** file from [patterns/README.md](references/patterns/README.md), [selection-guide.md](references/components/selection-guide.md) | `inspect_project.py`, `lookup_component.py` |
 | Redesign | "redesign", "revamp", "modernize" | [design-workflow.md](references/creativity/design-workflow.md), [expressive-levels.md](references/creativity/expressive-levels.md), one matching pattern file, [selection-guide.md](references/components/selection-guide.md), [api-compatibility.md](references/platforms/api-compatibility.md) | `inspect_project.py`, `audit_components.py`, `lookup_component.py` |
-| UI / component audit | "audit", "review M3", "check components" | [selection-guide.md](references/components/selection-guide.md), [api-compatibility.md](references/platforms/api-compatibility.md), one foundation file if a specific topic is questioned | `inspect_project.py`, `audit_components.py` |
+| UI / component audit | "audit", "review M3", "check components" | [selection-guide.md](references/components/selection-guide.md), [api-compatibility.md](references/platforms/api-compatibility.md), [rubric.md](references/evaluation/rubric.md), one foundation file if a specific topic is questioned | `inspect_project.py`, `audit_components.py` |
 | Small component fix | one named control/row, e.g. "fix the Switch" | [selection-guide.md](references/components/selection-guide.md) row for that control; [api-compatibility.md](references/platforms/api-compatibility.md) only if version-branching; lookup the one component | `inspect_project.py` only when tier matters, `lookup_component.py` |
 | Essentials-style request | explicit "Essentials", "giống Essentials", user picks a matching utility pattern | [sameerasw-essentials.md](references/inspiration/sameerasw-essentials.md), one relevant pattern file | `inspect_project.py`, `lookup_component.py` |
 
@@ -39,7 +49,7 @@ python scripts/inspect_project.py /path/to/android-project
 
 - `expressive_supported` (Material3 1.5.0+ stable): Expressive branch is available. Use `MaterialTheme.motionScheme` and stable Expressive components.
 - `baseline_only` (Material3 < 1.5.0): use baseline components, catalog `fallback` mappings, and explicit `spring(dampingRatio, stiffness)` values. Keep `Switch`, `Checkbox`, `RadioButton`, `Button`, `IconButton`, and `FloatingActionButton`.
-- `unknown`: resolve with `dependencyInsight` on a trusted project, then re-run with `--resolved`; do not claim Expressive support or emit `SplitButton` yet.
+- `unknown`: resolve with `dependencyInsight` on a trusted project, then re-run with `--resolved`; do not claim Expressive support or emit `SplitButtonLayout` yet.
 
 If declarations conflict, report the conflict and the resolve command from [api-compatibility.md](references/platforms/api-compatibility.md). Never upgrade dependencies automatically.
 
@@ -66,12 +76,13 @@ python scripts/lookup_component.py --intent "confirm destructive action" --tier 
 
 - Load only 3–5 components for the current screen.
 - Follow [selection-guide.md](references/components/selection-guide.md) task rows.
-- **Save with options (dual branch):** `expressive_supported` → `split-button` (`SplitButton`); `baseline_only` → `buttons` + `menus` (`Button` + `DropdownMenu`). Never collapse both branches into the fallback.
+- **Save with options (dual branch):** `expressive_supported` (1.5.0 stable+) → `split-button` (`SplitButtonLayout` + `SplitButtonDefaults.LeadingButton/TrailingButton`; never the alpha-only `SplitButton` wrapper); `baseline_only` → `buttons` + `menus` (`Button` + `DropdownMenu`). Never collapse both branches into the fallback.
 - **Toggle notifications:** `switch` (`Switch`) on every tier; never flag it as legacy or replace it with a button.
 - **Single-choice segments:** `button-groups` on `expressive_supported`; keep `segmented-buttons` on `baseline_only`.
 - **Short loading (<~5 s):** `loading-indicator` only on `expressive_supported` (experimental opt-in); otherwise `progress-indicators`.
 - **Wide navigation:** `navigation-rail` on `expressive_supported`; `navigation-drawer` remains valid on `baseline_only`.
 - Check exact imports, opt-ins, snippets, motion, and fallbacks only through the lookup output and [api-compatibility.md](references/platforms/api-compatibility.md).
+- Reusable state-hoisted Compose examples live in `assets/component-examples/`; copy only the file you need. Compose setup, source-set branching, and text-verifiable tests are in [android-compose.md](references/platforms/android-compose.md).
 
 ## Step 5 — Implement and verify
 
@@ -95,6 +106,7 @@ Only when explicitly requested or clearly selected by the user:
 1. Read [sameerasw-essentials.md](references/inspiration/sameerasw-essentials.md) and one matching domain pattern file from [patterns/README.md](references/patterns/README.md).
 2. Reuse ideas (grouped settings containers, adaptive list-detail, optional floating toolbar) with MIT attribution where code is reused. Do not copy pitch-black surfaces, Google Sans Flex, or 24dp cards as global defaults.
 3. Re-verify against official M3 tokens and tier compatibility; never assume `SampleScreen` or `EssentialsAppShell` exists.
+4. Optional state-hoisted helpers: list groups from `assets/essentials/README.md`, run `python scripts/install_essentials.py --module <module> --package <pkg> --dry-run`, then install without `--dry-run`. They are off by default and never overwrite user files without `--force`.
 
 ## Reference map
 
@@ -103,6 +115,8 @@ Only when explicitly requested or clearly selected by the user:
 - Components: [selection-guide.md](references/components/selection-guide.md), [catalog.json](references/components/catalog.json) (machine-readable; use the lookup script)
 - Foundations: [README.md](references/foundations/README.md)
 - Platform/version rules: [api-compatibility.md](references/platforms/api-compatibility.md)
+- Compose integration: [android-compose.md](references/platforms/android-compose.md); examples in `assets/component-examples/`; optional Essentials patterns in `assets/essentials/README.md`
+- Evaluation rubric and evidence chain: [rubric.md](references/evaluation/rubric.md)
 - Inspiration: [README.md](references/inspiration/README.md)
 
 ## Done checklist
@@ -113,4 +127,5 @@ Only when explicitly requested or clearly selected by the user:
 - [ ] Primary-screen designs record 3 distinct options, a selected option, rejection reasons, and an expressive level.
 - [ ] Motion uses spatial vs effects springs correctly and works with reduced motion.
 - [ ] Compact light, compact dark at 200% text scale, wide window, and primary actions were checked with text evidence.
+- [ ] Fixed bottom docks/bars reserve space so content is not covered at 200% text, and primary actions/FABs expose labels in the accessibility tree (uiautomator/TalkBack dump), not only visually.
 - [ ] No unrequested app-shell rewrite and no forced Essentials styling.

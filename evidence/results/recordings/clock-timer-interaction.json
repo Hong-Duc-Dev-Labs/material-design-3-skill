@@ -1,0 +1,279 @@
+{
+  "recorded_at": "2026-12-15T06:54:51.575257+00:00",
+  "slug": "clock-timer",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/clock-timer.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/clock-timer/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "b6e70bf3e8b0e04b8c43c793519de7db55c864dcfa3b49414cc03141d98874c7",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/clock-timer",
+  "source_tree_sha256": "07c0825b3db2f0c9b1053fc728b0adb2df79aa43011ed2d4cb6a96ccd915b099",
+  "package": "com.md3eval.tempo",
+  "recording": "clock-timer-interaction.mp4",
+  "recording_sha256": "a24e896df6dcb227e59140ed2e479549cf181b39e086f1f7fb360d24d27ff32d",
+  "duration_seconds": 38,
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "Pasta"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Pasta",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[224,481][337,537]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Pause"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        746,
+        810
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Paused"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Paused",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1112,473][1208,513]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Start"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        746,
+        810
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Running"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Running",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1100,473][1208,513]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "+1 min"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        368,
+        930
+      ]
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Reset"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        612,
+        930
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "08:00"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "08:00",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[224,545][450,650]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Stop"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1474,
+        336
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Stopped"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Stopped",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[2237,136][2344,176]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Start"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        746,
+        810
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Running"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Running",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1100,473][1208,513]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Lap"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1695,
+        336
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Lap 3"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Lap 3",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1344,566][2215,606]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "New timer"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1134,
+        144
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "25 min"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "25 min",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1220,1124][1308,1164]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "key": "KEYCODE_BACK"
+      },
+      "ok": true
+    },
+    {
+      "step": {
+        "assertGone": {
+          "text": "25 min"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

@@ -1,0 +1,89 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preBaselineDebugBuild UP-TO-DATE
+> Task :app:generateBaselineDebugBuildConfig UP-TO-DATE
+> Task :app:generateBaselineDebugResources UP-TO-DATE
+> Task :app:packageBaselineDebugResources UP-TO-DATE
+> Task :app:processBaselineDebugNavigationResources UP-TO-DATE
+> Task :app:parseBaselineDebugLocalResources UP-TO-DATE
+> Task :app:generateBaselineDebugRFile UP-TO-DATE
+> Task :app:compileBaselineDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileBaselineDebug UP-TO-DATE
+> Task :app:compileBaselineDebugJavaWithJavac UP-TO-DATE
+> Task :app:checkBaselineDebugAarMetadata UP-TO-DATE
+> Task :app:mapBaselineDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileBaselineDebugNavigationResources UP-TO-DATE
+> Task :app:mergeBaselineDebugResources UP-TO-DATE
+> Task :app:createBaselineDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksBaselineDebug UP-TO-DATE
+> Task :app:processBaselineDebugMainManifest UP-TO-DATE
+> Task :app:processBaselineDebugManifest UP-TO-DATE
+> Task :app:processBaselineDebugManifestForPackage UP-TO-DATE
+> Task :app:processBaselineDebugResources UP-TO-DATE
+> Task :app:bundleBaselineDebugClassesToCompileJar UP-TO-DATE
+> Task :app:preBaselineDebugAndroidTestBuild SKIPPED
+> Task :app:processBaselineDebugAndroidTestManifest UP-TO-DATE
+> Task :app:generateBaselineDebugAndroidTestBuildConfig UP-TO-DATE
+> Task :app:generateBaselineDebugAndroidTestResources UP-TO-DATE
+> Task :app:packageBaselineDebugAndroidTestResources UP-TO-DATE
+> Task :app:processBaselineDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:parseBaselineDebugAndroidTestLocalResources UP-TO-DATE
+> Task :app:generateBaselineDebugAndroidTestRFile UP-TO-DATE
+> Task :app:javaPreCompileBaselineDebugAndroidTest UP-TO-DATE
+> Task :app:generateBaselineDebugAssets UP-TO-DATE
+> Task :app:mergeBaselineDebugAssets UP-TO-DATE
+> Task :app:compressBaselineDebugAssets UP-TO-DATE
+> Task :app:desugarBaselineDebugFileDependencies UP-TO-DATE
+> Task :app:dexBuilderBaselineDebug UP-TO-DATE
+> Task :app:mergeBaselineDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processBaselineDebugJavaRes UP-TO-DATE
+> Task :app:mergeBaselineDebugJavaResource UP-TO-DATE
+> Task :app:checkBaselineDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexBaselineDebug UP-TO-DATE
+> Task :app:mergeLibDexBaselineDebug UP-TO-DATE
+> Task :app:mergeProjectDexBaselineDebug UP-TO-DATE
+> Task :app:mergeBaselineDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeBaselineDebugNativeLibs UP-TO-DATE
+> Task :app:stripBaselineDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningBaselineDebug UP-TO-DATE
+> Task :app:writeBaselineDebugAppMetadata UP-TO-DATE
+> Task :app:writeBaselineDebugSigningConfigVersions UP-TO-DATE
+> Task :app:packageBaselineDebug UP-TO-DATE
+> Task :app:createBaselineDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:generateBaselineDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeBaselineDebugAndroidTestAssets UP-TO-DATE
+> Task :app:compressBaselineDebugAndroidTestAssets UP-TO-DATE
+> Task :app:desugarBaselineDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:checkBaselineDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:mapBaselineDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:compileBaselineDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:mergeBaselineDebugAndroidTestResources UP-TO-DATE
+> Task :app:processBaselineDebugAndroidTestResources UP-TO-DATE
+> Task :app:checkBaselineDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexBaselineDebugAndroidTest UP-TO-DATE
+> Task :app:mergeLibDexBaselineDebugAndroidTest UP-TO-DATE
+> Task :app:mergeBaselineDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:mergeBaselineDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripBaselineDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningBaselineDebugAndroidTest UP-TO-DATE
+> Task :app:writeBaselineDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :app:compileBaselineDebugAndroidTestKotlin
+> Task :app:compileBaselineDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderBaselineDebugAndroidTest
+> Task :app:mergeBaselineDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:processBaselineDebugAndroidTestJavaRes UP-TO-DATE
+> Task :app:mergeBaselineDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:mergeProjectDexBaselineDebugAndroidTest
+> Task :app:packageBaselineDebugAndroidTest
+> Task :app:createBaselineDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+Starting 8 tests on wp_pixel_7_pro(AVD) - 15
+wp_pixel_7_pro(AVD) - 15 Tests 1/8 completed. (0 skipped) (0 failed)
+wp_pixel_7_pro(AVD) - 15 Tests 3/8 completed. (0 skipped) (0 failed)
+> Task :app:connectedBaselineDebugAndroidTest
+
+wp_pixel_7_pro(AVD) - 15 Tests 5/8 completed. (0 skipped) (0 failed)
+wp_pixel_7_pro(AVD) - 15 Tests 6/8 completed. (0 skipped) (0 failed)
+Finished 8 tests on wp_pixel_7_pro(AVD) - 15
+
+BUILD SUCCESSFUL in 52s
+71 actionable tasks: 5 executed, 66 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.3.1/userguide/configuration_cache_enabling.html

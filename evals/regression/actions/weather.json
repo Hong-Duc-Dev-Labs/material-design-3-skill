@@ -1,0 +1,18 @@
+{
+  "duration": 34,
+  "steps": [
+    {"assert": {"text": "24°C"}},
+    {"tap": {"text": "Da Nang"}},
+    {"assert": {"text": "29°C"}},
+    {"assert": {"text": "Sunny"}},
+    {"tap": {"text": "Refresh"}},
+    {"assert": {"text": "Updated just now"}},
+    {"tap": {"text": "Manage cities"}},
+    {"assert": {"text": "4 saved"}},
+    {"tap": {"desc": "Remove Tokyo"}},
+    {"assert": {"text": "Remove Tokyo?"}},
+    {"tap": {"text": "Remove"}},
+    {"assert": {"text": "Tokyo removed"}},
+    {"tap": {"text": "Undo"}}
+  ]
+}

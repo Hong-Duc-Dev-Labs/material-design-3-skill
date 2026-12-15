@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-15T06:43:58.806342+00:00",
+  "slug": "file-manager",
+  "variant": "wide-light",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/file-manager/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "06478f7831ecb8d6653c05ca083ec7de04d737d6c5c7921516f29c89ef521c21",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/file-manager",
+  "source_tree_sha256": "eeab32e51f8a91cfcd434e8e93508f14b52b173ab902cd2d1e4e7b8e29d0eac7",
+  "package": "com.md3eval.localfiles",
+  "activity": "com.md3eval.localfiles.MainActivity",
+  "screenshot": "file-manager-wide-light.png",
+  "screenshot_sha256": "6eb11d2572bc8fb5a27dff09e8b8f7380e475636360732b8d9b2dda5a87afa56",
+  "ui_hierarchy_dumped": true,
+  "start_output": "Stopping: com.md3eval.localfiles\r\nStarting: Intent { cmp=com.md3eval.localfiles/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.md3eval.localfiles/.MainActivity\r\nTotalTime: 11344\r\nWaitTime: 11381\r\nComplete\r\n",
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "wm_density": "Physical density: 320",
+    "night_mode": "no",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

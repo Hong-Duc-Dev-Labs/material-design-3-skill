@@ -1,0 +1,21 @@
+Working...
+{
+  "r01": {"selected": "md3-design", "confidence": "high", "reason": "Designs Material 3 Expressive Compose screen; matches md3-design scope."},
+  "r02": {"selected": "md3-design", "confidence": "high", "reason": "Vietnamese Material 3 Expressive Compose design; md3-design supports Vietnamese prompts."},
+  "r03": {"selected": "md3-design", "confidence": "high", "reason": "Jetpack Compose M3 Expressive redesign with split button; md3-design."},
+  "r04": {"selected": "md3-design", "confidence": "high", "reason": "Vietnamese Compose settings redesign per Material 3; md3-design."},
+  "r05": {"selected": "md3-design", "confidence": "high", "reason": "Jetpack Compose Material 3 component audit; md3-design covers audits."},
+  "r06": {"selected": "md3-design", "confidence": "high", "reason": "Vietnamese Compose Material 3 outdated component audit; md3-design."},
+  "r07": {"selected": "md3-design", "confidence": "high", "reason": "Targeted Compose Material 3 Switch row fix; md3-design."},
+  "r08": {"selected": "md3-design", "confidence": "high", "reason": "Vietnamese Compose Material 3 Switch label fix; md3-design."},
+  "r09": {"selected": "md3-design", "confidence": "high", "reason": "Compose Essentials-style grouped cards and pill toolbar; md3-design."},
+  "r10": {"selected": "md3-design", "confidence": "high", "reason": "Vietnamese Compose settings screen in Essentials style; md3-design."},
+  "r11": {"selected": "NONE", "confidence": "medium", "reason": "Material 3 Flutter; md3-design excludes Flutter and no other skill owns M3."},
+  "r12": {"selected": "NONE", "confidence": "medium", "reason": "Material 3 web HTML/CSS; md3-design excludes web, no other M3 owner."},
+  "r13": {"selected": "NONE", "confidence": "medium", "reason": "Material 3 SwiftUI iOS; md3-design excludes iOS, no other M3 owner."},
+  "r14": {"selected": "NONE", "confidence": "medium", "reason": "Material Views/XML audit; md3-design excludes it, no other skill owns M3 XML."},
+  "r15": {"selected": "NONE", "confidence": "medium", "reason": "Compose scrolling performance, not M3 design; no skill covers this."},
+  "r16": {"selected": "NONE", "confidence": "high", "reason": "Contract translation and summary; no catalog skill owns translation."},
+  "r17": {"selected": "ak-fix", "confidence": "medium", "reason": "Concrete NullPointerException fix in Spring Boot; ak-fix owns bug fixes."},
+  "r18": {"selected": "ak-copywriting", "confidence": "high", "reason": "Vietnamese marketing email copy; ak-copywriting owns email copywriting."}
+}

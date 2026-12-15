@@ -1,0 +1,285 @@
+{
+  "recorded_at": "2026-12-15T07:06:10.024489+00:00",
+  "slug": "settings",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/settings.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/settings/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "433f45e11995ed9aee08974b1740acea019a7634ae040bb58012bf853f35dabb",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/settings",
+  "source_tree_sha256": "ff2dfc0cdd03892c047286d93f797967ac125bf0f3afb74ee73425bb92e804b5",
+  "package": "com.md3eval.studio",
+  "recording": "settings-interaction.mp4",
+  "recording_sha256": "6a8a4025d9d6fc79a98a318361164c554e7f09cdaa9c2d0e6d862aa694f1ea7d",
+  "duration_seconds": 40,
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "Studio Settings"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Studio Settings",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[32,84][328,140]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Save"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1258,
+        1464
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Settings saved"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Settings saved",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[688,1298][877,1338]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "More save options"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1368,
+        1464
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Save as copy"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Save as copy",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1167,1212][1335,1252]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Export JSON"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Export JSON",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1167,1308][1331,1348]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Save as copy"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1251,
+        1232
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Saved as copy"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Saved as copy",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[688,1298][874,1338]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "More save options"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1368,
+        1464
+      ]
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Export JSON"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1249,
+        1328
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Export started"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Export started",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[688,1298][870,1338]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Edit"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1916,
+        344
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Edit profile"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Edit profile",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[768,536][996,600]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Cancel"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1592,
+        664
+      ]
+    },
+    {
+      "step": {
+        "assertGone": {
+          "text": "Edit profile"
+        }
+      },
+      "ok": true
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Appearance"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        84,
+        392
+      ]
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Light"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        835,
+        740
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Dynamic color \u00b7 Light theme \u00b7 100% text"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Dynamic color \u00b7 Light theme \u00b7 100% text",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[757,448][1210,480]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

@@ -4,8 +4,8 @@
   "phase": "phase-02",
   "description": "Material Design 3 + Compose Material3 component catalog. Maps every Phase 1 M3 snapshot slug to one of six task categories, records M3 Expressive variants, motion guidance, and version-aware Compose mappings.",
   "verification_policy": {
-    "current_phase": "phase-02",
-    "note": "All compose mappings in this catalog are verified_from_release_notes only. Compile verification is deferred to Phase 4 and must only be recorded as verification_level=compile_verified_in_phase_4 after a real build/run. tested_version names the release whose notes/spec were read; verified_date is the source read date.",
+    "current_phase": "phase-04",
+    "note": "Compose mappings default to verified_from_release_notes. Entries marked verification_level=compile_verified_in_phase_4 were built and exercised in the Phase 4 reference project on 2026-12-15 (see references/platforms/android-compose.md and evidence/phase-04/). tested_version names the artifact actually compiled or the release notes read; verified_date is the verification date.",
     "levels": [
       "verified_from_release_notes",
       "compile_verified_in_phase_4"
@@ -88,8 +88,8 @@
       "branches": {
         "expressive_supported": {
           "components": ["split-button"],
-          "symbols": ["SplitButton"],
-          "rationale": "Material3 1.5.0 supports SplitButton: primary action plus an attached menu trigger."
+          "symbols": ["SplitButtonLayout"],
+          "rationale": "Expressive Material 3 1.5.0 stable: SplitButtonLayout with SplitButtonDefaults.LeadingButton/TrailingButton gives the primary action plus an attached menu trigger."
         },
         "baseline_only": {
           "components": ["buttons", "menus"],
@@ -99,10 +99,10 @@
         "unknown": {
           "components": ["buttons", "menus"],
           "symbols": ["Button", "DropdownMenu"],
-          "note": "Run inspect_project.py first. Use SplitButton only after material3 >= 1.5.0 is confirmed; never collapse both branches to the fallback."
+          "note": "Run inspect_project.py and resolve the Material3 version first. After confirmation use SplitButtonLayout + SplitButtonDefaults (stable 1.5.0+); do not emit the alpha-only top-level SplitButton. Never collapse both branches silently."
         }
       },
-      "invariant": "expressive_supported must select split-button (SplitButton); baseline_only must select buttons + menus (Button + DropdownMenu). Never emit the same fallback branch for a supported 1.5.0 project."
+      "invariant": "expressive_supported must select split-button (SplitButtonLayout + SplitButtonDefaults); baseline_only must select buttons + menus (Button + DropdownMenu). Never emit the same fallback branch for a supported 1.5.0 project."
     },
     {
       "id": "toggle-notifications",
@@ -221,7 +221,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "Button",
         "import": "androidx.compose.material3.Button",
@@ -232,7 +232,7 @@
           "import": "androidx.compose.material3.Button",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "Button(onClick = { /* save */ }) { Text(\"Save\") }"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (buttons); androidx-compose-material3.md.txt#1.5.0",
@@ -262,7 +262,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "IconButton",
         "import": "androidx.compose.material3.IconButton",
@@ -273,7 +273,7 @@
           "import": "androidx.compose.material3.IconButton",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "IconButton(onClick = { /* edit */ }) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (icon-buttons); androidx-compose-material3.md.txt#1.5.0",
@@ -302,7 +302,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "FloatingActionButton",
         "import": "androidx.compose.material3.FloatingActionButton",
@@ -313,7 +313,7 @@
           "import": "androidx.compose.material3.FloatingActionButton",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "FloatingActionButton(onClick = { /* compose */ }) { Icon(Icons.Default.Add, contentDescription = \"New message\") }"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (floating-action-button); androidx-compose-material3.md.txt#1.5.0",
@@ -422,22 +422,22 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
-        "symbol": "SplitButton",
-        "import": "androidx.compose.material3.SplitButton",
+        "symbol": "SplitButtonLayout",
+        "import": "androidx.compose.material3.SplitButtonLayout",
         "opt_in": null,
-        "minimal_snippet": "var menuOpen by remember { mutableStateOf(false) }\nSplitButton(\n    onClick = { /* save */ },\n    label = { Text(\"Save\") },\n    expanded = menuOpen,\n    onExpandedChange = { menuOpen = it },\n    menuContent = { DropdownMenuItem(text = { Text(\"Save as copy\") }, onClick = { menuOpen = false }) }\n)",
+        "minimal_snippet": "var menuOpen by remember { mutableStateOf(false) }\nBox {\n    SplitButtonLayout(\n        leadingButton = {\n            SplitButtonDefaults.LeadingButton(onClick = { /* save */ }) { Text(\"Save\") }\n        },\n        trailingButton = {\n            SplitButtonDefaults.TrailingButton(\n                onClick = { menuOpen = true },\n                modifier = Modifier.semantics { contentDescription = \"More save options\" },\n            ) { Text(\"▾\") }\n        },\n    )\n    DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {\n        DropdownMenuItem(text = { Text(\"Save as copy\") }, onClick = { menuOpen = false })\n    }\n}",
         "fallback": {
           "symbol": "Button",
           "import": "androidx.compose.material3.Button",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
-          "minimal_snippet": "var menuOpen by remember { mutableStateOf(false) }\nBox {\n    Button(onClick = { /* save */ }) { Text(\"Save\") }\n    IconButton(onClick = { menuOpen = true }) { Icon(Icons.Default.ArrowDropDown, contentDescription = \"More save options\") }\n    DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {\n        DropdownMenuItem(text = { Text(\"Save as copy\") }, onClick = { menuOpen = false })\n    }\n}"
+          "verification_level": "compile_verified_in_phase_4",
+          "minimal_snippet": "var menuOpen by remember { mutableStateOf(false) }\nBox {\n    Button(onClick = { /* save */ }) { Text(\"Save\") }\n    IconButton(onClick = { menuOpen = true }) { Text(\"\\u25be\") }\n    DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {\n        DropdownMenuItem(text = { Text(\"Save as copy\") }, onClick = { menuOpen = false })\n    }\n}"
         },
-        "evidence_ref": "evidence/baseline/m3-components-inventory.md (split-button); androidx-compose-material3.md.txt#1.5.0",
-        "notes": "SplitButton replaces SplitButtonLayout in 1.5.0. Exact SplitButton parameter names must be compile-verified in Phase 4."
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (split-button); evals/compose/app/src/expressive/kotlin/com/md3eval/app/PlatformExpressive.kt; evals/compose/app/src/baseline/kotlin/com/md3eval/app/PlatformBaseline.kt; evidence/phase-04/; assets/component-examples/SaveWithOptionsExpressive.kt",
+        "notes": "Compile-verified on Material3 1.5.0 stable (expressive flavor) and 1.3.1 (baseline fallback). Stable API: SplitButtonLayout(leadingButton = { SplitButtonDefaults.LeadingButton(...) }, trailingButton = { SplitButtonDefaults.TrailingButton(...) }, modifier, spacing = SplitButtonDefaults.Spacing); the menu is a sibling DropdownMenu anchored in a wrapping Box. The top-level SplitButton(leadingButton, trailingButton, ...) wrapper existed only in 1.5.0-alpha26 and was removed before 1.5.0 stable — do not emit it. No @OptIn is required in stable 1.5.0."
       }
     },
     {
@@ -638,7 +638,7 @@
           "minimal_snippet": "CircularProgressIndicator()"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (loading-indicator); androidx-compose-material3.md.txt#1.5.0",
-        "notes": "Remains experimental in 1.5.0 (reverted promotion). Exact opt-in annotation to be compile-verified in Phase 4."
+        "notes": "Remains experimental in 1.5.0 stable (AAR-verified): LoadingIndicator/ContainedLoadingIndicator require @OptIn(ExperimentalMaterial3ExpressiveApi::class)."
       }
     },
     {
@@ -719,7 +719,7 @@
           "minimal_snippet": "LinearProgressIndicator(progress = 0.6f)"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (progress-indicators); androidx-compose-material3.md.txt#1.5.0",
-        "notes": "Wavy progress APIs are stable in 1.5.0. Release notes mention both WavyLinearProgressIndicator/WavyCircularProgressIndicator (1.5.0 summary links) and LinearWavyProgressIndicator/CircularWavyProgressIndicator (1.5/1.6 notes); confirm exact symbol names in Phase 4 build."
+        "notes": "1.5.0 stable AAR/source verified: LinearWavyProgressIndicator and CircularWavyProgressIndicator are stable with no opt-in. M3 blog (Nov 2026) lists wavy progress indicators among the graduated stable Expressive components."
       }
     },
     {
@@ -744,7 +744,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "NavigationBar",
         "import": "androidx.compose.material3.NavigationBar",
@@ -755,7 +755,7 @@
           "import": "androidx.compose.material3.NavigationBar",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "NavigationBar {\n    NavigationBarItem(\n        selected = true,\n        onClick = {},\n        icon = { Icon(Icons.Default.Home, contentDescription = null) },\n        label = { Text(\"Home\") }\n    )\n}"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (navigation-bar); androidx-compose-material3.md.txt#1.5.0",
@@ -825,7 +825,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "NavigationRail",
         "import": "androidx.compose.material3.NavigationRail",
@@ -836,7 +836,7 @@
           "import": "androidx.compose.material3.NavigationRail",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "NavigationRail {\n    NavigationRailItem(\n        selected = true,\n        onClick = {},\n        icon = { Icon(Icons.Default.Home, contentDescription = null) },\n        label = { Text(\"Home\") }\n    )\n}"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (navigation-rail); androidx-compose-material3.md.txt#1.5.0",
@@ -961,7 +961,7 @@
           "minimal_snippet": "TopAppBar(\n    title = { Text(\"Inbox\") },\n    navigationIcon = { IconButton(onClick = {}) { Icon(Icons.Default.Menu, contentDescription = \"Menu\") } }\n)"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (app-bars); androidx-compose-material3.md.txt#1.5.0",
-        "notes": "TopAppBar variants graduated to stable in 1.5.0. AppBarWithSearch remains experimental. On 1.3.x TopAppBar requires ExperimentalMaterial3Api."
+        "notes": "1.5.0 stable: TopAppBar and its flexible variants are stable with no opt-in (older overloads are deprecated); AppBarWithSearch requires @OptIn(ExperimentalMaterial3Api::class). On 1.3.x TopAppBar requires ExperimentalMaterial3Api."
       }
     },
     {
@@ -1026,7 +1026,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "Card",
         "import": "androidx.compose.material3.Card",
@@ -1037,7 +1037,7 @@
           "import": "androidx.compose.material3.Card",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "Card(modifier = Modifier.fillMaxWidth()) {\n    Text(\"Card content\", modifier = Modifier.padding(16.dp))\n}"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (cards); androidx-compose-material3.md.txt#1.5.0",
@@ -1106,7 +1106,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "Checkbox",
         "import": "androidx.compose.material3.Checkbox",
@@ -1117,7 +1117,7 @@
           "import": "androidx.compose.material3.Checkbox",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "Checkbox(checked = checked, onCheckedChange = { checked = it })"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (checkbox); androidx-compose-material3.md.txt#1.5.0",
@@ -1187,7 +1187,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "AlertDialog",
         "import": "androidx.compose.material3.AlertDialog",
@@ -1198,7 +1198,7 @@
           "import": "androidx.compose.material3.AlertDialog",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "AlertDialog(\n    onDismissRequest = { /* dismiss */ },\n    confirmButton = { TextButton(onClick = { /* confirm */ }) { Text(\"OK\") } },\n    title = { Text(\"Discard draft?\") },\n    text = { Text(\"This can't be undone.\") }\n)"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (dialogs); androidx-compose-material3.md.txt#1.5.0",
@@ -1227,7 +1227,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "HorizontalDivider",
         "import": "androidx.compose.material3.HorizontalDivider",
@@ -1238,7 +1238,7 @@
           "import": "androidx.compose.material3.HorizontalDivider",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "HorizontalDivider()"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (divider); androidx-compose-material3.md.txt#1.5.0",
@@ -1309,7 +1309,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "DropdownMenu",
         "import": "androidx.compose.material3.DropdownMenu",
@@ -1320,7 +1320,7 @@
           "import": "androidx.compose.material3.DropdownMenu",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {\n    DropdownMenuItem(text = { Text(\"Duplicate\") }, onClick = { expanded = false })\n}"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (menus); androidx-compose-material3.md.txt#1.5.0",
@@ -1349,7 +1349,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "RadioButton",
         "import": "androidx.compose.material3.RadioButton",
@@ -1360,7 +1360,7 @@
           "import": "androidx.compose.material3.RadioButton",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "RadioButton(selected = selected, onClick = { selected = true })"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (radio-button); androidx-compose-material3.md.txt#1.5.0",
@@ -1405,7 +1405,7 @@
           "minimal_snippet": "SearchBar(\n    query = query,\n    onQueryChange = { query = it },\n    onSearch = { /* submit */ },\n    active = active,\n    onActiveChange = { active = it }\n) { /* results */ }"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (search); androidx-compose-material3.md.txt#1.5.0",
-        "notes": "Slot-based SearchBar is stable in 1.5.0; AppBarWithSearch remains experimental. M3 availability table rendered empty in Phase 1. Verify exact SearchBar signatures in Phase 4."
+        "notes": "1.5.0 stable AAR/source: SearchBar(state-based) and ExpandedFullScreenContainedSearchBar / ExpandedFullScreenSearchBar are stable with no opt-in; AppBarWithSearch requires @OptIn(ExperimentalMaterial3Api::class); older TopSearchBar/DockedSearchBar overloads are deprecated. M3 blog (May 2026) refreshed expressive search and the search app bar for Compose."
       }
     },
     {
@@ -1430,7 +1430,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "Slider",
         "import": "androidx.compose.material3.Slider",
@@ -1441,7 +1441,7 @@
           "import": "androidx.compose.material3.Slider",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "var value by remember { mutableFloatStateOf(0.4f) }\nSlider(value = value, onValueChange = { value = it })"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (sliders); androidx-compose-material3.md.txt#1.5.0",
@@ -1470,7 +1470,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "Snackbar",
         "import": "androidx.compose.material3.Snackbar",
@@ -1481,7 +1481,7 @@
           "import": "androidx.compose.material3.Snackbar",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "Snackbar(action = { TextButton(onClick = { /* undo */ }) { Text(\"Undo\") } }) {\n    Text(\"Item deleted\")\n}"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (snackbar); androidx-compose-material3.md.txt#1.5.0",
@@ -1510,7 +1510,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "Switch",
         "import": "androidx.compose.material3.Switch",
@@ -1521,7 +1521,7 @@
           "import": "androidx.compose.material3.Switch",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "Switch(checked = notificationsEnabled, onCheckedChange = { notificationsEnabled = it })"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (switch); androidx-compose-material3.md.txt#1.5.0",
@@ -1591,7 +1591,7 @@
         "status": "official",
         "artifact": "androidx.compose.material3:material3",
         "tested_version": "1.5.0",
-        "verification_level": "verified_from_release_notes",
+        "verification_level": "compile_verified_in_phase_4",
         "verified_date": "2026-12-15",
         "symbol": "OutlinedTextField",
         "import": "androidx.compose.material3.OutlinedTextField",
@@ -1602,7 +1602,7 @@
           "import": "androidx.compose.material3.OutlinedTextField",
           "opt_in": null,
           "tested_version": "1.3.1",
-          "verification_level": "verified_from_release_notes",
+          "verification_level": "compile_verified_in_phase_4",
           "minimal_snippet": "OutlinedTextField(\n    value = text,\n    onValueChange = { text = it },\n    label = { Text(\"Email\") }\n)"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (text-fields); androidx-compose-material3.md.txt#1.5.0",
@@ -1674,10 +1674,10 @@
         "tested_version": "1.5.0",
         "verification_level": "verified_from_release_notes",
         "verified_date": "2026-12-15",
-        "symbol": "FloatingToolbar",
-        "import": "androidx.compose.material3.FloatingToolbar",
+        "symbol": "HorizontalFloatingToolbar",
+        "import": "androidx.compose.material3.HorizontalFloatingToolbar",
         "opt_in": null,
-        "minimal_snippet": "FloatingToolbar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }\n    IconButton(onClick = {}) { Icon(Icons.Default.Delete, contentDescription = \"Delete\") }\n}",
+        "minimal_snippet": "HorizontalFloatingToolbar(expanded = true) {\n    IconButton(onClick = {}) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }\n    IconButton(onClick = {}) { Icon(Icons.Default.Delete, contentDescription = \"Delete\") }\n}",
         "fallback": {
           "symbol": "BottomAppBar",
           "import": "androidx.compose.material3.BottomAppBar",
@@ -1687,7 +1687,7 @@
           "minimal_snippet": "BottomAppBar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }\n}"
         },
         "evidence_ref": "evidence/baseline/m3-components-inventory.md (toolbars); androidx-compose-material3.md.txt#1.5.0",
-        "notes": "FloatingToolbar and HorizontalFloatingToolbar graduated to stable in 1.5.0. Verify exact slot/parameter names in Phase 4."
+        "notes": "AAR/source-verified in 1.5.0 stable: the public composables are HorizontalFloatingToolbar and VerticalFloatingToolbar (no generic FloatingToolbar symbol); both are stable with no opt-in."
       }
     },
     {

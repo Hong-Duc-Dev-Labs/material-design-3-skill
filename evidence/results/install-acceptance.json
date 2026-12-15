@@ -1,0 +1,45 @@
+{
+  "zip": "D:/Material Design 3 Skill/evidence/results/dist/md3-design.zip",
+  "zip_sha256": "a7b08cdf8bb30947dcb419d604ed1a1d6d007796fa6f3f831f65994cd0afaa02",
+  "archive_members": 65,
+  "reference_files": 65,
+  "reference_tree_sha256": "6ec3ace8de5712a681817d73648b57d202e28e59be7723f49254af178e9c213a",
+  "checks": [
+    {
+      "check": "archive has no excluded/secret members",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "clean install tree matches archive",
+      "ok": true,
+      "detail": "65/65/65 files"
+    },
+    {
+      "check": "no duplicate trigger files (.env/.pyc/__pycache__)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "reinstall is idempotent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "second-target failure is detected",
+      "ok": true,
+      "detail": "blocked file path: D:\\Material Design 3 Skill\\evidence\\results\\install-sim\\fail-agents\\skills\\md3-design\\SKILL.md"
+    },
+    {
+      "check": "first target restored after second-target failure",
+      "ok": true,
+      "detail": "0 files -> 0 files"
+    },
+    {
+      "check": "second target restored from its backup after failure",
+      "ok": true,
+      "detail": "1 files -> 1 files"
+    }
+  ],
+  "ok": true
+}

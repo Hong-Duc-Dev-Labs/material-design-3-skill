@@ -15,7 +15,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
+import tempfile
 from pathlib import Path
 
 DEFAULT_REFERENCES_DIR = Path(__file__).resolve().parent.parent / "references"
@@ -223,9 +225,27 @@ def main(argv: list[str] | None = None) -> int:
                 file=sys.stderr,
             )
             return 2
-        if resolved_out in (old_path.resolve(), new_path.resolve()):
+        protected_inputs = (old_path, new_path)
+        if resolved_out in (p.resolve() for p in protected_inputs):
             print("ERROR: refusing to overwrite an input snapshot.", file=sys.stderr)
             return 2
+        if out_path.is_symlink():
+            print("ERROR: refusing to write through a symlink report path.", file=sys.stderr)
+            return 2
+        if out_path.exists():
+            try:
+                if os.path.samefile(out_path, old_path) or os.path.samefile(out_path, new_path):
+                    print("ERROR: refusing to overwrite an input snapshot hard link.", file=sys.stderr)
+                    return 2
+            except OSError:
+                pass
+            if out_path.stat().st_nlink > 1:
+                print(
+                    "ERROR: refusing to overwrite a multiply-linked file (hard link); "
+                    "use a new report path.",
+                    file=sys.stderr,
+                )
+                return 2
 
     if args.json:
         rendered = json.dumps(diff, indent=2, ensure_ascii=False)
@@ -235,7 +255,26 @@ def main(argv: list[str] | None = None) -> int:
     if args.out:
         out_path = Path(args.out)
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(rendered, encoding="utf-8")
+        tmp_path = None
+        try:
+            with tempfile.NamedTemporaryFile(
+                mode="w",
+                encoding="utf-8",
+                dir=out_path.parent,
+                prefix=f".{out_path.name}.",
+                suffix=".tmp",
+                delete=False,
+                newline="\n",
+            ) as handle:
+                tmp_path = Path(handle.name)
+                handle.write(rendered)
+                handle.flush()
+                os.fsync(handle.fileno())
+            os.replace(tmp_path, out_path)
+            tmp_path = None
+        finally:
+            if tmp_path is not None:
+                tmp_path.unlink(missing_ok=True)
         print(
             f"Report written to {out_path}. "
             f"Summary: added={diff['summary']['added']}, changed={diff['summary']['changed']}, "

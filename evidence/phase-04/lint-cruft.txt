@@ -1,0 +1,14 @@
+LOW    step-choreography      D:/Material Design 3 Skill/md3-design/SKILL.md:27  5 Step headers with no statement that order matters
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/components/selection-guide.md:67  "No longer"
+LOW    step-choreography      D:/Material Design 3 Skill/md3-design/references/creativity/design-workflow.md:5  5 Step headers with no statement that order matters
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/foundations/adaptive.md:15  "previously"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/foundations/adaptive.md:32  "no longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/foundations/adaptive.md:47  "no longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/foundations/motion.md:17  "no longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/platforms/api-compatibility.md:48  "No longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/platforms/api-compatibility.md:49  "No longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/platforms/api-compatibility.md:50  "No longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/platforms/api-compatibility.md:53  "No longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/platforms/api-compatibility.md:54  "No longer"
+LOW    migration-phrasing     D:/Material Design 3 Skill/md3-design/references/platforms/api-compatibility.md:55  "No longer"
+40 file(s) scanned, 0 skipped; high=0 medium=0 low=13

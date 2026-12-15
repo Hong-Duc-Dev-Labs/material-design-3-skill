@@ -1,0 +1,786 @@
+{
+ "source": "C:\\Users\\hongducdev\\.claude\\skills",
+ "kind": "source-derived-composition",
+ "complete": true,
+ "note": "Snapshot of SKILL.md frontmatter in the local runtime skill folder. Native `ak skills route` in AgentKit CLI 3.2.0-beta.7 routed only kit-managed skills during this run; this snapshot includes native skills including md3-design.",
+ "skill_count": 111,
+ "skills": [
+  {
+   "name": "agentkit-guide",
+   "path": "agentkit-guide",
+   "description": "Hướng dẫn dùng các skill AgentKit (agentkit.best, tên ak-*) đã cài trên máy: chọn skill cho việc cần làm, thứ tự workflow (brainstorm, plan, cook, test, review, ship), ý nghĩa flag như --auto/--fast/--parallel, ví dụ gọi lệnh. Use when the user asks 'dùng skill này thế nào', 'việc X dùng skill nào', 'flag này làm gì', 'có những skill nào'. Not for doing the task itself (call the ak-* skill directly) nor for installing or updating AgentKit.",
+   "when_to_use": "",
+   "keywords": ""
+  },
+  {
+   "name": "ak-advise",
+   "path": "ak-advise",
+   "description": "Interview until user and agent share the outcome picture, preview it, then give evidence-backed advice.",
+   "when_to_use": "Invoke for second opinions or plan pressure-tests before planning; implementation goes to a delivery workflow.",
+   "keywords": "[advice, interview, requirements, reframing, alignment, preview, tradeoffs, second-opinion, github, wiki, html, report]"
+  },
+  {
+   "name": "ak-agent-browser",
+   "path": "ak-agent-browser",
+   "description": "Automate tool-managed browsers with agent-browser for snapshots, clicks, forms and browser testing.",
+   "when_to_use": "Invoke for browser automation; real Chrome account state needs chrome-profile.",
+   "keywords": "[browser, automation, playwright, testing, e2e, browserbase, autonomous, headless, electron, slack, dogfood, agentcore, vercel-sandbox]"
+  },
+  {
+   "name": "ak-agentize",
+   "path": "ak-agentize",
+   "description": "Expose existing code or APIs as an agent-friendly CLI, MCP server, or both.",
+   "when_to_use": "Invoke to ship code as a tool for Claude, ChatGPT, Cursor or skills.sh.",
+   "keywords": "[agentize, mcp, cli, monorepo, npm, cloudflare, oauth, openapi, discovery, marketplace, skills-sh]"
+  },
+  {
+   "name": "ak-agentkit",
+   "path": "ak-agentkit",
+   "description": "Route AgentKit work by classifying the task, chaining installed skills and spawning subagents at trigger points; also operate the ak CLI.",
+   "when_to_use": "Invoke at the start of multi-step work, when the right skill is unclear, or when the next action is an ak subcommand.",
+   "keywords": "[routing, dispatch, skills, chaining, subagents, workflow, ak, cli, lifecycle, install, doctor, recover]"
+  },
+  {
+   "name": "ak-ai-artist",
+   "path": "ak-ai-artist",
+   "description": "Generate mockups, brand visuals and concept art via Nano Banana in search, creative or wild mode, with styles like Ukiyo-e and Bento grid.",
+   "when_to_use": "Invoke for visual assets or prompt search.",
+   "keywords": "[image, generation, prompts, styles]"
+  },
+  {
+   "name": "ak-ai-multimodal",
+   "path": "ak-ai-multimodal",
+   "description": "Analyze and generate image, audio, video and document content, falling back from native vision to the Multix CLI and live provider catalogs.",
+   "when_to_use": "Invoke for media generation, transcription or OCR the model cannot do.",
+   "keywords": "[vision, image, video, audio, Gemini]"
+  },
+  {
+   "name": "ak-ask",
+   "path": "ak-ask",
+   "description": "Answer technical and architecture questions on design decisions, best practices or solution comparisons.",
+   "when_to_use": "Invoke for analysis-only answers before changing code.",
+   "keywords": "[questions, consultation, architecture]"
+  },
+  {
+   "name": "ak-atoz",
+   "path": "ak-atoz",
+   "description": "Take a request A to Z: lock scope via ak-advise, collect all prerequisites first, then run parallel sub-sessions on a GitHub issue until each Done-means item is verified.",
+   "when_to_use": "Invoke for one upfront confirmation, no check-ins; advice or preflight only goes to ak-advise or ak-goal-warmup.",
+   "keywords": "[autonomous, end-to-end, scope-lock, prerequisites, orchestration, delivery]"
+  },
+  {
+   "name": "ak-autoresearch",
+   "path": "ak-autoresearch",
+   "description": "Route bounded, goal-directed iteration to the AgentKit skill that owns the desired outcome.",
+   "when_to_use": "Invoke when repeated, verified iterations should improve a measurable result.",
+   "keywords": "[autoresearch, autonomous, iteration, framework, router]"
+  },
+  {
+   "name": "ak-backend-development",
+   "path": "ak-backend-development",
+   "description": "Implement server code in Node.js, Python or Go (Express, NestJS, FastAPI, Django): endpoints, services, data access, auth, tests.",
+   "when_to_use": "Invoke for handlers, slow endpoints or N+1 queries; schema-only design is ak-databases.",
+   "keywords": "[nodejs, python, go, api, rest, graphql]"
+  },
+  {
+   "name": "ak-better-auth",
+   "path": "ak-better-auth",
+   "description": "Add Better Auth (TypeScript): email/password, OAuth (Google, GitHub), 2FA/MFA, passkeys/WebAuthn, sessions, RBAC, rate limiting.",
+   "when_to_use": "Invoke when setting up or extending an app's authentication.",
+   "keywords": "[auth, oauth, 2fa, passkeys, sessions]"
+  },
+  {
+   "name": "ak-bootstrap",
+   "path": "ak-bootstrap",
+   "description": "Bootstrap web, mobile, CLI, API, MCP, WebMCP or library projects via ak-cook, ak-code-review, ak-enhance-ux-ax --auto and optional verified release; no planning.",
+   "when_to_use": "Invoke to start from scratch in auto, full, fast or parallel mode; --ask locks scope via ak-advise.",
+   "keywords": "[scaffold, project, setup, boilerplate]"
+  },
+  {
+   "name": "ak-brainstorm",
+   "path": "ak-brainstorm",
+   "description": "Turn unclear intent into an accepted outcome and compare viable approaches before delivery.",
+   "when_to_use": "Use when opening multi-step delivery or picking between viable fixes.",
+   "keywords": "[ideation, tradeoffs, decisions, intent, acceptance]"
+  },
+  {
+   "name": "ak-bro",
+   "path": "ak-bro",
+   "description": "Restate the assistant's last message in simpler, shorter, jargon-free language.",
+   "when_to_use": "Use when the user says ak-bro, simplify that, or say it plainly.",
+   "keywords": "[restate, simplify, plain-language, concise, jargon-free]"
+  },
+  {
+   "name": "ak-chrome-profile",
+   "path": "ak-chrome-profile",
+   "description": "Drive a real Google Chrome profile via Chrome DevTools MCP with the chrome-profile CLI, deterministic profile discovery and URL-anchor tab selection.",
+   "when_to_use": "Invoke when automation needs the user's own cookies or account.",
+   "keywords": "[chrome, browser, profile, mcp, devtools, automation, cookies]"
+  },
+  {
+   "name": "ak-code-review",
+   "path": "ak-code-review",
+   "description": "Review code for bugs, regressions, maintainability, reliability and verification gaps with evidence.",
+   "when_to_use": "Invoke for pending changes, a PR number, a commit hash or a codebase scan.",
+   "keywords": "[review, quality, verification, reliability]"
+  },
+  {
+   "name": "ak-codex-goal",
+   "path": "ak-codex-goal",
+   "description": "Guide long-running Codex /goal work to a verifiable stop condition, not generic iteration loops or multi-CLI orchestration.",
+   "when_to_use": "Use for goal mode, durable objectives or autonomous multi-turn runs.",
+   "keywords": "[codex, goal, autonomous, validation, long-running]"
+  },
+  {
+   "name": "ak-coding-level",
+   "path": "ak-coding-level",
+   "description": "Set the user's coding experience level to tune explanation depth, code complexity and response format; only on an explicit user request.",
+   "when_to_use": "Invoke only when the user explicitly asks to set or change their coding level; never infer one.",
+   "keywords": "[experience, level, explanation, format]"
+  },
+  {
+   "name": "ak-context-engineering",
+   "path": "ak-context-engineering",
+   "description": "Manage context, task budgets, compaction and model choice from outcome evidence, plus memory and agent systems.",
+   "when_to_use": "Invoke for token waste, context left, usage limits, long tasks, forgetful sessions or benchmark cost.",
+   "keywords": "[context, tokens, limits, memory, optimization, compaction, budget, benchmarks]"
+  },
+  {
+   "name": "ak-cook",
+   "path": "ak-cook",
+   "description": "Implement features, plans and fixes through a structured workflow.",
+   "when_to_use": "Invoke to implement known scope after requirements are clear.",
+   "keywords": "[implementation, workflow, feature, pipeline]"
+  },
+  {
+   "name": "ak-copywriting",
+   "path": "ak-copywriting",
+   "description": "Write conversion copy with headline templates, email patterns, landing page structures, CTA optimization, a CRO checklist and style extraction. Not for long-form website articles; those belong to the Marketing kit's SEO skill.",
+   "when_to_use": "Invoke for high-converting copy or a style from assets/writing-styles/.",
+   "keywords": "[copy, headlines, email, landing-page]"
+  },
+  {
+   "name": "ak-cti-expert",
+   "path": "ak-cti-expert",
+   "description": "Analyze threat intel and OSINT: domain and tenant recon, breach checks, username/email/phone lookups, image forensics, blockchain tracing, darknet checks.",
+   "when_to_use": "Invoke for exposure reviews, CVE lookup, threat models or reports.",
+   "keywords": "[osint, cti, threat-intelligence, recon, investigation, darknet, breach, forensics]"
+  },
+  {
+   "name": "ak-databases",
+   "path": "ak-databases",
+   "description": "Design schemas and SQL/NoSQL queries for MongoDB and PostgreSQL: aggregation, indexes, migrations, replication, performance, psql CLI.",
+   "when_to_use": "Invoke when database design, not app code, is the main work.",
+   "keywords": "[mongodb, postgresql, sql, schemas, queries]"
+  },
+  {
+   "name": "ak-debug",
+   "path": "ak-debug",
+   "description": "Debug failing or misbehaving code by proving the root cause before any fix; diagnose why something fails, gives wrong output or is flaky in CI.",
+   "when_to_use": "Invoke before editing code for any error, stack trace or failing test; writing new tests is ak-test.",
+   "keywords": "[debug, root-cause, bugs, test-failures]"
+  },
+  {
+   "name": "ak-deep-swe",
+   "path": "ak-deep-swe",
+   "description": "Benchmark a coding model on DeepSWE through Pier and OpenRouter.",
+   "when_to_use": "Invoke for a costed external run, not repository-local optimization.",
+   "keywords": "[benchmark, deepswe, pier, openrouter, evaluation]"
+  },
+  {
+   "name": "ak-deploy",
+   "path": "ak-deploy",
+   "description": "Deploy to Vercel, Netlify, Cloudflare, Railway, Fly.io, Render, Heroku, TOSE, Github Pages, AWS, GCP, Digital Ocean, Vultr, Coolify or Dokploy.",
+   "when_to_use": "Invoke to deploy, publish, go live or push to production; auto-detects the target and updates the existing deployment guide.",
+   "keywords": "[deploy, hosting, Vercel, Netlify, Cloudflare]"
+  },
+  {
+   "name": "ak-design",
+   "path": "ak-design",
+   "description": "Design brand identity, logos, banners, posters, design tokens and visual campaign assets.",
+   "when_to_use": "Invoke for brand systems or corporate identity; not for UI code patterns.",
+   "keywords": "[brand, logo, CIP, banners, posters, identity]"
+  },
+  {
+   "name": "ak-devops",
+   "path": "ak-devops",
+   "description": "Deploy to Cloudflare (Workers, R2, D1), Docker, GCP (Cloud Run, GKE) and Kubernetes (kubectl, Helm).",
+   "when_to_use": "Invoke for serverless, containers, CI/CD, GitOps or security audits.",
+   "keywords": "[cloudflare, docker, gcp, kubernetes, cicd]"
+  },
+  {
+   "name": "ak-diagram",
+   "path": "ak-diagram",
+   "description": "Compile typed JSON IR into validated interactive maps and HTML readers of architecture, workflows, sequences, dataflow or lifecycles.",
+   "when_to_use": "Invoke for grounded graph queries; whiteboards use ak-excalidraw, static charts ak-tech-graph, inline markdown ak-mermaidjs-v11.",
+   "keywords": "[diagram, archify, architecture, workflow, sequence, dataflow, lifecycle, interactive-map, system-map, visual-map, reader-runtime]"
+  },
+  {
+   "name": "ak-docs",
+   "path": "ak-docs",
+   "description": "Create, refresh, summarize or audit project docs and root CLAUDE.md/AGENTS.md, mining DO/DON'T rules from git/CI and --source markers.",
+   "when_to_use": "Invoke for docs upkeep; --preset classic fixes the layout and philosophy interviews need explicit opt-in.",
+   "keywords": "[documentation, init, update, summarize, audit, agent-context, claude-md, agents-md, agents, rules, git-history, ci-failures, source-mining, scout, preset, classic-layout, philosophy, product-principles]"
+  },
+  {
+   "name": "ak-docs-seeker",
+   "path": "ak-docs-seeker",
+   "description": "Search library and framework documentation through llms.txt (context7.com), including GitHub repository analysis.",
+   "when_to_use": "Invoke when current API docs or the latest library features are needed.",
+   "keywords": "[docs, llms-txt, api, library, context7]"
+  },
+  {
+   "name": "ak-document-skills",
+   "path": "ak-document-skills",
+   "description": "Read, create and edit Word (docx), PDF, PowerPoint (pptx) and Excel (xlsx) files: tables, forms, slide decks, spreadsheets, workbook formulas.",
+   "when_to_use": "Invoke for any Office file; it routes to the nested skill.",
+   "keywords": "[docx, pdf, pptx, xlsx, office, word, powerpoint, excel]"
+  },
+  {
+   "name": "ak-dogfood",
+   "path": "ak-dogfood",
+   "description": "Review this session for the skills it used, learn from its mistakes and slow paths, and improve those skills with concrete proposals; dry-run by default, --apply applies, --ask decides each proposal with the user. One skill's usage history is ak-skill-creator's; a git-history review is ak-retro's.",
+   "when_to_use": "Invoke at the end of a session, or when the user says dogfood, to turn what went wrong or slowly in this session into improvements of the skills it used.",
+   "keywords": "[dogfood, session, mistakes, improve, lessons, skills]"
+  },
+  {
+   "name": "ak-enhance-ux-ax",
+   "path": "ak-enhance-ux-ax",
+   "description": "Review a site or app for UX and AI-experience (AX), from brand recall to SEO/GEO surfaces like llms.txt, with ranked proposals and a DONE contract.",
+   "when_to_use": "Invoke to apply via --auto or iterate via --loop [N]; UI-only polish is ak-frontend-design, SEO/GEO-only audits or keyword research are ak-seo.",
+   "keywords": "[ux, ai-experience, geo, seo, llms-txt, brand, responsive]"
+  },
+  {
+   "name": "ak-excalidraw",
+   "path": "ak-excalidraw",
+   "description": "Create Excalidraw diagrams of architecture, data flow and workflows on a live MCP canvas or as .excalidraw JSON rendered by Playwright to PNG/SVG.",
+   "when_to_use": "Invoke for editable canvases or zero-config maps like \\\"diagram this repo\\\".",
+   "keywords": "[diagrams, architecture, flowcharts, whiteboard, SVG]"
+  },
+  {
+   "name": "ak-explain",
+   "path": "ak-explain",
+   "description": "Explain concepts, code, systems, errors and documents with grounded evidence; --eli5 adds analogies and --html visuals.",
+   "when_to_use": "Invoke when the user wants an explanation, walkthrough or mental model.",
+   "keywords": "[explain, walkthrough, mental-model, eli5, visual, html, code, concept, architecture]"
+  },
+  {
+   "name": "ak-fable-thinking",
+   "path": "ak-fable-thinking",
+   "description": "Reason by the Claude Fable 5.1 protocol: grounded claims, multi-hypothesis diagnosis, self-review, Floor checks for trick questions, Constraint Loops for exact formats.",
+   "when_to_use": "Invoke when being right beats being fast: root causes, reviews, architecture, strategy or contested claims.",
+   "keywords": "[reasoning, calibration, hypotheses, verification, rigor, evidence, fable-5, fable-5-1, constrained-writing, agentic, orchestration, subagents, runtimes, coding, research, security, vision, token-efficiency, skills, motion, animation, engineering-prose, engineering-standards, system-design, debugging, root-cause, solution-design, first-principles, sequential, creative]"
+  },
+  {
+   "name": "ak-find-skills",
+   "path": "ak-find-skills",
+   "description": "Discover or install agent skills, preferring the live installed catalog before external search.",
+   "when_to_use": "Invoke when the user seeks a capability or a verified gap blocks the task.",
+   "keywords": "[discover, install, skills, search]"
+  },
+  {
+   "name": "ak-fix",
+   "path": "ak-fix",
+   "description": "Fix bugs, test failures, type and lint errors, log errors, UI defects and CI/CD failures with intelligent routing.",
+   "when_to_use": "Invoke when there is a concrete bug, error, or CI failure.",
+   "keywords": "[bugfix, error, test-failure, CI, lint]"
+  },
+  {
+   "name": "ak-folder-context",
+   "path": "ak-folder-context",
+   "description": "Create a compact subfolder CLAUDE.md and linked AGENTS.md for durable local conventions.",
+   "when_to_use": "Use when a folder needs its own agent context, not root or general docs.",
+   "keywords": "[claude-md, agents-md, context, folder, conventions]"
+  },
+  {
+   "name": "ak-frontend-design",
+   "path": "ak-frontend-design",
+   "description": "Build polished frontend UI with art direction from a brief, design, screenshot or video, and audit live apps for UX polish.",
+   "when_to_use": "Invoke for landing pages, dashboards, 3D UI or UX audits.",
+   "keywords": "[ui, ux, design, art-direction, screenshots, ux-audit]"
+  },
+  {
+   "name": "ak-frontend-development",
+   "path": "ak-frontend-development",
+   "description": "Build React/TypeScript frontends with Suspense, lazy loading, useSuspenseQuery, MUI v7 and TanStack Router.",
+   "when_to_use": "Invoke for frontend components or performance work.",
+   "keywords": "[react, typescript, components, mui]"
+  },
+  {
+   "name": "ak-git",
+   "path": "ak-git",
+   "description": "Run Git staging, commits, pushes and merges with conventional commits, auto-split by type/scope, and secret scanning.",
+   "when_to_use": "Invoke for merges, PRs, stacked PRs, branch hygiene or release steps.",
+   "keywords": "[git, commits, staging, PR, merge, merge-pr, stack, stacked-prs, ci]"
+  },
+  {
+   "name": "ak-github",
+   "path": "ak-github",
+   "description": "Operate GitHub via gh CLI: deduped issues, labels, PRs (create, review, rebase, auto-merge), Projects, Actions CI/CD, org/repo/env/secret admin.",
+   "when_to_use": "Invoke to file or triage issues, manage a PR or inspect CI runs.",
+   "keywords": "[github, gh, issue, label, pr, pull request, projects, actions, ci, cd, workflow, org, repo, environment, secrets, auto-merge, rebase, triage]"
+  },
+  {
+   "name": "ak-gkg",
+   "path": "ak-gkg",
+   "description": "Navigate code semantically with GitLab Knowledge Graph in Ruby, Java, Kotlin, Python and TypeScript/JavaScript.",
+   "when_to_use": "Invoke for go-to-definition, find-usages, impact or architecture views.",
+   "keywords": "[code-analysis, knowledge-graph, gitlab]"
+  },
+  {
+   "name": "ak-goal-warmup",
+   "path": "ak-goal-warmup",
+   "description": "Prepare a long /goal or autonomous run: lock a user-approved Outcome Contract, plan without drift, preflight, hand off Ready/Blocked/Decision; never auto-starts /goal.",
+   "when_to_use": "Invoke before expensive multi-phase work when blockers must surface first.",
+   "keywords": "[goal, warmup, preflight, outcome-contract, readiness, codex-goal, long-running]"
+  },
+  {
+   "name": "ak-google-adk-python",
+   "path": "ak-google-adk-python",
+   "description": "Build AI agents with Google ADK Python: multi-agent workflows, A2A, MCP tools, state, callbacks and Vertex AI deployment.",
+   "when_to_use": "Invoke for ADK agent plugins, memory or evaluation.",
+   "keywords": "[google-adk, agents, a2a, mcp, vertex-ai]"
+  },
+  {
+   "name": "ak-graphify",
+   "path": "ak-graphify",
+   "description": "Build queryable knowledge graphs from code, docs, papers and images.",
+   "when_to_use": "Invoke when repeated relationship queries justify a reusable graph over native search.",
+   "keywords": "[knowledge-graph, code-analysis, tree-sitter, codebase-understanding, ast]"
+  },
+  {
+   "name": "ak-handoff",
+   "path": "ak-handoff",
+   "description": "Write a redacted Markdown continuation contract for a fresh coding agent; --dispatch --agent hands it to a chosen runtime via orchestrate.",
+   "when_to_use": "Use when switching sessions, models or runtimes; ak-watzup writes human status reports.",
+   "keywords": "[handoff, handover, dispatch, session, continuation, decisions, blockers, redaction]"
+  },
+  {
+   "name": "ak-help",
+   "path": "ak-help",
+   "description": "Open the AgentKit help index of skills, commands and workflows.",
+   "when_to_use": "Invoke when users ask how to use ak or which workflow to run.",
+   "keywords": "[help, index, commands, skills, usage]"
+  },
+  {
+   "name": "ak-hyperframes",
+   "path": "ak-hyperframes",
+   "description": "Wrap the HeyGen HyperFrames CLI to render short social videos, launch clips and motion graphics from HTML compositions.",
+   "when_to_use": "Invoke for HTML-first video; remotion is the React-based alternative.",
+   "keywords": "[video, hyperframes, heygen, html, vertical, social, motion-graphics]"
+  },
+  {
+   "name": "ak-interview-docs",
+   "path": "ak-interview-docs",
+   "description": "Turn a user's vision and decisions into durable docs (README, ADR, strategy, principles) through a guided interview.",
+   "when_to_use": "Use when the user's answers, not AI proposals, should be the document.",
+   "keywords": "[interview, documentation, adr, strategy, vision]"
+  },
+  {
+   "name": "ak-issue-to-plan",
+   "path": "ak-issue-to-plan",
+   "description": "Turn a GitHub issue into a validated plan: scout, pass a hard brainstorm gate, plan with --html --wiki, validate, red-team, push a plan branch.",
+   "when_to_use": "Invoke to plan from an issue in one command, stopping before implementation.",
+   "keywords": "[issue-to-plan, plan, scout, brainstorm, audit, gate, worktree, agentwiki, red-team, validate]"
+  },
+  {
+   "name": "ak-journal",
+   "path": "ak-journal",
+   "description": "Write chronological technical journals that preserve work history without replacing current docs or ADRs.",
+   "when_to_use": "Invoke for session reflection or change analysis.",
+   "keywords": "[journal, reflection, changes, session]"
+  },
+  {
+   "name": "ak-llms",
+   "path": "ak-llms",
+   "description": "Generate llms.txt, llms-full.txt and per-page .md variants from docs or a codebase scan per the llmstxt.org spec.",
+   "when_to_use": "Invoke for LLM-friendly site indexes or Markdown mirrors.",
+   "keywords": "[llms-txt, llms-full-txt, markdown-mirror, documentation, AI-context]"
+  },
+  {
+   "name": "ak-loop",
+   "path": "ak-loop",
+   "description": "Run N autonomous iterations against a mechanical metric, learning from git history and keeping or discarding changes; only on an explicit user request.",
+   "when_to_use": "Invoke only when the user explicitly asks to start an optimization loop on an objective metric; never self-start.",
+   "keywords": "[optimization, iteration, metrics, loop]"
+  },
+  {
+   "name": "ak-markdown-novel-viewer",
+   "path": "ak-markdown-novel-viewer",
+   "description": "View markdown in a calm, book-like reader served over HTTP.",
+   "when_to_use": "Invoke to read long RFCs, runbooks, specs or novels distraction-free.",
+   "keywords": "[markdown, viewer, reading, preview]"
+  },
+  {
+   "name": "ak-mcp-builder",
+   "path": "ak-mcp-builder",
+   "description": "Build, upgrade, test and publish MCP servers (spec 2026-07-28, TypeScript SDK v2, Python mcp v2 MCPServer), OAuth, evals, MCP Registry.",
+   "when_to_use": "Invoke for MCP server or tool design; not for configuring clients or calling existing servers.",
+   "keywords": "[MCP, server, tools, integration, TypeScript SDK, Python SDK, OAuth, MCP Registry]"
+  },
+  {
+   "name": "ak-media-processing",
+   "path": "ak-media-processing",
+   "description": "Process media with FFmpeg (video/audio), ImageMagick (images) and RMBG (AI background removal).",
+   "when_to_use": "Invoke for encoding, conversion, thumbnails, HLS/DASH streaming, or to compress and audit web video.",
+   "keywords": "[ffmpeg, imagemagick, video, audio, images]"
+  },
+  {
+   "name": "ak-mermaidjs-v11",
+   "path": "ak-mermaidjs-v11",
+   "description": "Create Mermaid.js v11 flowcharts and sequence, class, ER, Gantt, state, architecture, timeline or user-journey diagrams.",
+   "when_to_use": "Invoke when diagrams belong inline in Markdown.",
+   "keywords": "[mermaid, diagrams, flowcharts, charts]"
+  },
+  {
+   "name": "ak-mintlify",
+   "path": "ak-mintlify",
+   "description": "Build and maintain Mintlify docs sites: docs.json, MDX components, navigation, frontmatter, theming, OpenAPI/AsyncAPI, llms.txt, skill.md and deployment.",
+   "when_to_use": "Invoke for site structure work or local validation CLI checks.",
+   "keywords": "[docs-site, API-docs, MDX, Mintlify]"
+  },
+  {
+   "name": "ak-mobile-development",
+   "path": "ak-mobile-development",
+   "description": "Build iOS/Android apps in React Native, Flutter, Swift/SwiftUI or Kotlin/Jetpack Compose: UX, offline-first, app store deployment.",
+   "when_to_use": "Invoke when the target is a phone or tablet app.",
+   "keywords": "[react-native, flutter, swift, kotlin, ios]"
+  },
+  {
+   "name": "ak-orchestrate",
+   "path": "ak-orchestrate",
+   "description": "Run staged or parallel jobs as resumable sessions of this runtime, or opted-in live-verified runtimes and Pi, with worktrees, fallback, safety gates, a final arbiter.",
+   "when_to_use": "Invoke to route split work by capability, risk and quota, or to onboard Pi.",
+   "keywords": "[orchestrate, headless, multi-agent, sessions, session-first, cross-runtime, quota, fallback, pi, pi-sessions, onboarding, live-routing, model-routing, capability, risk, worktree, resume, parallel, arbiter]"
+  },
+  {
+   "name": "ak-page-builder",
+   "path": "ak-page-builder",
+   "description": "Build, extend or operate an agent-operated page builder from project components: resizable widgets, touch editors, previews, publishing.",
+   "when_to_use": "Invoke when no operator skill exists yet; not for one-off page design or a generic API wrapper.",
+   "keywords": "[page-builder, blocks, editor, responsive, mcp, publishing]"
+  },
+  {
+   "name": "ak-payment-integration",
+   "path": "ak-payment-integration",
+   "description": "Integrate SePay and PayFS (Vietnamese bank transfers, VietQR), Polar, Stripe, Creem, Dodo Payments, Lemon Squeezy, Paddle or PayPal.",
+   "when_to_use": "Invoke for checkout, webhooks, subscriptions, usage billing or license keys.",
+   "keywords": "[payments, stripe, polar, creem, dodo-payments, lemonsqueezy, paddle, paypal, sepay, payfs, webhooks, qr]"
+  },
+  {
+   "name": "ak-plan",
+   "path": "ak-plan",
+   "description": "Create, validate or review implementation plans with acceptance criteria and executable phases; cook implements them.",
+   "when_to_use": "Invoke when work needs phases, architecture or a roadmap.",
+   "keywords": "[planning, architecture, phases, roadmap, html, github, wiki, agentwiki, publish]"
+  },
+  {
+   "name": "ak-plans-kanban",
+   "path": "ak-plans-kanban",
+   "description": "Open the AgentKit plans dashboard in the CLI config UI.",
+   "when_to_use": "Invoke for plan kanban, progress, timelines or jumping into plan files.",
+   "keywords": "[plans, dashboard, kanban, progress, timeline]"
+  },
+  {
+   "name": "ak-predict",
+   "path": "ak-predict",
+   "description": "Have 5 expert personas debate a change to catch architecture, security, performance and UX issues early.",
+   "when_to_use": "Invoke before major features or risky changes.",
+   "keywords": "[prediction, debate, review, risk]"
+  },
+  {
+   "name": "ak-preview",
+   "path": "ak-preview",
+   "description": "View files or generate visual explanations, slides and diagrams such as code walkthroughs or HTML/Markdown presentations.",
+   "when_to_use": "Invoke for file previews or architecture visualization.",
+   "keywords": "[preview, visual, slides, diagrams, HTML]"
+  },
+  {
+   "name": "ak-problem-solving",
+   "path": "ak-problem-solving",
+   "description": "Apply systematic techniques when stuck: complexity spirals, innovation blocks, recurring patterns, assumptions, simplification or scale.",
+   "when_to_use": "Invoke for structured reframing of a blocked problem.",
+   "keywords": "[problem-solving, stuck, patterns, simplify]"
+  },
+  {
+   "name": "ak-project-management",
+   "path": "ak-project-management",
+   "description": "Track progress and plan statuses, coordinate runtime work, report, and keep cross-session continuity.",
+   "when_to_use": "Invoke when work spans sessions or needs a handoff.",
+   "keywords": "[project, progress, status, reports]"
+  },
+  {
+   "name": "ak-project-organization",
+   "path": "ak-project-organization",
+   "description": "Organize files, directories and content structure in any project.",
+   "when_to_use": "Invoke when explicitly reorganizing layout or assets; not for ordinary file creation.",
+   "keywords": "[files, directories, structure, layout]"
+  },
+  {
+   "name": "ak-react-best-practices",
+   "path": "ak-react-best-practices",
+   "description": "Apply Vercel Engineering's React and Next.js performance patterns.",
+   "when_to_use": "Invoke for component optimization, rendering performance or bundle analysis.",
+   "keywords": "[react, nextjs, performance, vercel]"
+  },
+  {
+   "name": "ak-remotion",
+   "path": "ak-remotion",
+   "description": "Build programmatic video with Remotion in React, including animated sequences and data-driven renders.",
+   "when_to_use": "Invoke for React-based video generation.",
+   "keywords": "[video, react, remotion, rendering]"
+  },
+  {
+   "name": "ak-repomix",
+   "path": "ak-repomix",
+   "description": "Pack repositories into AI-friendly XML, Markdown or plain-text files with Repomix.",
+   "when_to_use": "Invoke for onboarding, LLM context, security audits or library analysis.",
+   "keywords": "[codebase, pack, snapshot, llm-context]"
+  },
+  {
+   "name": "ak-research",
+   "path": "ak-research",
+   "description": "Research technical solutions, analyze architectures and gather requirements.",
+   "when_to_use": "Invoke before implementation to evaluate technology or best practices.",
+   "keywords": "[research, evaluation, analysis, solutions]"
+  },
+  {
+   "name": "ak-research-prompt",
+   "path": "ak-research-prompt",
+   "description": "Draft a self-contained research brief for a human or AI researcher.",
+   "when_to_use": "Use when asked for a research prompt to hand off, not the research.",
+   "keywords": "[research, brief, prompt, sources, evidence]"
+  },
+  {
+   "name": "ak-retro",
+   "path": "ak-retro",
+   "description": "Generate data-driven sprint retrospectives from any solo or team git history.",
+   "when_to_use": "Invoke for sprint or quarterly reviews, code health or team velocity.",
+   "keywords": "[retrospective, sprint, metrics, review]"
+  },
+  {
+   "name": "ak-review-pr",
+   "path": "ak-review-pr",
+   "description": "Review GitHub PRs for correctness, regressions and security; fix, reply and merge modes authorize those steps.",
+   "when_to_use": "Invoke for PR numbers or URLs, to fix findings, post the review back to GitHub or merge when ready and watch CI.",
+   "keywords": "[pr, pull request, review, github, gh, fix, reply, merge, ci, anti-slop, ai-slop, multi-pr, graphql, rest, cloud-environment]"
+  },
+  {
+   "name": "ak-scenario",
+   "path": "ak-scenario",
+   "description": "Generate edge cases and test scenarios by decomposing a feature across 12 dimensions.",
+   "when_to_use": "Invoke for risk discovery, QA planning or regression design.",
+   "keywords": "[edge-cases, test-scenarios, dimensions, saturation, iterations]"
+  },
+  {
+   "name": "ak-scout",
+   "path": "ak-scout",
+   "description": "Scout a codebase fast with native search, optional Explore agents and user-permitted OpenCode probes.",
+   "when_to_use": "Invoke for file discovery, task context or scoped searches.",
+   "keywords": "[codebase, scouting, file-discovery, search]"
+  },
+  {
+   "name": "ak-security",
+   "path": "ak-security",
+   "description": "Audit code and dependencies for vulnerabilities, OWASP issues, leaked secrets and vulnerable packages, with optional STRIDE and auto-fix.",
+   "when_to_use": "Invoke for a security review, CVE dependency check or leaked-credential removal.",
+   "keywords": "[security, secrets, vulnerabilities, dependencies, STRIDE, OWASP, audit, red-team, penetration-testing, vulnerability-discovery]"
+  },
+  {
+   "name": "ak-shader",
+   "path": "ak-shader",
+   "description": "Write GLSL fragment shaders: SDF shapes, Perlin/simplex/cellular noise, fBm, HSB/RGB color, matrices, gradients, motion.",
+   "when_to_use": "Invoke for procedural art, textures, WebGL or Three.js shader effects.",
+   "keywords": "[glsl, shaders, procedural, webgl]"
+  },
+  {
+   "name": "ak-ship",
+   "path": "ak-ship",
+   "description": "Ship a completed branch via tests, review, commit, push and PR, with official/beta aliases, Kongming advice and reviewed merge plus CI convergence.",
+   "when_to_use": "Invoke when work is done and needs a PR.",
+   "keywords": "[ship, PR, merge, push, release, advice, kongming, review-pr]"
+  },
+  {
+   "name": "ak-shopify",
+   "path": "ak-shopify",
+   "description": "Build Shopify apps, extensions and themes with Shopify CLI, GraphQL/REST APIs, Polaris UI and Liquid.",
+   "when_to_use": "Invoke for checkout customization, webhooks or billing integration.",
+   "keywords": "[shopify, polaris, liquid, checkout]"
+  },
+  {
+   "name": "ak-show-off",
+   "path": "ak-show-off",
+   "description": "Create preference-aware self-contained HTML pages that showcase work.",
+   "when_to_use": "Invoke for demos, visual presentations or interactive showcases.",
+   "keywords": "[HTML, showcase, demo, presentation]"
+  },
+  {
+   "name": "ak-skill-creator",
+   "path": "ak-skill-creator",
+   "description": "Create, update, audit, validate and package agent skills and their SKILL.md resources, or diagnose skill routing; not for implementing CLI or MCP servers.",
+   "when_to_use": "Use when diagnosing skill routing, activation or outputs.",
+   "keywords": "[skills, authoring, audit, routing, evaluation]"
+  },
+  {
+   "name": "ak-sowat",
+   "path": "ak-sowat",
+   "description": "Analyze recent work and related issues like a product owner to pick high-impact next steps and challenge weak priorities.",
+   "when_to_use": "Invoke after implementation or when asked what matters most.",
+   "keywords": "[product, impact, priorities, next-steps, issues, strategy, outcome]"
+  },
+  {
+   "name": "ak-stitch",
+   "path": "ak-stitch",
+   "description": "Generate AI UI designs from text prompts with Google Stitch and export Tailwind, HTML or DESIGN.md for design-to-code.",
+   "when_to_use": "Invoke for rapid prototyping or design exploration.",
+   "keywords": "[Stitch, UI-generation, prototyping, Tailwind]"
+  },
+  {
+   "name": "ak-sumup",
+   "path": "ak-sumup",
+   "description": "Summarize completed implementation: failures, workarounds, decisions, behavior, architecture, usage and follow-ups.",
+   "when_to_use": "Invoke after implementation or for a technical recap of what changed, how it works or what remains.",
+   "keywords": "[summary, implementation, recap, architecture, user-flow, decisions, follow-ups]"
+  },
+  {
+   "name": "ak-tanstack",
+   "path": "ak-tanstack",
+   "description": "Build with TanStack Start (full-stack React), TanStack Form (headless forms) and TanStack AI (streaming chat).",
+   "when_to_use": "Invoke for TanStack Router routes, server functions or form validation.",
+   "keywords": "[tanstack, start, form, ai, router]"
+  },
+  {
+   "name": "ak-team",
+   "path": "ak-team",
+   "description": "Orchestrate Agent Teams of independent teammates for parallel multi-session work.",
+   "when_to_use": "Invoke for research, build, review or debug work split across teammates.",
+   "keywords": "[agents, parallel, multi-session, collaboration]"
+  },
+  {
+   "name": "ak-tech-graph",
+   "path": "ak-tech-graph",
+   "description": "Generate publish-grade SVG+PNG technical diagrams such as architecture, data flow, flowchart, sequence or concept maps in 7 visual styles.",
+   "when_to_use": "Invoke for illustrated diagrams; use /ak-preview --diagram to self-review, /ak-mermaidjs-v11 for inline docs.",
+   "keywords": "[diagrams, architecture, flowchart, sequence, svg, png, agent, memory, visualization]"
+  },
+  {
+   "name": "ak-test",
+   "path": "ak-test",
+   "description": "Run unit, integration, e2e and UI tests with coverage analysis, build verification, visual regression and QA reports.",
+   "when_to_use": "Invoke for running or designing validation suites.",
+   "keywords": "[test, unit, integration, e2e, coverage]"
+  },
+  {
+   "name": "ak-threejs",
+   "path": "ak-threejs",
+   "description": "Build 3D web experiences with Three.js: WebGL/WebGPU scenes, GLTF models, animations, physics and VR/XR.",
+   "when_to_use": "Invoke when a page needs real-time 3D.",
+   "keywords": "[threejs, 3d, webgl, webgpu, gltf]"
+  },
+  {
+   "name": "ak-ui-styling",
+   "path": "ak-ui-styling",
+   "description": "Style UIs with shadcn/ui (Radix UI + Tailwind CSS): accessible components, themes, dark mode, responsive layouts, design systems.",
+   "when_to_use": "Invoke for component styling or color customization.",
+   "keywords": "[shadcn, radix, tailwind, themes]"
+  },
+  {
+   "name": "ak-ui-ux-pro-max",
+   "path": "ak-ui-ux-pro-max",
+   "description": "Guide web and mobile UI/UX design systems across React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui and HTML/CSS.",
+   "when_to_use": "Invoke for color, typography, accessibility or UI guideline reviews.",
+   "keywords": "[ui-ux, styles, palettes, fonts, ui-review, accessibility, ux-audit]"
+  },
+  {
+   "name": "ak-vault",
+   "path": "ak-vault",
+   "description": "Store, find, sync, rotate, and use secrets (API keys, tokens, .env values) through AgentKit's `ak secrets` vault without ever printing a value, while honoring a user's recorded choice of .env files or another secret manager. Use when a task touches a credential, a .env.* file, or a deploy or API call that needs a key.",
+   "when_to_use": "Invoke when a task stores, finds, rotates, syncs, imports, or uses a credential, or meets .env.* files. It reads the recorded secret store choice first and asks at most once.",
+   "keywords": "[secrets, vault, credentials, api-key, token, dotenv, env-file, ak-secrets, sync, rotate, import-env]"
+  },
+  {
+   "name": "ak-vibe",
+   "path": "ak-vibe",
+   "description": "Run the vibe pipeline to PR readiness: worktree, plan, cook/fix, code-review, ship, review-pr; --both ships beta then stable, --ultra verifies, --advice uses kongming.",
+   "when_to_use": "Invoke to take a GitHub issue or request through shipping, merge and CI convergence.",
+   "keywords": "[vibe, pipeline, autonomous, ship, worktree, plan, cook, fix, review-pr, ci, advice, kongming, ultra, debug, research, test, docs]"
+  },
+  {
+   "name": "ak-watzup",
+   "path": "ak-watzup",
+   "description": "Write short handoff reports from Git branches, remote refs, worktrees, unfinished plans and roadmap docs with ranked next steps.",
+   "when_to_use": "Invoke for what's in flight, detached worktrees or end-of-session status.",
+   "keywords": "[session, wrap-up, changes, review, worktree, branches, plans, roadmap, priority, next-steps]"
+  },
+  {
+   "name": "ak-web-frameworks",
+   "path": "ak-web-frameworks",
+   "description": "Build Next.js (App Router, RSC, SSR, ISR) React apps, Turborepo monorepos and SEO/GEO surfaces: sitemap, robots, llms.txt, .md pages, social cards, JSON-LD.",
+   "when_to_use": "Invoke for server rendering, build caching, shared dependencies or open-in-AI actions.",
+   "keywords": "[nextjs, turborepo, ssr, isr, rsc, seo, llms-txt, open-graph]"
+  },
+  {
+   "name": "ak-web-testing",
+   "path": "ak-web-testing",
+   "description": "Test web apps with Playwright, Vitest and k6: E2E, unit, integration, load, security, visual and a11y.",
+   "when_to_use": "Invoke for flakiness, Core Web Vitals, mobile gestures or cross-browser runs.",
+   "keywords": "[Playwright, Vitest, k6, e2e, load-testing]"
+  },
+  {
+   "name": "ak-webmcp",
+   "path": "ak-webmcp",
+   "description": "Build agent-ready websites with browser WebMCP tools, schemas, safety annotations and evals; server MCP belongs to ak-mcp-builder.",
+   "when_to_use": "Invoke to expose page actions to in-browser AI agents via document.modelContext.",
+   "keywords": "[webmcp, model-context, browser-agents, document-modelcontext, agentic-web]"
+  },
+  {
+   "name": "ak-worktree",
+   "path": "ak-worktree",
+   "description": "Create, inspect and clean isolated git worktrees, including monorepo and submodule workflows.",
+   "when_to_use": "Invoke for feature isolation, health audits or stale cleanup.",
+   "keywords": "[worktree, parallel, monorepo, isolation]"
+  },
+  {
+   "name": "ak-xia",
+   "path": "ak-xia",
+   "description": "Extract, compare, port or adapt a feature from a GitHub or local repository into the current project.",
+   "when_to_use": "Invoke to port another repo's feature; triggers: 'port from', 'clone feature from', 'like how X does it', 'xia'.",
+   "keywords": "[port, extract, compare, feature, repo]"
+  },
+  {
+   "name": "hyperframes",
+   "path": "hyperframes",
+   "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+   "when_to_use": "",
+   "keywords": ""
+  },
+  {
+   "name": "md3-design",
+   "path": "md3-design",
+   "description": "Design, redesign, audit, or fix Material 3 (M3 Expressive) Android Jetpack Compose UI. Use for new screens/apps, UI redesigns, component or UI audits, targeted small fixes such as a Switch or row control, and explicitly requested Essentials-style utility UIs. Routes to minimal references per task for English and Vietnamese prompts. Not for Flutter, web, iOS, or Material Views/XML UI.",
+   "when_to_use": "Use when designing, redesigning, auditing, or fixing Material 3 / M3 Expressive Android Jetpack Compose UI, including single-component fixes and explicitly requested Essentials-style patterns.",
+   "keywords": "[material-3, m3-expressive, jetpack-compose, android, ui-design, ui-audit]"
+  },
+  {
+   "name": "orca-cli",
+   "path": "orca-cli",
+   "description": ">-",
+   "when_to_use": "",
+   "keywords": ""
+  },
+  {
+   "name": "orca-computer-use",
+   "path": "orca-computer-use",
+   "description": ">-",
+   "when_to_use": "",
+   "keywords": ""
+  },
+  {
+   "name": "orchestration",
+   "path": "orchestration",
+   "description": ">-",
+   "when_to_use": "",
+   "keywords": ""
+  }
+ ]
+}

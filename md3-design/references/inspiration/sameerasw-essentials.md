@@ -32,3 +32,13 @@ The existing `md3-design` installations were extracted from this app. Auditing u
 ## Takeaway for the skill
 
 Mine it for **optional** components and interaction patterns (grouped settings, adaptive list-detail, haptic preference), but choose components from the task and official M3. Always include MIT attribution if reusing code.
+
+## Optional installer and old-kit migration
+
+Three rewritten, state-hoisted helpers (`GroupedSettings.kt`, `AdaptiveListDetail.kt`, `FloatingPillToolbar.kt`) live under `assets/essentials/` with MIT attribution in `NOTICE.md` and a manifest of verified hashes. Install them only on an explicit Essentials-style request:
+
+```bash
+python scripts/install_essentials.py --module app --package com.acme.demo --dry-run
+```
+
+The old `assets/kotlin/` kit and `install_essentials_ui.py` are retired. Keep the host app's theme/navigation, delete old-kit files only when unreferenced, and install at most the matching group. See [assets/essentials/README.md](../../assets/essentials/README.md) for safety rules and migration steps.

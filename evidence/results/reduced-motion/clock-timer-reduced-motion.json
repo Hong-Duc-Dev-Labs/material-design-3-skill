@@ -1,0 +1,104 @@
+{
+  "recorded_at": "2026-12-15T07:08:18.796980+00:00",
+  "slug": "clock-timer",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/clock-timer-reduced.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/clock-timer/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "b6e70bf3e8b0e04b8c43c793519de7db55c864dcfa3b49414cc03141d98874c7",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/clock-timer",
+  "source_tree_sha256": "07c0825b3db2f0c9b1053fc728b0adb2df79aa43011ed2d4cb6a96ccd915b099",
+  "package": "com.md3eval.tempo",
+  "recording": "",
+  "recording_sha256": "",
+  "duration_seconds": 14,
+  "animator_duration_scale": "0",
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "Pasta"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Pasta",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[224,481][337,537]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Pause"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        746,
+        810
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Paused"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Paused",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1112,473][1208,513]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Start"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        746,
+        810
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Running"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Running",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1100,473][1208,513]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "0"
+  }
+}

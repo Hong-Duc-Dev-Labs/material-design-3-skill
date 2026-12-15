@@ -32,9 +32,9 @@ class SelectionCompatibilityTests(unittest.TestCase):
         expressive_ids = [brief["id"] for brief in expressive["components"]]
         baseline_ids = [brief["id"] for brief in baseline["components"]]
 
-        # Expressive branch must select SplitButton, not collapse to fallback.
+        # Expressive branch must select SplitButtonLayout, not collapse to fallback.
         self.assertEqual(expressive["branch"]["components"], ["split-button"])
-        self.assertIn("SplitButton", expressive["branch"]["symbols"])
+        self.assertIn("SplitButtonLayout", expressive["branch"]["symbols"])
         self.assertEqual(expressive_ids, ["split-button"])
         self.assertNotIn("buttons", expressive_ids)
         self.assertNotIn("menus", expressive_ids)
@@ -50,8 +50,8 @@ class SelectionCompatibilityTests(unittest.TestCase):
         self.assertNotEqual(expressive["branch"]["symbols"], baseline["branch"]["symbols"])
 
         expressive_compose = expressive["components"][0]["compose"]
-        self.assertEqual(expressive_compose["symbol"], "SplitButton")
-        self.assertEqual(expressive_compose["import"], "androidx.compose.material3.SplitButton")
+        self.assertEqual(expressive_compose["symbol"], "SplitButtonLayout")
+        self.assertEqual(expressive_compose["import"], "androidx.compose.material3.SplitButtonLayout")
         self.assertIsNone(expressive_compose["opt_in"])
         baseline_buttons = next(b for b in baseline["components"] if b["id"] == "buttons")
         baseline_menus = next(b for b in baseline["components"] if b["id"] == "menus")
@@ -87,7 +87,7 @@ class SelectionCompatibilityTests(unittest.TestCase):
         self.assertEqual(len(briefs), 1)
         brief = briefs[0]
         compose = brief["compose"]
-        self.assertEqual(compose["import"], "androidx.compose.material3.SplitButton")
+        self.assertEqual(compose["import"], "androidx.compose.material3.SplitButtonLayout")
         self.assertEqual(compose["fallback"]["import"], "androidx.compose.material3.Button")
         self.assertIn("DropdownMenu", compose["fallback"]["minimal_snippet"])
         self.assertIn("MaterialTheme.motionScheme", brief["motion"]["compose_api"])
@@ -125,7 +125,7 @@ class SelectionCompatibilityTests(unittest.TestCase):
             )
         self.assertEqual(code, 0)
         text = stream.getvalue()
-        self.assertIn("androidx.compose.material3.SplitButton", text)
+        self.assertIn("androidx.compose.material3.SplitButtonLayout", text)
         self.assertIn("fallback", text.lower())
         self.assertIn("spring(dampingRatio", text)
 
@@ -145,7 +145,7 @@ class SelectionCompatibilityTests(unittest.TestCase):
         self.assertEqual(code, 0)
         payload = json.loads(json_stream.getvalue())
         self.assertEqual(payload["branch"]["components"], ["split-button"])
-        self.assertEqual(payload["components"][0]["compose"]["symbol"], "SplitButton")
+        self.assertEqual(payload["components"][0]["compose"]["symbol"], "SplitButtonLayout")
 
         baseline_stream = io.StringIO()
         with contextlib.redirect_stdout(baseline_stream):

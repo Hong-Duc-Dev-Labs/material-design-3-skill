@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"assert": {"text": "Pasta"}},
+    {"tap": {"text": "Pause"}},
+    {"assert": {"text": "Paused"}},
+    {"tap": {"text": "Start"}},
+    {"assert": {"text": "Running"}}
+  ]
+}

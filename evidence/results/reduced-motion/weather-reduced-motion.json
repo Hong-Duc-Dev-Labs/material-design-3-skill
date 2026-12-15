@@ -1,0 +1,104 @@
+{
+  "recorded_at": "2026-12-15T07:08:56.192737+00:00",
+  "slug": "weather",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/weather-reduced.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/weather/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "f96e4d76d9e779f7da313f97bff1fcd94f664e4b62892a940132b65ff7b5b82a",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/weather",
+  "source_tree_sha256": "84f37744b26eeb951ee62d6a2bc0025d1e1323adf577d962722cfb8341d0c198",
+  "package": "com.md3eval.skyline",
+  "recording": "",
+  "recording_sha256": "",
+  "duration_seconds": 14,
+  "animator_duration_scale": "0",
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "24\u00b0C"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "24\u00b0C",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[944,308][1139,413]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Da Nang"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        219,
+        484
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "29\u00b0C"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "29\u00b0C",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[944,308][1139,413]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Refresh"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2214,
+        881
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Updated just now"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Updated just now",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[912,861][2088,901]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "0"
+  }
+}

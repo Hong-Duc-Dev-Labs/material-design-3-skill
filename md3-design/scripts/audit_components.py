@@ -48,11 +48,11 @@ RULES = (
         "suggestion": "MaterialTheme.motionScheme",
     },
     {
-        "symbol": "SplitButtonLayout",
-        "scope": "all",
-        "kind": "deprecated_rename",
-        "reason": "SplitButtonLayout was replaced by SplitButton in Material3 1.5.0.",
-        "suggestion": "SplitButton",
+        "symbol": "SplitButton",
+        "scope": "expressive",
+        "kind": "alpha_only_removed",
+        "reason": "Top-level SplitButton existed only in 1.5.0-alpha26 and was removed before Material3 1.5.0 stable; stable uses SplitButtonLayout + SplitButtonDefaults.",
+        "suggestion": "SplitButtonLayout",
     },
     {
         "symbol": "BottomAppBar",

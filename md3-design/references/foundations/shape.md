@@ -26,7 +26,7 @@ Sources (read 2026-12-15):
 2. **Apply by component intent, through `MaterialTheme.shapes` tokens** (`extraSmall`, `small`, `medium`, `large`, `extraLarge`, plus size-increased tokens in newer Material3). Buttons are typically mapped to full/rounded shapes; cards/sheets use medium/large family; chips and small controls use smaller radii. The old skill's `4/12/16/20/28` override is an Essentials product choice, **not** the full M3 scale.
 3. **Asymmetric shapes/inner corners:** compare closely grouped items (menus, split buttons, connected button groups); inner corners use individual corner tokens (e.g. outer 28dp, inner 8dp for connected runs). Keep relative radii consistent.
 4. **Nested corners need optical roundness:** `outer radius - padding = inner radius`. Don't give a nested child the same radius as its parent.
-5. **Shape morph / shape library:** M3 Expressive adds 35 shapes and morphing between shapes (loading indicator, connected button groups, pressed/selected buttons). Use morph to connect state/function, not as decoration. In Material3 1.5.0, `MaterialShapes` / `toShape` / `toPath` are **experimental**; shape morph uses the expressive motion scheme by default (can switch to standard).
+5. **Shape morph / shape library:** M3 Expressive adds 35 shapes and morphing between shapes (loading indicator, connected button groups, pressed/selected buttons). Use morph to connect state/function, not as decoration. In Material3 1.5.0, `MaterialShapes` / `toShape` / `toPath` are **experimental** (`@OptIn(ExperimentalMaterial3ExpressiveApi::class)`, verified in the 1.5.0 AAR); shape morph uses the expressive motion scheme by default (can switch to standard). For custom morphs, `androidx.graphics.shapes` (`RoundedPolygon`, `Morph`, `androidx.graphics.shapes:1.0.1`, already a Material3 1.5.0 dependency) only morphs contiguous rounded polygons with cubic edges: it matches curves by proximity/feature mapping and splits curves when vertex counts differ, so do not expect clean interpolation between arbitrary `Path`s. Drive `Morph` progress with a spatial spring and show a static end shape under reduced motion. (bunpod implements the same algorithm for Flutter — reference for behavior, not Compose code.)
 6. **Custom shapes are for emphasis:** use them sparingly on hero/visual elements; avoid unconventional shapes on text-heavy or information-dense containers.
 7. **Cut vs rounded:** cut corners clip content more; add padding in dense components if using cut shapes. Avoid large/full radii on information-dense cards.
 
@@ -47,7 +47,8 @@ Surface(shape = MaterialTheme.shapes.large) { /* ... */ }
 - Using abstract library shapes behind paragraphs of text.
 - Remapping all component shapes to one custom radius; breaks hierarchy and accessibility of boundaries.
 - Inconsistent outer/inner radius in connected button groups or split buttons.
-- Treating `MaterialShapes` as stable API without experimental opt-in/version check.
+- Treating `MaterialShapes` as stable API without experimental opt-in/version check (`MaterialShapes` still needs `@OptIn(ExperimentalMaterial3ExpressiveApi::class)` in 1.5.0).
+- Morphing arbitrary `Path`s/shapes with mismatched structure and expecting a clean transition; use `RoundedPolygon` + `Morph`.
 
 ## Verification checklist
 

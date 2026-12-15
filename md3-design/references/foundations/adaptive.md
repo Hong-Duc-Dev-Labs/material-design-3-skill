@@ -6,11 +6,13 @@ Sources (read 2026-12-15):
 - https://m3.material.io/components/navigation-bar/overview, `/navigation-rail/overview`, `/navigation-drawer/overview`
 - https://m3.material.io/components/toolbars/overview
 - https://developer.android.com/jetpack/androidx/releases/compose-material3 (adaptive navigation suite)
+- https://m3.material.io/blog/whats-new-at-io26 (I/O 2026 expressive layout scaffold, spacing system, device guidance)
+- https://m3.material.io/blog/material-is-compose-first (Compose-first, adaptive/navigation3 integration)
 - `evidence/baseline/github-repos-audit.md` (reference repo breakpoint implementations)
 
 ## Decisions
 
-1. **Use five width breakpoints** (previously called window size classes):
+1. **Use five width breakpoints** (older docs call these window size classes):
 
 | Breakpoint | Width | Common devices | Panes | Navigation |
 |---|---|---|---|---|
@@ -27,10 +29,11 @@ Height breakpoints (compact/medium/expanded) also exist on Android for unusually
 4. **Navigation choice follows breakpoint/device:**
    - Compact/medium: navigation bar (3–5 destinations equal importance) or modal navigation rail.
    - Medium–extra-large: navigation rail (3–7 destinations + optional FAB), collapsed/expanded; expanded rail replaces navigation drawer.
-   - Navigation drawer is no longer recommended in M3 Expressive; toolbar (docked/floating) shouldn't appear at the same time as a navigation bar.
-5. **Compose implementation:** use AndroidX adaptive libraries (`androidx.compose.material3.adaptive`, `currentWindowAdaptiveInfoV2`, window size class / navigation suite) rather than hardcoding `LocalConfiguration.screenWidthDp` thresholds; react to window resize, multi-window, unfolding, and hinge posture (list-detail scenes can split around vertical hinges). `material3-window-size-class:1.5.0` and `material3-adaptive-navigation-suite:1.6.0-alpha02` are the current artifacts listed by AndroidX.
+   - Navigation drawer is not recommended in M3 Expressive; toolbar (docked/floating) shouldn't appear at the same time as a navigation bar.
+5. **Compose implementation:** use AndroidX adaptive libraries (`androidx.compose.material3.adaptive`, `currentWindowAdaptiveInfoV2`, window size class / navigation suite) rather than hardcoding `LocalConfiguration.screenWidthDp` thresholds; react to window resize, multi-window, unfolding, and hinge posture (list-detail scenes can split around vertical hinges). `material3-window-size-class:1.5.0` and `material3-adaptive-navigation-suite:1.6.0-alpha02` are the current artifacts listed by AndroidX. Material Adaptive is being integrated with Navigation3 metadata so one adaptive scaffold can drive navigation across window sizes; keep navigation intent in screen destinations instead of duplicating shells per breakpoint.
 6. **Wide layout quality:** constrain reading width (e.g. settings detail pane), use two/three panes for related content, keep touch targets and content density appropriate; don't simply stretch phone columns.
 7. **Insets & orientation:** handle rotation/window resize without losing state; apply insets once per window; test compact portrait, compact landscape/medium, and wide expanded/large.
+8. **I/O 2026 direction:** the expressive layout scaffold adds spacing tokens that adapt margins, padding, and gaps to device type and density (see [spacing.md](spacing.md)). Watches and XR have their own guidance; this skill targets phone/tablet/desktop-width Compose windows, so do not invent watch/XR layouts without consulting that guidance.
 
 Reference repo notes:
 - Expressive Clock uses only two classes at 600×600dp (`AppWindowSizeInfo`) — fine as a minimal demo but not full M3 adaptive guidance.
@@ -41,7 +44,7 @@ Reference repo notes:
 
 - One phone column stretched across a 1280dp window (rows/switches spanning entire width).
 - Two dense panes forced at 600–839dp (medium) where content needs full width.
-- Using navigation drawer on expanded windows instead of expanded rail (no longer recommended).
+- Using navigation drawer on expanded windows instead of expanded rail (not recommended in Expressive).
 - Showing bottom navigation bar + floating toolbar simultaneously, or rail + drawer.
 - Hardcoding `orientation`/`swift` device checks instead of window breakpoints; ignoring resizable windows.
 - Losing selected city/file/settings state on resize/rotation.

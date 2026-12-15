@@ -40,13 +40,13 @@ class AuditComponentsTests(unittest.TestCase):
                     "import androidx.compose.material3.BottomAppBar",
                     "import androidx.compose.material3.SegmentedButton",
                     "import androidx.compose.material3.LocalMotionScheme",
-                    "import androidx.compose.material3.SplitButtonLayout",
+                    "import androidx.compose.material3.SplitButton",
                     "",
                     "fun Demo() {",
                     "    BottomAppBar { }",
                     "    SegmentedButton(selected = true, onClick = {}, shape = SegmentedButtonDefaults.itemShape(0, 1)) { }",
                     "    val scheme = LocalMotionScheme.current",
-                    "    SplitButtonLayout { }",
+                    "    SplitButton(leadingButton = {}, trailingButton = {})",
                     "}",
                     "",
                 ]
@@ -58,7 +58,7 @@ class AuditComponentsTests(unittest.TestCase):
         self.assertIn("BottomAppBar", symbols)
         self.assertIn("SegmentedButton", symbols)
         self.assertIn("LocalMotionScheme", symbols)
-        self.assertIn("SplitButtonLayout", symbols)
+        self.assertIn("SplitButton", symbols)
         for finding in findings:
             self.assertIn("file", finding)
             self.assertIsInstance(finding["line"], int)
@@ -68,9 +68,9 @@ class AuditComponentsTests(unittest.TestCase):
         bottom = next(f for f in findings if f["symbol"] == "BottomAppBar")
         self.assertEqual(bottom["line"], 8)
         self.assertIn("no longer recommended", bottom["reason"].lower())
-        split_layout = next(f for f in findings if f["symbol"] == "SplitButtonLayout")
-        self.assertEqual(split_layout["kind"], "deprecated_rename")
-        self.assertIn("SplitButton", split_layout["suggestion"])
+        split_layout = next(f for f in findings if f["symbol"] == "SplitButton")
+        self.assertEqual(split_layout["kind"], "alpha_only_removed")
+        self.assertIn("SplitButtonLayout", split_layout["suggestion"])
 
     def test_detects_import_alias_usage(self):
         path = self._write(
@@ -212,13 +212,13 @@ class AuditComponentsTests(unittest.TestCase):
                     "import androidx.compose.material3.BottomAppBar",
                     "import androidx.compose.material3.SegmentedButton",
                     "import androidx.compose.material3.LocalMotionScheme",
-                    "import androidx.compose.material3.SplitButtonLayout",
+                    "import androidx.compose.material3.SplitButton",
                     "",
                     "fun Screen() {",
                     "    BottomAppBar { }",
                     "    SegmentedButton(selected = true, onClick = {}, shape = SegmentedButtonDefaults.itemShape(0, 1)) { }",
                     "    val scheme = LocalMotionScheme.current",
-                    "    SplitButtonLayout { }",
+                    "    SplitButton(leadingButton = {}, trailingButton = {})",
                     "}",
                     "",
                 ]
@@ -229,7 +229,7 @@ class AuditComponentsTests(unittest.TestCase):
         self.assertNotIn("BottomAppBar", symbols)
         self.assertNotIn("SegmentedButton", symbols)
         self.assertIn("LocalMotionScheme", symbols)
-        self.assertIn("SplitButtonLayout", symbols)
+        self.assertNotIn("SplitButton", symbols)
 
     def test_ignores_comments_and_strings(self):
         path = self._write(

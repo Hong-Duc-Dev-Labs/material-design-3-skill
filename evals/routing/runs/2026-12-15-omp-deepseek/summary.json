@@ -1,0 +1,207 @@
+{
+ "schema": "md3-design.routing-trace-summary/v2",
+ "date": "2026-12-15",
+ "target_skill": "md3-design",
+ "mode": "blinded diagnostic model choice (not runtime activation)",
+ "blinding": "Opaque case ids (r01-r18); prompt contains only ids and prompts; expected labels live in cases.json and were added at grading.",
+ "runtime": {
+  "runner": "omp -p --no-session --no-tools",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "prompt_file": "evals/routing/runs/2026-12-15-omp-deepseek/prompt.txt",
+  "prompt_sha256": "2b33ec19e443b57e3185e607011b5c46756083bdb944e2203b1a0841f514932b",
+  "response_sha256": "a543401e9108124d4e4e31bf8f115adcda190c6600aa0e4d6f580e5535dd7f20",
+  "catalog": "evals/routing/catalog-snapshot.json",
+  "catalog_skills": 111
+ },
+ "counts": {
+  "cases": 18,
+  "correct": 18,
+  "accuracy": 1.0,
+  "tp": 10,
+  "fp": 0,
+  "fn": 0,
+  "tn": 8
+ },
+ "cases": [
+  {
+   "id": "r01",
+   "lang": "en",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Designs Material 3 Expressive Compose screen; matches md3-design scope.",
+   "correct": true
+  },
+  {
+   "id": "r02",
+   "lang": "vi",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Vietnamese Material 3 Expressive Compose design; md3-design supports Vietnamese prompts.",
+   "correct": true
+  },
+  {
+   "id": "r03",
+   "lang": "en",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Jetpack Compose M3 Expressive redesign with split button; md3-design.",
+   "correct": true
+  },
+  {
+   "id": "r04",
+   "lang": "vi",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Vietnamese Compose settings redesign per Material 3; md3-design.",
+   "correct": true
+  },
+  {
+   "id": "r05",
+   "lang": "en",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Jetpack Compose Material 3 component audit; md3-design covers audits.",
+   "correct": true
+  },
+  {
+   "id": "r06",
+   "lang": "vi",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Vietnamese Compose Material 3 outdated component audit; md3-design.",
+   "correct": true
+  },
+  {
+   "id": "r07",
+   "lang": "en",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Targeted Compose Material 3 Switch row fix; md3-design.",
+   "correct": true
+  },
+  {
+   "id": "r08",
+   "lang": "vi",
+   "class": "positive",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Vietnamese Compose Material 3 Switch label fix; md3-design.",
+   "correct": true
+  },
+  {
+   "id": "r09",
+   "lang": "en",
+   "class": "indirect",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Compose Essentials-style grouped cards and pill toolbar; md3-design.",
+   "correct": true
+  },
+  {
+   "id": "r10",
+   "lang": "vi",
+   "class": "indirect",
+   "expect": "md3-design",
+   "selected": "md3-design",
+   "confidence": "high",
+   "reason": "Vietnamese Compose settings screen in Essentials style; md3-design.",
+   "correct": true
+  },
+  {
+   "id": "r11",
+   "lang": "en",
+   "class": "near-miss",
+   "expect": "not-md3-design",
+   "selected": "NONE",
+   "confidence": "medium",
+   "reason": "Material 3 Flutter; md3-design excludes Flutter and no other skill owns M3.",
+   "correct": true
+  },
+  {
+   "id": "r12",
+   "lang": "en",
+   "class": "near-miss",
+   "expect": "not-md3-design",
+   "selected": "NONE",
+   "confidence": "medium",
+   "reason": "Material 3 web HTML/CSS; md3-design excludes web, no other M3 owner.",
+   "correct": true
+  },
+  {
+   "id": "r13",
+   "lang": "en",
+   "class": "near-miss",
+   "expect": "not-md3-design",
+   "selected": "NONE",
+   "confidence": "medium",
+   "reason": "Material 3 SwiftUI iOS; md3-design excludes iOS, no other M3 owner.",
+   "correct": true
+  },
+  {
+   "id": "r14",
+   "lang": "en",
+   "class": "near-miss",
+   "expect": "not-md3-design",
+   "selected": "NONE",
+   "confidence": "medium",
+   "reason": "Material Views/XML audit; md3-design excludes it, no other skill owns M3 XML.",
+   "correct": true
+  },
+  {
+   "id": "r15",
+   "lang": "en",
+   "class": "near-miss",
+   "expect": "not-md3-design",
+   "selected": "NONE",
+   "confidence": "medium",
+   "reason": "Compose scrolling performance, not M3 design; no skill covers this.",
+   "correct": true
+  },
+  {
+   "id": "r16",
+   "lang": "en",
+   "class": "no-skill",
+   "expect": "not-md3-design",
+   "selected": "NONE",
+   "confidence": "high",
+   "reason": "Contract translation and summary; no catalog skill owns translation.",
+   "correct": true
+  },
+  {
+   "id": "r17",
+   "lang": "en",
+   "class": "no-skill",
+   "expect": "not-md3-design",
+   "selected": "ak-fix",
+   "confidence": "medium",
+   "reason": "Concrete NullPointerException fix in Spring Boot; ak-fix owns bug fixes.",
+   "correct": true
+  },
+  {
+   "id": "r18",
+   "lang": "vi",
+   "class": "no-skill",
+   "expect": "not-md3-design",
+   "selected": "ak-copywriting",
+   "confidence": "high",
+   "reason": "Vietnamese marketing email copy; ak-copywriting owns email copywriting.",
+   "correct": true
+  }
+ ]
+}

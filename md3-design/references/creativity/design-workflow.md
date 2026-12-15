@@ -2,6 +2,8 @@
 
 Use this workflow for a new screen/app or a redesign of a primary screen. For a named small fix, skip to "Small-fix scope" at the end.
 
+Run the steps in order; each step uses the output of the previous one.
+
 ## Step 1 — Write the brief facts
 
 Before sketching layouts, write these four lines explicitly:

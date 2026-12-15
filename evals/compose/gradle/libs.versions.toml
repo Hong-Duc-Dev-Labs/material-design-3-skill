@@ -1,0 +1,43 @@
+[versions]
+agp = "9.1.0"
+kotlin = "2.3.10"
+compileSdk = "37"
+minSdk = "26"
+targetSdk = "35"
+
+# Expressive flavor. Verified on 2026-12-15 against material3-android 1.5.0
+# stable: SplitButtonLayout + SplitButtonDefaults are the stable split-button
+# API (no @OptIn); the top-level SplitButton wrapper only existed in
+# 1.5.0-alpha26 and was removed before stable. 1.5.0 pairs with Compose UI 1.12.0.
+material3Expressive = "1.5.0"
+material3Baseline = "1.3.1"
+composeBomExpressive = "2026.08.00"
+composeBomBaseline = "2024.12.01"
+activityComposeExpressive = "1.12.4"
+activityComposeBaseline = "1.9.3"
+
+junit = "4.13.2"
+androidxJunit = "1.2.1"
+espresso = "3.6.1"
+
+[libraries]
+compose-bom-expressive = { module = "androidx.compose:compose-bom", version.ref = "composeBomExpressive" }
+compose-bom-baseline = { module = "androidx.compose:compose-bom", version.ref = "composeBomBaseline" }
+material3-expressive = { module = "androidx.compose.material3:material3", version.ref = "material3Expressive" }
+material3-baseline = { module = "androidx.compose.material3:material3", version.ref = "material3Baseline" }
+activity-compose-expressive = { module = "androidx.activity:activity-compose", version.ref = "activityComposeExpressive" }
+activity-compose-baseline = { module = "androidx.activity:activity-compose", version.ref = "activityComposeBaseline" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-foundation = { module = "androidx.compose.foundation:foundation" }
+compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
+compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
+junit = { module = "junit:junit", version.ref = "junit" }
+androidx-junit = { module = "androidx.test.ext:junit", version.ref = "androidxJunit" }
+androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "espresso" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

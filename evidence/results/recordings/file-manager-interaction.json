@@ -1,0 +1,358 @@
+{
+  "recorded_at": "2026-12-15T07:32:59.775582+00:00",
+  "slug": "file-manager",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/file-manager.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/file-manager/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "c0c48bcfad3e4ef12c5d2cc205fcf1b9b9dab8a21eb795d07420d8a88abb645f",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/file-manager",
+  "source_tree_sha256": "70e81de777ea925a34f5879c17007dffc1b51c357ab50e7947a91791897ec5d3",
+  "package": "com.md3eval.localfiles",
+  "recording": "file-manager-interaction.mp4",
+  "recording_sha256": "7cd4115611788ee013326a0b176a93b00a6e9bb5992177d9ab4ee7c55afa1ee3",
+  "duration_seconds": 46,
+  "animator_duration_scale": "1",
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "7 items"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "7 items",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[552,374][1888,414]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Projects"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        743,
+        504
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Design"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Design",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[680,628][784,676]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Go up to Documents"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        56,
+        112
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "7 items"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "7 items",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[552,374][1888,414]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Select Projects"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2104,
+        524
+      ]
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Select notes.txt"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2104,
+        1264
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "2 selected"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "2 selected",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[120,84][2440,140]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Delete selected"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2504,
+        112
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Delete 2 items?"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Delete 2 items?",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[768,632][1097,696]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Delete"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1727,
+        904
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Deleted 2 items"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Deleted 2 items",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[688,1252][890,1292]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Undo"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1830,
+        1272
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "7 items"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "7 items",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[552,374][1888,394]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Sort: Name"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2036,
+        384
+      ]
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Size"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2011,
+        698
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Sort: Size"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Sort: Size",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[1985,374][2108,394]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "New folder"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        2026,
+        1448
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "New folder"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "New folder",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[768,272][999,336]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Create"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1726,
+        592
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Enter a folder name"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Enter a folder name",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[800,484][1026,516]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "text": "Cancel"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1576,
+        612
+      ]
+    },
+    {
+      "step": {
+        "assertGone": {
+          "text": "Enter a folder name"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

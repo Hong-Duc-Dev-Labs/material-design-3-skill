@@ -1,0 +1,23 @@
+{
+  "duration": 42,
+  "steps": [
+    {"assert": {"text": "Studio Settings"}},
+    {"tap": {"text": "Save"}},
+    {"assert": {"text": "Settings saved"}},
+    {"tap": {"desc": "More save options"}},
+    {"assert": {"text": "Save as copy"}},
+    {"assert": {"text": "Export JSON"}},
+    {"tap": {"text": "Save as copy"}},
+    {"assert": {"text": "Saved a copy"}},
+    {"tap": {"desc": "More save options"}},
+    {"tap": {"text": "Export JSON"}},
+    {"assert": {"text": "Settings JSON exported"}},
+    {"tap": {"text": "Edit profile"}},
+    {"assert": {"text": "Display name"}},
+    {"tap": {"text": "Cancel"}},
+    {"assertGone": {"text": "Display name"}},
+    {"tap": {"text": "Style"}},
+    {"tap": {"text": "Light"}},
+    {"assert": {"text": "Light · Dynamic color · 100%"}}
+  ]
+}

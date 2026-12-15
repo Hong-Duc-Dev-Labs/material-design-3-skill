@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updated": "2026-12-15",
+  "license": "MIT-inspired patterns; see NOTICE.md",
+  "groups": {
+    "grouped-settings": {
+      "description": "Optional grouped settings container and toggle row (state-hoisted; explicit Essentials-style requests only).",
+      "files": [
+        {
+          "source": "kotlin/GroupedSettings.kt",
+          "target": "ui/essentials/GroupedSettings.kt",
+          "sha256": "49aa6fbfa96f88b16c1d9b0aa9ee9c5470ebf965eac126429e6b81aaf4961e14"
+        }
+      ]
+    },
+    "adaptive-list-detail": {
+      "description": "Optional adaptive list/detail split at the 840dp expanded breakpoint.",
+      "files": [
+        {
+          "source": "kotlin/AdaptiveListDetail.kt",
+          "target": "ui/essentials/AdaptiveListDetail.kt",
+          "sha256": "eedb017a7b1a022374f8e54aecaa0236b86beb53279201356db2d1fd99870fee"
+        }
+      ]
+    },
+    "floating-toolbar": {
+      "description": "Optional floating pill toolbar for 2-5 destinations.",
+      "files": [
+        {
+          "source": "kotlin/FloatingPillToolbar.kt",
+          "target": "ui/essentials/FloatingPillToolbar.kt",
+          "sha256": "7401cbb162319cc7535184f2dffec3bfc0ed707bc6d84a679234844a1a865201"
+        }
+      ]
+    }
+  }
+}

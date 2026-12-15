@@ -1,0 +1,3 @@
+# Materials hashed by install_essentials.py must stay LF in checkouts
+md3-design/assets/essentials/kotlin/*.kt text eol=lf
+md3-design/assets/essentials/manifest.json text eol=lf

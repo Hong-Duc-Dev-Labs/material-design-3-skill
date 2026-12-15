@@ -1,0 +1,23 @@
+{
+  "duration": 38,
+  "steps": [
+    {"assert": {"text": "Pasta"}},
+    {"tap": {"text": "Pause"}},
+    {"assert": {"text": "Paused"}},
+    {"tap": {"text": "Start"}},
+    {"assert": {"text": "Running"}},
+    {"tap": {"text": "+1 min"}},
+    {"tap": {"text": "Reset"}},
+    {"assert": {"text": "08:00"}},
+    {"tap": {"text": "Stop"}},
+    {"assert": {"text": "Stopped"}},
+    {"tap": {"text": "Start"}},
+    {"assert": {"text": "Running"}},
+    {"tap": {"text": "Lap"}},
+    {"assert": {"text": "Lap 3"}},
+    {"tap": {"text": "New timer"}},
+    {"assert": {"text": "25 min"}},
+    {"key": "KEYCODE_BACK"},
+    {"assertGone": {"text": "25 min"}}
+  ]
+}

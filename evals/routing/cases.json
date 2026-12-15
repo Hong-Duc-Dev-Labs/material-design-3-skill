@@ -1,0 +1,132 @@
+{
+  "schema": "md3-design.routing-cases/v1",
+  "target_skill": "md3-design",
+  "cases": [
+    {
+      "id": "r01",
+      "lang": "en",
+      "class": "positive",
+      "prompt": "Design a new Material 3 Expressive music player screen for our Android Jetpack Compose app.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r02",
+      "lang": "vi",
+      "class": "positive",
+      "prompt": "Thiết kế màn hình thời tiết Material 3 Expressive mới cho app Android Jetpack Compose.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r03",
+      "lang": "en",
+      "class": "positive",
+      "prompt": "Redesign the settings screen in our Jetpack Compose app with Material 3 Expressive; the Save action should open a split button with more options.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r04",
+      "lang": "vi",
+      "class": "positive",
+      "prompt": "Làm lại giao diện màn hình Cài đặt Jetpack Compose theo Material 3 Expressive cho gọn và đẹp hơn.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r05",
+      "lang": "en",
+      "class": "positive",
+      "prompt": "Audit this Jetpack Compose Material 3 UI for outdated or deprecated components and version compatibility.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r06",
+      "lang": "vi",
+      "class": "positive",
+      "prompt": "Kiểm tra giao diện Material 3 trong dự án Jetpack Compose này xem có component nào lỗi thời không.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r07",
+      "lang": "en",
+      "class": "positive",
+      "prompt": "Fix the Switch row in my Compose Material 3 notification settings; its label overlaps at 200% font scale.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r08",
+      "lang": "vi",
+      "class": "positive",
+      "prompt": "Sửa nút gạt Switch trong phần Cài đặt Material 3 Compose bị lệch nhãn khi tăng cỡ chữ.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r09",
+      "lang": "en",
+      "class": "indirect",
+      "prompt": "Restyle this Compose settings screen like sameerasw Essentials with grouped rounded cards and a floating pill toolbar.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r10",
+      "lang": "vi",
+      "class": "indirect",
+      "prompt": "Làm màn hình Cài đặt Jetpack Compose theo kiểu Essentials.",
+      "expect": "md3-design"
+    },
+    {
+      "id": "r11",
+      "lang": "en",
+      "class": "near-miss",
+      "prompt": "Build a Material 3 music player UI in Flutter.",
+      "expect": "not-md3-design"
+    },
+    {
+      "id": "r12",
+      "lang": "en",
+      "class": "near-miss",
+      "prompt": "Create a Material 3 Expressive settings page with HTML and CSS for the web.",
+      "expect": "not-md3-design"
+    },
+    {
+      "id": "r13",
+      "lang": "en",
+      "class": "near-miss",
+      "prompt": "Design a Material 3 inspired settings screen in SwiftUI for iOS.",
+      "expect": "not-md3-design"
+    },
+    {
+      "id": "r14",
+      "lang": "en",
+      "class": "near-miss",
+      "prompt": "Audit our Android XML Views layout for Material 3 components.",
+      "expect": "not-md3-design"
+    },
+    {
+      "id": "r15",
+      "lang": "en",
+      "class": "near-miss",
+      "prompt": "Profile and fix slow scrolling in a Jetpack Compose LazyColumn.",
+      "expect": "not-md3-design"
+    },
+    {
+      "id": "r16",
+      "lang": "en",
+      "class": "no-skill",
+      "prompt": "Translate this Vietnamese contract into English and summarize the payment terms.",
+      "expect": "not-md3-design"
+    },
+    {
+      "id": "r17",
+      "lang": "en",
+      "class": "no-skill",
+      "prompt": "Fix a NullPointerException in our Spring Boot order service.",
+      "expect": "not-md3-design"
+    },
+    {
+      "id": "r18",
+      "lang": "vi",
+      "class": "no-skill",
+      "prompt": "Viết email marketing giới thiệu ứng dụng ngân hàng mới.",
+      "expect": "not-md3-design"
+    }
+  ]
+}

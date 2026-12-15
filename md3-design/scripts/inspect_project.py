@@ -126,12 +126,14 @@ def classify_version(raw: str) -> tuple[str, list[str]]:
     if parsed is None:
         return "unknown", [f"Unrecognized Material3 version '{raw}'; inspect manually."]
     warnings: list[str] = []
+    if parsed["prerelease"] and parsed["base"] >= EXPRESSIVE_STABLE:
+        warnings.append(
+            f"Material3 {parsed['raw']} is a pre-release version; its symbols can differ from "
+            "1.5.0 stable (for example the alpha-only SplitButton). Treat the tier as unknown "
+            "until a stable 1.5.0+ version is resolved."
+        )
+        return "unknown", warnings
     if parsed["base"] >= EXPRESSIVE_STABLE:
-        if parsed["prerelease"]:
-            warnings.append(
-                f"Material3 {parsed['raw']} is a pre-release version; Expressive APIs are present "
-                "but may change. Confirm against release notes before relying on details."
-            )
         return "expressive_supported", warnings
     return "baseline_only", warnings
 

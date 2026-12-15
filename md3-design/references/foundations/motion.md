@@ -8,12 +8,13 @@ Sources (read 2026-12-15):
 - https://m3.material.io/styles/motion/transitions/transition-patterns
 - AndroidX Compose Material3 `MotionScheme.kt`, `ExpressiveMotionTokens.kt`, `StandardMotionTokens.kt` (1.5.0 release notes; androidx-main snapshot saved in `evidence/baseline/raw/`)
 - `evidence/baseline/github-repos-audit.md` + `../inspiration/justforpixel-expressive-lab.md` (JustForPixel ExpressiveLab, Expressive Clock observations)
+- bunpod `expressive_sheet` / `expressive_snack` packages (Apache-2.0; behavior reference for spring-driven sheets, see NOTICE.md)
 - Compose `MotionDurationScale` docs + `WindowRecomposer.android.kt` (animator duration scale)
 
 ## Decisions
 
 ### 1. Use the motion physics system (springs), not legacy easing/duration
-M3 Expressive replaced component easing/duration with **motion physics**. The legacy easing/duration tokens are still used for screen **transitions** and are no longer maintained for new component motion.
+M3 Expressive replaced component easing/duration with **motion physics**. The legacy easing/duration tokens are still used for screen **transitions** and are not maintained for new component motion.
 
 - Choose a **motion scheme** at theme level:
   - **Expressive** (recommended default): overshoots/bounces; use for most UI, hero moments, key interactions.
@@ -28,13 +29,15 @@ M3 Expressive replaced component easing/duration with **motion physics**. The le
 
 A spring = stiffness + damping (+ initial velocity). Springs support interruption, retargeting, and gestures naturally; avoid stacking concurrent tween/spring animations that fight each other.
 
+**Gesture-driven sheets (optional pattern):** when implementing a draggable modal sheet, enter on the expressive default spatial spring and exit on a fast standard spatial spring; carry the release fling velocity into the open/close spring simulation instead of starting from zero; apply overdrag resistance past the open position; dismiss on either a fling velocity threshold (~0.9 sheet-heights/s) or a resting position past ~50% height (tune per design); fade the scrim with clamped animation progress so spring overshoot never flashes it. Prefer `AnchoredDraggable`/Material `ModalBottomSheet` state APIs that accept initial velocity; under reduced motion skip the spring (immediate open/close + short fade or `snap()`).
+
 ### 3. Speeds
 Both spec types have `fast`, `default`, `slow`:
 - **Default:** most motion; partially covering the screen (bottom sheets, expanded navigation rail), rail content opacity.
 - **Fast:** small components (switch, button press, shared elements), color change of a switch handle.
 - **Slow:** full-screen animations, full-screen content refresh.
 
-Speed tokens are device-relative (watch vs phone vs tablet); use token APIs, not hardcoded numbers.
+Speed tokens are device-relative (watch vs phone vs tablet); use token APIs, not hardcoded numbers. M3 blog (May 2025) confirms the same fast/default/slow token stays ordered across devices while its physics values adapt per device class.
 
 ### 4. Spring token values in Compose Material3 1.5.0
 

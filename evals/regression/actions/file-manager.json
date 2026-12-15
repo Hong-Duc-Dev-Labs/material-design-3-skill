@@ -1,0 +1,28 @@
+{
+  "duration": 46,
+  "steps": [
+    {"assert": {"text": "7 items"}},
+    {"tap": {"text": "Projects"}},
+    {"assert": {"text": "Design"}},
+    {"tap": {"desc": "Go up to Documents"}},
+    {"assert": {"text": "7 items"}},
+    {"tap": {"desc": "Select Projects"}},
+    {"tap": {"desc": "Select notes.txt"}},
+    {"assert": {"text": "2 selected"}},
+    {"tap": {"desc": "Delete selected"}},
+    {"assert": {"text": "Delete 2 items?"}},
+    {"tap": {"text": "Delete"}},
+    {"assert": {"text": "Deleted 2 items"}},
+    {"tap": {"text": "Undo"}},
+    {"assert": {"text": "7 items"}},
+    {"tap": {"text": "Sort: Name"}},
+    {"tap": {"text": "Size"}},
+    {"assert": {"text": "Sort: Size"}},
+    {"tap": {"desc": "New folder"}},
+    {"assert": {"text": "New folder"}},
+    {"tap": {"text": "Create"}},
+    {"assert": {"text": "Enter a folder name"}},
+    {"tap": {"text": "Cancel"}},
+    {"assertGone": {"text": "Enter a folder name"}}
+  ]
+}

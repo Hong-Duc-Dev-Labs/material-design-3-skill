@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"assert": {"text": "Studio Settings"}},
+    {"tap": {"text": "Save"}},
+    {"assert": {"text": "Settings saved"}},
+    {"tap": {"desc": "More save options"}},
+    {"assert": {"text": "Save as copy"}}
+  ]
+}

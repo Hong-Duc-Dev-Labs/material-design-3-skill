@@ -2,6 +2,7 @@ import contextlib
 import hashlib
 import io
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -164,6 +165,62 @@ class UpdateReferencesTests(unittest.TestCase):
         self.assertIn("added-slug", report)
         self.assertIn("Manual review required", report)
         self.assertEqual(list(refs.iterdir()), [])
+
+    def test_refuses_to_write_through_hardlink_to_input_snapshot(self):
+        out = self.tmp / "hardlinked-report.md"
+        try:
+            os.link(self.old_path, out)
+        except OSError as exc:
+            self.skipTest(f"hard links unavailable: {exc}")
+        old_hash = file_hash(self.old_path)
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            code = update_references.main(
+                ["--old", str(self.old_path), "--new", str(self.new_path), "--out", str(out)]
+            )
+        self.assertEqual(code, 2)
+        self.assertIn("refusing", err.getvalue().lower())
+        self.assertEqual(old_hash, file_hash(self.old_path))
+
+    def test_refuses_to_write_through_hardlink_to_protected_reference(self):
+        refs = self.tmp / "references"
+        refs.mkdir()
+        protected = refs / "catalog.json"
+        protected.write_text('{"keep": true}', encoding="utf-8")
+        out = self.tmp / "alias.md"
+        try:
+            os.link(protected, out)
+        except OSError as exc:
+            self.skipTest(f"hard links unavailable: {exc}")
+        protected_hash = file_hash(protected)
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            code = update_references.main(
+                [
+                    "--old",
+                    str(self.old_path),
+                    "--new",
+                    str(self.new_path),
+                    "--out",
+                    str(out),
+                    "--references-dir",
+                    str(refs),
+                ]
+            )
+        self.assertEqual(code, 2)
+        self.assertIn("multiply-linked", err.getvalue().lower())
+        self.assertEqual(protected_hash, file_hash(protected))
+
+    def test_atomic_write_leaves_no_temp_files(self):
+        out = self.tmp / "review" / "diff.md"
+        stream = io.StringIO()
+        with contextlib.redirect_stdout(stream):
+            code = update_references.main(
+                ["--old", str(self.old_path), "--new", str(self.new_path), "--out", str(out)]
+            )
+        self.assertEqual(code, 0)
+        self.assertTrue(out.exists())
+        self.assertEqual(sorted(p.name for p in out.parent.iterdir()), ["diff.md"])
 
     def test_missing_input_returns_error(self):
         err = io.StringIO()

@@ -1,0 +1,20 @@
+{
+  "duration": 32,
+  "steps": [
+    {"assert": {"text": "Midnight Drive"}},
+    {"assert": {"text": "Paused"}},
+    {"tap": {"desc": "Play"}},
+    {"assert": {"text": "Playing"}},
+    {"tap": {"desc": "Pause"}},
+    {"assert": {"text": "Paused"}},
+    {"tap": {"desc": "Next track"}},
+    {"assert": {"desc": "Like Paper Moon"}},
+    {"tap": {"desc": "Previous track"}},
+    {"assert": {"desc": "Like Midnight Drive"}},
+    {"swipe": [300, 1184, 900, 1184, 400]},
+    {"sleep": 1.0},
+    {"assertGone": {"text": "1:18"}},
+    {"tap": {"descContains": "Paper Moon by Tessa Vale"}},
+    {"assert": {"desc": "Like Paper Moon"}}
+  ]
+}

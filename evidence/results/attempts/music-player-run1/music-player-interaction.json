@@ -1,0 +1,237 @@
+{
+  "recorded_at": "2026-12-15T06:52:49.651276+00:00",
+  "slug": "music-player",
+  "scenario": "D:/Material Design 3 Skill/evals/regression/actions/music-player.json",
+  "apk": "D:/Material Design 3 Skill/evals/clean-session/music-player/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "202f94d36885748532b5c2ff0994db78fc57ea30933f709d6672f39f5004b129",
+  "source_dir": "D:/Material Design 3 Skill/evals/clean-session/music-player",
+  "source_tree_sha256": "ef8c24dc922b76b7014656ea6db187d3fa31e5e236f8a82233f5c4e5d6809ed5",
+  "package": "com.md3eval.pulse",
+  "recording": "music-player-interaction.mp4",
+  "recording_sha256": "1c77732a49602b77468ad18d9e70dde924bfe9da391d85c5e71dbf452a84153e",
+  "duration_seconds": 32,
+  "results": [
+    {
+      "step": {
+        "assert": {
+          "text": "Midnight Drive"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Midnight Drive",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[494,776][914,856]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Paused"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Paused",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[236,1024][332,1064]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Play"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        704,
+        1324
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Playing"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Playing",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[236,1024][331,1064]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Pause"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        704,
+        1324
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "text": "Paused"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "Paused",
+        "content-desc": "",
+        "resource-id": "",
+        "class": "android.widget.TextView",
+        "bounds": "[236,1024][332,1064]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Next track"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        919,
+        1324
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "desc": "Like Paper Moon"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "",
+        "content-desc": "Like Paper Moon",
+        "resource-id": "",
+        "class": "android.view.View",
+        "bounds": "[176,1416][496,1512]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "tap": {
+          "desc": "Previous track"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        489,
+        1324
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "desc": "Unlike Midnight Drive"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "",
+        "content-desc": "Unlike Midnight Drive",
+        "resource-id": "",
+        "class": "android.view.View",
+        "bounds": "[176,1416][496,1512]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    },
+    {
+      "step": {
+        "swipe": [
+          300,
+          1184,
+          900,
+          1184,
+          400
+        ]
+      },
+      "ok": true
+    },
+    {
+      "step": {
+        "sleep": 1.0
+      },
+      "ok": true
+    },
+    {
+      "step": {
+        "assertGone": {
+          "text": "1:18"
+        }
+      },
+      "ok": true
+    },
+    {
+      "step": {
+        "tap": {
+          "descContains": "Paper Moon by Tessa Vale"
+        }
+      },
+      "ok": true,
+      "tapped": [
+        1984,
+        526
+      ]
+    },
+    {
+      "step": {
+        "assert": {
+          "desc": "Like Paper Moon"
+        }
+      },
+      "ok": true,
+      "node": {
+        "text": "",
+        "content-desc": "Like Paper Moon",
+        "resource-id": "",
+        "class": "android.view.View",
+        "bounds": "[176,1416][496,1512]",
+        "checked": "false",
+        "selected": "false",
+        "enabled": "true"
+      }
+    }
+  ],
+  "failed": [],
+  "ok": true,
+  "device": {
+    "serial": "emulator-5556",
+    "model": "sdk_gphone64_x86_64",
+    "sdk": "35",
+    "wm_size": "Physical size: 2560x1600",
+    "font_scale": "1.0",
+    "animator_duration_scale": "1"
+  }
+}

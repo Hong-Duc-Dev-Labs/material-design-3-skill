@@ -1,0 +1,13 @@
+Project: D:\Material Design 3 Skill\evals\clean-session\weather
+Material3 version: 1.5.0-alpha26
+Capability tier: expressive_supported (expressive_supported=true)
+Compose BOM: 2026.08.00
+Declared versions: 1.5.0-alpha26
+Sources:
+  - app\build.gradle:47 [version_catalog_alias] androidx.compose.material3:material3: 1.5.0-alpha26
+  - app\build.gradle:46 [bom_catalog_alias] androidx.compose:compose-bom: 2026.08.00
+  - app\build.gradle:57 [bom_catalog_alias] androidx.compose:compose-bom: 2026.08.00
+Warnings:
+  - Both a Compose BOM (2026.08.00) and explicit Material3 version(s) (1.5.0-alpha26) are declared. Confirm the effective version with dependencyInsight.
+  - Material3 1.5.0-alpha26 is a pre-release version; Expressive APIs are present but may change. Confirm against release notes before relying on details.
+Read-only: no project files were modified.

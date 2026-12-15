@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"assert": {"text": "7 items"}},
+    {"tap": {"desc": "Select notes.txt"}},
+    {"assert": {"text": "1 selected"}},
+    {"tap": {"desc": "Clear selection"}},
+    {"assertGone": {"text": "1 selected"}}
+  ]
+}
