@@ -2,7 +2,7 @@
 
 Workspace for **md3-design**, an agent skill for designing, redesigning, auditing, and fixing Material 3 / M3 Expressive Android Jetpack Compose UI. The installable skill package is in [`md3-design/`](md3-design/); the rest of the workspace evaluates it and records the evidence behind that evaluation.
 
-<img src="md3-design/assets/preview/now-playing-compact.png" width="260" alt="Glow now-playing preview, compact">
+<img src="md3-design/assets/preview/glow-hero.png" alt="Glow now playing — Material 3 Expressive preview built with md3-design">
 
 *Preview screen built by running the skill's own design workflow — see [`md3-design/README.md`](md3-design/README.md) and [`evidence/preview/README.md`](evidence/preview/README.md).*
 

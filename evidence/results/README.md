@@ -7,7 +7,7 @@ Date: 2026-12-15. Workspace: `D:/Material Design 3 Skill`.
 - Clean sessions: 5 independent fresh agents reading only `md3-design/SKILL.md` (+ routed references/scripts) and their frozen brief from `evals/briefs/`. Effective model: `opencode-go/deepseek-v4.1-flash:high` (text-only, mid-tier primary gate from `evals/briefs/manifest.json`).
 - Each clean project: `evals/clean-session/<slug>/`, `compileSdk 37`, `minSdk 26`, `targetSdk 35`, Compose BOM `2026.08.00`. Initial runs pinned `material3:1.5.0-alpha26`; after the stable-1.5.0 correction the template pins `material3:1.5.0` and Settings was re-run (run 2). Other briefs do not use split-button APIs and remain on their original run-1 builds.
 - Devices: phone `wp_pixel_7_pro` (1440×3120 @560dpi ≈ 412×892dp) for compact light / compact dark 200%; tablet `wp_pixel_tablet` (2560×1600 @320dpi = 1280×800dp) for wide light and interaction recordings.
-- Skill snapshot: `skill-provenance.json` (`tree_sha256 6ec3ace8…`, version 1.0.0).
+- Skill snapshot: `skill-provenance.json` (`tree_sha256 a257b468…`, version 1.0.0).
 
 ## Brief → output map
 

@@ -1,9 +1,9 @@
 {
   "zip": "D:/Material Design 3 Skill/evidence/results/dist/md3-design.zip",
-  "zip_sha256": "a7b08cdf8bb30947dcb419d604ed1a1d6d007796fa6f3f831f65994cd0afaa02",
-  "archive_members": 65,
-  "reference_files": 65,
-  "reference_tree_sha256": "6ec3ace8de5712a681817d73648b57d202e28e59be7723f49254af178e9c213a",
+  "zip_sha256": "eeee85fb2f41c89f63f682a022cf57826c0015daed1068cb940492fe3ca21889",
+  "archive_members": 64,
+  "reference_files": 64,
+  "reference_tree_sha256": "a257b4684a40d0fcc90af2e7f73a8c89225d601177329d0597bc8b425a3f32e2",
   "checks": [
     {
       "check": "archive has no excluded/secret members",
@@ -13,7 +13,7 @@
     {
       "check": "clean install tree matches archive",
       "ok": true,
-      "detail": "65/65/65 files"
+      "detail": "64/64/64 files"
     },
     {
       "check": "no duplicate trigger files (.env/.pyc/__pycache__)",

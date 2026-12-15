@@ -6,22 +6,25 @@ from __future__ import annotations
 import sys
 
 PAIRS = {
-    "light title onSurface/surface": ("1B1B21", "FBF8FF"),
-    "light artist onSurfaceVariant/surface": ("46464F", "FBF8FF"),
-    "light primary/onPrimary": ("4B3BD6", "FFFFFF"),
-    "light secondaryContainer/onSecondaryContainer": ("FFDBD1", "3D0700"),
-    "light tertiaryContainer/onTertiaryContainer": ("9EF2E3", "00201C"),
-    "light dock onSurfaceVariant/surfaceContainerHigh": ("46464F", "E9E7F1"),
-    "dark title onSurface/surface": ("E4E1E9", "131318"),
-    "dark artist onSurfaceVariant/surface": ("C7C5D0", "131318"),
-    "dark primary/onPrimary": ("C2BFFF", "211B7A"),
-    "dark secondaryContainer/onSecondaryContainer": ("8E2A0E", "FFDBD1"),
-    "dark tertiaryContainer/onTertiaryContainer": ("005047", "9EF2E3"),
-    "dark dock onSurfaceVariant/surfaceContainerHigh": ("C7C5D0", "2A2930"),
+    "light title onSurface/surface": ("1A1430", "FBF4E8"),
+    "light artist onSurfaceVariant/surface": ("54495E", "FBF4E8"),
+    "light onPrimary/primary": ("FFFFFF", "3A22B8"),
+    "light onSecondaryContainer/secondaryContainer": ("3C0A00", "FFD8C9"),
+    "light onTertiaryContainer/tertiaryContainer": ("1A2100", "DDF36A"),
+    "light dock labels inverseOnSurface/inverseSurface": ("F7EFE6", "241B3D"),
+    "light play onAccent/accent": ("1A2100", "DDF36A"),
+    "dark title onSurface/surface": ("ECE1EA", "151120"),
+    "dark artist onSurfaceVariant/surface": ("D0C4D4", "151120"),
+    "dark onPrimary/primary": ("2D1481", "C8BCFF"),
+    "dark onSecondaryContainer/secondaryContainer": ("FFDBCF", "8C351B"),
+    "dark onTertiaryContainer/tertiaryContainer": ("E3FBB0", "4C5C00"),
+    "dark dock labels inverseOnSurface/inverseSurface": ("2B2237", "F2E9F4"),
+    "dark play onAccent/accent": ("2B3400", "C6E66F"),
 }
+ARTWORK_TOPS = {"MD": "0B1026", "PM": "3B1F2B", "GC": "04222B", "SS": "2A0B2E"}
 ARTWORK_BOTTOMS = {"MD": "FF6B4A", "PM": "E9A178", "GC": "38C6C9", "SS": "E56B9F"}
-SCRIM_ALPHA = 0.34
-BADGE_ALPHA = 0.60
+TOP_SCRIM_ALPHA = 0.18
+BOTTOM_SCRIM_ALPHA = 0.66
 MIN_TEXT = 4.5
 
 
@@ -54,19 +57,16 @@ def main() -> int:
         status = "OK" if value >= MIN_TEXT else "FAIL"
         failed |= value < MIN_TEXT
         print(f"{status} {label}: {value:.2f}:1")
-    for initials, bottom in ARTWORK_BOTTOMS.items():
-        value = ratio("FFFFFF", overlay("000000", bottom, SCRIM_ALPHA))
+    for initials, top in ARTWORK_TOPS.items():
+        value = ratio("FFFFFF", overlay("000000", top, TOP_SCRIM_ALPHA))
         status = "OK" if value >= MIN_TEXT else "FAIL"
         failed |= value < MIN_TEXT
-        print(f"{status} artwork {initials} scrim-only white vs bottom+{int(SCRIM_ALPHA * 100)}% black: {value:.2f}:1")
-        badged = ratio("FFFFFF", overlay("000000", overlay("000000", bottom, SCRIM_ALPHA), BADGE_ALPHA))
-        status = "OK" if badged >= MIN_TEXT else "FAIL"
-        failed |= badged < MIN_TEXT
-        print(f"{status} artwork {initials} monogram badge white: {badged:.2f}:1")
-    worst = ratio("FFFFFF", overlay("000000", "FFFFFF", BADGE_ALPHA))
-    status = "OK" if worst >= MIN_TEXT else "FAIL"
-    failed |= worst < MIN_TEXT
-    print(f"{status} artwork monogram badge worst-case (over white): {worst:.2f}:1")
+        print(f"{status} artwork {initials} artist label white vs top+{int(TOP_SCRIM_ALPHA * 100)}% black: {value:.2f}:1")
+    for initials, bottom in ARTWORK_BOTTOMS.items():
+        value = ratio("FFFFFF", overlay("000000", bottom, BOTTOM_SCRIM_ALPHA))
+        status = "OK" if value >= MIN_TEXT else "FAIL"
+        failed |= value < MIN_TEXT
+        print(f"{status} artwork {initials} album title white vs bottom+{int(BOTTOM_SCRIM_ALPHA * 100)}% black: {value:.2f}:1")
     return 1 if failed else 0
 
 

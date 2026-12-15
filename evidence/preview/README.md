@@ -5,5 +5,5 @@ Produced by following `md3-design`'s own workflow (`evals/preview/now-playing/DE
 - Source: `evals/preview/now-playing` (build log + APK in that folder)
 - Captures and metadata: `evidence/preview/screens/preview-now-playing-{compact-light,compact-dark-large-font,wide-light}.png/.json`
 - APK SHA-256: see metadata JSON (same APK/source hash for all three captures)
-- README assets: `md3-design/assets/preview/now-playing-compact.png` (720px wide) and `now-playing-wide.png` (1360px wide), resized from the captures above.
+- README asset: `md3-design/assets/preview/glow-hero.png` (2400×1500 designed banner composed from the compact-light and wide-light captures above).
 - Contrast: WCAG 2.1 ratios computed from palette hex values and artwork scrim are recorded in `DESIGN.md`.
