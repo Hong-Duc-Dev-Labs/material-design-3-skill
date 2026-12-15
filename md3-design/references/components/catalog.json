@@ -1,0 +1,1774 @@
+{
+  "schema_version": "1.0.0",
+  "generated": "2026-12-15",
+  "phase": "phase-02",
+  "description": "Material Design 3 + Compose Material3 component catalog. Maps every Phase 1 M3 snapshot slug to one of six task categories, records M3 Expressive variants, motion guidance, and version-aware Compose mappings.",
+  "verification_policy": {
+    "current_phase": "phase-02",
+    "note": "All compose mappings in this catalog are verified_from_release_notes only. Compile verification is deferred to Phase 4 and must only be recorded as verification_level=compile_verified_in_phase_4 after a real build/run. tested_version names the release whose notes/spec were read; verified_date is the source read date.",
+    "levels": [
+      "verified_from_release_notes",
+      "compile_verified_in_phase_4"
+    ]
+  },
+  "categories": {
+    "actions": "Triggers that perform an action or open a menu of actions.",
+    "communication": "Feedback, status, progress, and contextual information.",
+    "containment": "Surfaces and containers that group or present content.",
+    "navigation": "Moving between destinations and app-level contexts.",
+    "selection": "Choosing one or more options, dates, times, or toggles.",
+    "text_input": "Entering or searching text and queries."
+  },
+  "version_tiers": {
+    "expressive_stable": {
+      "material3": "1.5.0",
+      "capability_tier": "expressive_supported",
+      "note": "Expressive components and MaterialTheme.motionScheme are stable in 1.5.0. Remaining experimental APIs: LoadingIndicator, MaterialShapes, AppBarWithSearch, Modifier.carouselParallaxScrollEffect, standalone BottomSheet."
+    },
+    "baseline": {
+      "material3": "1.3.x (also treat 1.4.x as baseline unless verified)",
+      "capability_tier": "baseline_only",
+      "note": "No stable Expressive component contract. Use baseline components and explicit spring(dampingRatio, stiffness) fallbacks."
+    },
+    "unknown": {
+      "material3": "unresolved",
+      "capability_tier": "unknown",
+      "note": "Version could not be resolved (for example BOM-only or conflicting declarations). Run inspect_project.py / dependencyInsight before choosing an Expressive branch."
+    }
+  },
+  "snapshot": {
+    "source": "evidence/baseline/raw/m3-components-pages.json",
+    "inventory": "evidence/baseline/m3-components-inventory.md",
+    "read_date": "2026-12-15",
+    "androidx_release_notes_url": "https://developer.android.com/jetpack/androidx/releases/compose-material3",
+    "slugs": [
+      "button-groups",
+      "buttons",
+      "extended-fab",
+      "fab-menu",
+      "floating-action-button",
+      "icon-buttons",
+      "segmented-buttons",
+      "split-button",
+      "date-pickers",
+      "time-pickers",
+      "loading-indicator",
+      "progress-indicators",
+      "navigation-bar",
+      "navigation-drawer",
+      "navigation-rail",
+      "bottom-sheets",
+      "side-sheets",
+      "app-bars",
+      "badges",
+      "cards",
+      "carousel",
+      "checkbox",
+      "chips",
+      "dialogs",
+      "divider",
+      "lists",
+      "menus",
+      "radio-button",
+      "search",
+      "sliders",
+      "snackbar",
+      "switch",
+      "tabs",
+      "text-fields",
+      "toolbars",
+      "tooltips"
+    ]
+  },
+  "task_rules": [
+    {
+      "id": "save-with-options",
+      "task": "Save with options",
+      "keywords": ["save with options", "save options", "split action", "primary action with menu", "save as copy"],
+      "branches": {
+        "expressive_supported": {
+          "components": ["split-button"],
+          "symbols": ["SplitButton"],
+          "rationale": "Material3 1.5.0 supports SplitButton: primary action plus an attached menu trigger."
+        },
+        "baseline_only": {
+          "components": ["buttons", "menus"],
+          "symbols": ["Button", "DropdownMenu"],
+          "rationale": "On baseline Material3, compose the primary Button with a separate overflow trigger and DropdownMenu."
+        },
+        "unknown": {
+          "components": ["buttons", "menus"],
+          "symbols": ["Button", "DropdownMenu"],
+          "note": "Run inspect_project.py first. Use SplitButton only after material3 >= 1.5.0 is confirmed; never collapse both branches to the fallback."
+        }
+      },
+      "invariant": "expressive_supported must select split-button (SplitButton); baseline_only must select buttons + menus (Button + DropdownMenu). Never emit the same fallback branch for a supported 1.5.0 project."
+    },
+    {
+      "id": "toggle-notifications",
+      "task": "Toggle notifications",
+      "keywords": ["toggle notifications", "notification switch", "enable notifications", "independent on/off", "settings toggle"],
+      "branches": {
+        "expressive_supported": {
+          "components": ["switch"],
+          "symbols": ["Switch"],
+          "rationale": "Switch is the valid control for an independent on/off setting on 1.5.0 and is not deprecated."
+        },
+        "baseline_only": {
+          "components": ["switch"],
+          "symbols": ["Switch"],
+          "rationale": "Switch remains valid on baseline Material3 for independent settings."
+        },
+        "unknown": {
+          "components": ["switch"],
+          "symbols": ["Switch"],
+          "rationale": "Switch is valid on every version tier."
+        }
+      },
+      "invariant": "Switch remains valid for notification toggles on all tiers; audit_components.py must not flag it."
+    },
+    {
+      "id": "single-choice-segments",
+      "task": "Select one of 2-5 segments",
+      "keywords": ["segmented buttons", "single choice", "select segment", "sort options", "filter segments"],
+      "branches": {
+        "expressive_supported": {
+          "components": ["button-groups"],
+          "symbols": ["ButtonGroup"],
+          "rationale": "Connected button groups replace segmented buttons in M3 Expressive."
+        },
+        "baseline_only": {
+          "components": ["segmented-buttons"],
+          "symbols": ["SingleChoiceSegmentedButtonRow", "SegmentedButton"],
+          "rationale": "Segmented buttons remain available on baseline Material3."
+        },
+        "unknown": {
+          "components": ["segmented-buttons"],
+          "symbols": ["SingleChoiceSegmentedButtonRow", "SegmentedButton"],
+          "note": "Inspect the project version: migrate to ButtonGroup only when 1.5.0 is confirmed."
+        }
+      },
+      "invariant": "Do not remove SegmentedButton from a baseline project; use ButtonGroup on expressive_supported."
+    },
+    {
+      "id": "show-short-loading",
+      "task": "Show loading for under ~5 seconds",
+      "keywords": ["loading spinner", "short loading", "indeterminate loading", "pull to refresh loading", "wait under 5 seconds"],
+      "branches": {
+        "expressive_supported": {
+          "components": ["loading-indicator"],
+          "symbols": ["LoadingIndicator"],
+          "rationale": "Expressive LoadingIndicator is the recommended replacement for most short indeterminate waits (experimental opt-in in 1.5.0)."
+        },
+        "baseline_only": {
+          "components": ["progress-indicators"],
+          "symbols": ["CircularProgressIndicator"],
+          "rationale": "Use an indeterminate circular progress indicator on baseline Material3."
+        },
+        "unknown": {
+          "components": ["progress-indicators"],
+          "symbols": ["CircularProgressIndicator"],
+          "note": "Inspect the project version before using the experimental LoadingIndicator."
+        }
+      },
+      "invariant": "LoadingIndicator is Expressive-tier only; never emit it for baseline_only projects."
+    },
+    {
+      "id": "wide-navigation-drawer",
+      "task": "Navigation drawer on wide windows",
+      "keywords": ["navigation drawer", "side navigation", "expanded navigation rail", "wide navigation"],
+      "branches": {
+        "expressive_supported": {
+          "components": ["navigation-rail"],
+          "symbols": ["NavigationRail"],
+          "rationale": "M3 Expressive replaces navigation drawers with an expanded navigation rail."
+        },
+        "baseline_only": {
+          "components": ["navigation-drawer"],
+          "symbols": ["ModalNavigationDrawer"],
+          "rationale": "Navigation drawer remains valid on baseline Material3."
+        },
+        "unknown": {
+          "components": ["navigation-drawer"],
+          "symbols": ["ModalNavigationDrawer"],
+          "note": "Inspect the project version: use the expanded navigation rail only when 1.5.0 is confirmed."
+        }
+      },
+      "invariant": "Baseline projects keep navigation-drawer; expressive projects select navigation-rail."
+    }
+  ],
+  "components": [
+    {
+      "id": "buttons",
+      "name": "Buttons",
+      "snapshot_slug": "buttons",
+      "category": "actions",
+      "expressive_status": "expressive_variant",
+      "intent": "Trigger a single action with a clear text label.",
+      "when_to_use": ["Primary, secondary, or tertiary actions with a concise label", "Form submit or confirmation actions", "Use toggle variants for persistent on/off action states"],
+      "contraindications": ["Long or ambiguous action labels", "Multiple competing primary actions in the same region", "Navigation between destinations (use navigation components)"],
+      "alternatives": ["icon-buttons", "split-button", "button-groups"],
+      "states": ["enabled", "disabled", "hovered", "focused", "pressed", "toggle-off", "toggle-on"],
+      "semantics": {"role": "Button", "state": "Toggle variants expose toggleable/selected state", "notes": "Set contentDescription on the icon when no text label is present; keep sentence case labels."},
+      "tokens": {"color": ["primary", "onPrimary", "secondaryContainer", "onSecondaryContainer", "surfaceContainerLow"], "shape": ["shapes.full", "shapes.cornerSmall", "shapes.cornerMedium"], "typography": ["labelLarge"], "size": ["XS-S-XL button sizes (Expressive)"], "elevation": "elevated variant only"},
+      "motion": {"type": "mixed", "speeds": ["fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for shape/size; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Press/select shape morph is spatial; color and state-layer changes use effects springs."},
+      "sources": [
+        {"title": "M3 Buttons overview (read 2026-12-15)", "url": "https://m3.material.io/components/buttons/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["ToggleButton", "ElevatedToggleButton", "FilledTonalToggleButton", "OutlinedToggleButton", "ButtonSize"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Button",
+        "import": "androidx.compose.material3.Button",
+        "opt_in": null,
+        "minimal_snippet": "Button(onClick = { /* save */ }) { Text(\"Save\") }",
+        "fallback": {
+          "symbol": "Button",
+          "import": "androidx.compose.material3.Button",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "Button(onClick = { /* save */ }) { Text(\"Save\") }"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (buttons); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 adds ToggleButton variants, ButtonSize, and shape morph; base Button remains valid on all tiers."
+      }
+    },
+    {
+      "id": "icon-buttons",
+      "name": "Icon buttons",
+      "snapshot_slug": "icon-buttons",
+      "category": "actions",
+      "expressive_status": "expressive_variant",
+      "intent": "Trigger a compact action represented by a system icon.",
+      "when_to_use": ["Single-tap actions in dense toolbars or lists", "Toggle actions with clear outlined/filled states", "Pair with a tooltip on hover or contentDescription"],
+      "contraindications": ["Ambiguous icons without a label or tooltip", "Primary actions that need a text label (use Button)", "Destructive actions without confirmation"],
+      "alternatives": ["buttons", "split-button"],
+      "states": ["enabled", "disabled", "hovered", "focused", "pressed", "selected"],
+      "semantics": {"role": "Button", "state": "Toggle icon buttons expose selected/toggleable state", "notes": "Always supply contentDescription; on web show a tooltip describing the action."},
+      "tokens": {"color": ["onSurface", "onSurfaceVariant", "primary", "secondaryContainer"], "shape": ["shapes.full", "shapes.cornerSmall", "shapes.cornerMedium"], "size": ["XS-S-M-L-XL icon button sizes (Expressive)", "40dp minimum touch target"], "elevation": "none"},
+      "motion": {"type": "mixed", "speeds": ["fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for shape/size; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Selected shape changes are spatial; icon/container colors use effects springs."},
+      "sources": [
+        {"title": "M3 Icon buttons overview (read 2026-12-15)", "url": "https://m3.material.io/components/icon-buttons/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["IconToggleButton", "FilledIconButton", "FilledTonalIconButton", "OutlinedIconButton"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "IconButton",
+        "import": "androidx.compose.material3.IconButton",
+        "opt_in": null,
+        "minimal_snippet": "IconButton(onClick = { /* edit */ }) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }",
+        "fallback": {
+          "symbol": "IconButton",
+          "import": "androidx.compose.material3.IconButton",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "IconButton(onClick = { /* edit */ }) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (icon-buttons); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 adds wider shapes/sizes and group interaction; verify exact Expressive size/shape APIs in Phase 4."
+      }
+    },
+    {
+      "id": "floating-action-button",
+      "name": "Floating action button (FAB)",
+      "snapshot_slug": "floating-action-button",
+      "category": "actions",
+      "expressive_status": "expressive_variant",
+      "intent": "Promote the single most important action on a screen.",
+      "when_to_use": ["The most common or important action on the screen", "Primary creation or compose action", "Use medium/large expressive sizes when emphasis is needed"],
+      "contraindications": ["Secondary or multiple competing actions", "Actions that need a label (use ExtendedFloatingActionButton)", "Screens with bottom navigation and no clear dominant action"],
+      "alternatives": ["extended-fab", "fab-menu", "buttons"],
+      "states": ["enabled", "disabled", "hovered", "focused", "pressed"],
+      "semantics": {"role": "Button", "state": "No selected state", "notes": "Icon must be understandable; supply contentDescription."},
+      "tokens": {"color": ["primaryContainer", "onPrimaryContainer", "secondaryContainer", "tertiaryContainer"], "shape": ["shapes.large", "shapes.cornerLarge"], "size": ["FAB, medium FAB, large FAB (Expressive)"], "elevation": "level3 default"},
+      "motion": {"type": "mixed", "speeds": ["fast", "default"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for press/shape; defaultSpatialSpec() for size; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Expressive FABs use spatial shape/size changes; avoid bounce on color changes."},
+      "sources": [
+        {"title": "M3 FAB overview (read 2026-12-15)", "url": "https://m3.material.io/components/floating-action-button/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "FloatingActionButton",
+        "import": "androidx.compose.material3.FloatingActionButton",
+        "opt_in": null,
+        "minimal_snippet": "FloatingActionButton(onClick = { /* compose */ }) { Icon(Icons.Default.Add, contentDescription = \"New message\") }",
+        "fallback": {
+          "symbol": "FloatingActionButton",
+          "import": "androidx.compose.material3.FloatingActionButton",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "FloatingActionButton(onClick = { /* compose */ }) { Icon(Icons.Default.Add, contentDescription = \"New message\") }"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (floating-action-button); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 adds new sizes and colors; small FAB is no longer recommended in M3 Expressive. Verify concrete size composable names in Phase 4."
+      }
+    },
+    {
+      "id": "extended-fab",
+      "name": "Extended FAB",
+      "snapshot_slug": "extended-fab",
+      "category": "actions",
+      "expressive_status": "expressive_variant",
+      "intent": "Promote a primary action that needs a text label to be understood.",
+      "when_to_use": ["Most important action when the icon alone is unclear", "Creation actions where the label explains the result"],
+      "contraindications": ["Compacts screens where a FAB icon is sufficient", "Using it as a FAB menu host (FAB menu is not used with extended FAB)"],
+      "alternatives": ["floating-action-button", "fab-menu", "buttons"],
+      "states": ["enabled", "disabled", "hovered", "focused", "pressed", "collapsed", "expanded"],
+      "semantics": {"role": "Button", "state": "Extended/collapsed visual state must not hide the label's meaning", "notes": "Keep the label visible when space allows; contentDescription on icon optional when text is present."},
+      "tokens": {"color": ["primaryContainer", "onPrimaryContainer", "secondaryContainer"], "shape": ["shapes.large", "shapes.cornerLarge"], "typography": ["labelLarge"], "size": ["small, medium, large extended FAB (Expressive)"], "elevation": "level3"},
+      "motion": {"type": "mixed", "speeds": ["fast", "default"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for width/height; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Expanding/collapsing is spatial; content fade uses effects."},
+      "sources": [
+        {"title": "M3 Extended FAB overview (read 2026-12-15)", "url": "https://m3.material.io/components/extended-fab/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "ExtendedFloatingActionButton",
+        "import": "androidx.compose.material3.ExtendedFloatingActionButton",
+        "opt_in": null,
+        "minimal_snippet": "ExtendedFloatingActionButton(onClick = { /* new note */ }, icon = { Icon(Icons.Default.Add, contentDescription = null) }, text = { Text(\"New note\") })",
+        "fallback": {
+          "symbol": "ExtendedFloatingActionButton",
+          "import": "androidx.compose.material3.ExtendedFloatingActionButton",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "ExtendedFloatingActionButton(onClick = { /* new note */ }, icon = { Icon(Icons.Default.Add, contentDescription = null) }, text = { Text(\"New note\") })"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (extended-fab); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Snapshot: May 2025 three sizes; baseline extended FAB no longer recommended. Verify expressive size APIs in Phase 4."
+      }
+    },
+    {
+      "id": "fab-menu",
+      "name": "FAB menu",
+      "snapshot_slug": "fab-menu",
+      "category": "actions",
+      "expressive_status": "expressive_only",
+      "intent": "Open 2-6 related actions from a FAB.",
+      "when_to_use": ["2-6 closely related actions launched from the primary FAB", "Replacing speed dial or stacked small FABs", "Primary, secondary, or tertiary color emphasis"],
+      "contraindications": ["Using with an extended FAB", "More than 6 actions or unrelated navigation destinations", "When one action is clearly primary (use a plain FAB)"],
+      "alternatives": ["floating-action-button", "menus"],
+      "states": ["collapsed", "expanded", "enabled", "disabled", "pressed"],
+      "semantics": {"role": "Button + Menu", "state": "Expanded/collapsed state and each menu item must be announced", "notes": "Each menu item needs a text label and contentDescription on its icon; support keyboard/TalkBack expansion actions."},
+      "tokens": {"color": ["primaryContainer", "secondaryContainer", "tertiaryContainer"], "shape": ["shapes.large", "shapes.cornerLarge"], "typography": ["labelLarge"], "size": ["one size for all FAB sizes"], "elevation": "level2/level3"},
+      "motion": {"type": "mixed", "speeds": ["fast", "default"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for item reveal; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Reveal animations are spatial; stagger items but keep them interruptible."},
+      "sources": [
+        {"title": "M3 FAB menu overview (read 2026-12-15)", "url": "https://m3.material.io/components/fab-menu/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "FloatingActionButtonMenu",
+        "import": "androidx.compose.material3.FloatingActionButtonMenu",
+        "opt_in": null,
+        "minimal_snippet": "var open by remember { mutableStateOf(false) }\nFloatingActionButtonMenu(expanded = open, button = { FloatingActionButton(onClick = { open = true }) { Icon(Icons.Default.Add, contentDescription = \"Add\") } }) {\n    FloatingActionButtonMenuItem(onClick = { open = false }, icon = { Icon(Icons.Default.Edit, contentDescription = null) }, text = { Text(\"Edit\") })\n}",
+        "fallback": {
+          "symbol": "FloatingActionButton",
+          "import": "androidx.compose.material3.FloatingActionButton",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "var open by remember { mutableStateOf(false) }\nBox {\n    FloatingActionButton(onClick = { open = !open }) { Icon(Icons.Default.Add, contentDescription = \"Add\") }\n    DropdownMenu(expanded = open, onDismissRequest = { open = false }) {\n        DropdownMenuItem(text = { Text(\"Edit\") }, onClick = { open = false })\n    }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (fab-menu); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "FloatingActionButtonMenu graduated to stable in 1.5.0. Fallback uses FAB + DropdownMenu on baseline versions; verify exact menu item parameter names in Phase 4."
+      }
+    },
+    {
+      "id": "split-button",
+      "name": "Split button",
+      "snapshot_slug": "split-button",
+      "category": "actions",
+      "expressive_status": "expressive_only",
+      "intent": "Combine one primary action with a menu of related actions.",
+      "when_to_use": ["Primary action plus related options (for example Save with options)", "Actions with a default choice and occasional alternatives", "Sizes XS through XL"],
+      "contraindications": ["Two unrelated actions", "When a simple button or overflow menu is sufficient on baseline versions", "Actions that require an always-visible second button"],
+      "alternatives": ["buttons", "menus"],
+      "states": ["enabled", "disabled", "hovered", "focused", "pressed", "menu-open"],
+      "semantics": {"role": "Button + Menu", "state": "Menu open state; primary action and menu trigger are separate targets", "notes": "Keep the default action immediately executable and label the menu trigger clearly; each menu item needs a text label."},
+      "tokens": {"color": ["primary", "onPrimary", "secondaryContainer", "onSecondaryContainer"], "shape": ["button shapes", "trailing menu button morphs"], "typography": ["labelLarge"], "size": ["XS-S-M-L-XL"], "elevation": "elevated variant"},
+      "motion": {"type": "mixed", "speeds": ["fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for menu trigger spin/shape; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Menu button spins and changes shape when activated (spatial)."},
+      "sources": [
+        {"title": "M3 Split button overview (read 2026-12-15)", "url": "https://m3.material.io/components/split-button", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "SplitButton",
+        "import": "androidx.compose.material3.SplitButton",
+        "opt_in": null,
+        "minimal_snippet": "var menuOpen by remember { mutableStateOf(false) }\nSplitButton(\n    onClick = { /* save */ },\n    label = { Text(\"Save\") },\n    expanded = menuOpen,\n    onExpandedChange = { menuOpen = it },\n    menuContent = { DropdownMenuItem(text = { Text(\"Save as copy\") }, onClick = { menuOpen = false }) }\n)",
+        "fallback": {
+          "symbol": "Button",
+          "import": "androidx.compose.material3.Button",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "var menuOpen by remember { mutableStateOf(false) }\nBox {\n    Button(onClick = { /* save */ }) { Text(\"Save\") }\n    IconButton(onClick = { menuOpen = true }) { Icon(Icons.Default.ArrowDropDown, contentDescription = \"More save options\") }\n    DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {\n        DropdownMenuItem(text = { Text(\"Save as copy\") }, onClick = { menuOpen = false })\n    }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (split-button); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "SplitButton replaces SplitButtonLayout in 1.5.0. Exact SplitButton parameter names must be compile-verified in Phase 4."
+      }
+    },
+    {
+      "id": "button-groups",
+      "name": "Button groups",
+      "snapshot_slug": "button-groups",
+      "category": "actions",
+      "expressive_status": "expressive_only",
+      "intent": "Group related buttons or icon buttons with shared shape and motion interactions.",
+      "when_to_use": ["Connected single-select, multi-select, or selection-required controls (replaces segmented buttons)", "Grouping related actions or icon buttons with adaptive width", "XS through XL button sizes"],
+      "contraindications": ["Unrelated buttons with no shared interaction", "Navigation between screens (use navigation components)", "Overflowing actions without an overflow indicator plan"],
+      "alternatives": ["buttons", "segmented-buttons", "icon-buttons"],
+      "states": ["enabled", "disabled", "pressed", "selected", "overflowed"],
+      "semantics": {"role": "Button / RadioButton / Checkbox depending on selection mode", "state": "Selected state and group role must be exposed per item", "notes": "Connected variants replace segmented buttons; expose single/multi-select semantics consistently."},
+      "tokens": {"color": ["primary", "onPrimary", "secondaryContainer", "onSecondaryContainer"], "shape": ["connected group shapes", "button shape morphs"], "typography": ["labelLarge"], "size": ["XS-S-M-L-XL"], "elevation": "varies by button style"},
+      "motion": {"type": "mixed", "speeds": ["fast", "default"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for press/select morph; defaultSpatialSpec() for width compression; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Adaptive width squish and overflow transitions are spatial; keep animations interruptible."},
+      "sources": [
+        {"title": "M3 Button groups overview (read 2026-12-15)", "url": "https://m3.material.io/components/button-groups/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "ButtonGroup",
+        "import": "androidx.compose.material3.ButtonGroup",
+        "opt_in": null,
+        "minimal_snippet": "ButtonGroup {\n    Button(onClick = { /* bold */ }) { Text(\"Bold\") }\n    IconButton(onClick = { /* italic */ }) { Icon(Icons.Default.FormatItalic, contentDescription = \"Italic\") }\n}",
+        "fallback": {
+          "symbol": "SingleChoiceSegmentedButtonRow",
+          "import": "androidx.compose.material3.SingleChoiceSegmentedButtonRow",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "SingleChoiceSegmentedButtonRow {\n    SegmentedButton(selected = selected == 0, onClick = { selected = 0 }, shape = SegmentedButtonDefaults.itemShape(index = 0, count = 2)) { Text(\"Day\") }\n    SegmentedButton(selected = selected == 1, onClick = { selected = 1 }, shape = SegmentedButtonDefaults.itemShape(index = 1, count = 2)) { Text(\"Week\") }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (button-groups); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "ButtonGroup and Modifier.animateWidth are stable in 1.5.0. Fallback maps to legacy segmented buttons on baseline versions."
+      }
+    },
+    {
+      "id": "segmented-buttons",
+      "name": "Segmented buttons (no longer recommended)",
+      "snapshot_slug": "segmented-buttons",
+      "category": "selection",
+      "expressive_status": "no_longer_recommended",
+      "intent": "Select one or more options from 2-5 compact segments.",
+      "when_to_use": ["Legacy baseline projects that cannot upgrade to 1.5.0", "Single-select or multi-select between 2-5 options"],
+      "contraindications": ["New M3 Expressive projects (use button-groups connected variant)", "More than 5 options", "Navigation between screens"],
+      "alternatives": ["button-groups", "chips", "radio-button"],
+      "states": ["enabled", "disabled", "selected", "pressed"],
+      "semantics": {"role": "RadioButton (single) / Checkbox (multi)", "state": "Selected state per segment", "notes": "M3 no longer recommends segmented buttons in Expressive; use connected ButtonGroup."},
+      "tokens": {"color": ["secondaryContainer", "onSecondaryContainer", "outline"], "shape": ["shapes.full", "segmented item shapes"], "typography": ["labelLarge"], "size": ["minimum 48dp height"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for selection color", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Selection changes use effects springs; no overshoot on color."},
+      "sources": [
+        {"title": "M3 Segmented buttons overview (read 2026-12-15)", "url": "https://m3.material.io/components/segmented-buttons/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "deprecated",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "SingleChoiceSegmentedButtonRow",
+        "import": "androidx.compose.material3.SingleChoiceSegmentedButtonRow",
+        "opt_in": null,
+        "minimal_snippet": "SingleChoiceSegmentedButtonRow {\n    SegmentedButton(selected = selected == 0, onClick = { selected = 0 }, shape = SegmentedButtonDefaults.itemShape(index = 0, count = 2)) { Text(\"Day\") }\n    SegmentedButton(selected = selected == 1, onClick = { selected = 1 }, shape = SegmentedButtonDefaults.itemShape(index = 1, count = 2)) { Text(\"Week\") }\n}",
+        "fallback": {
+          "symbol": "SingleChoiceSegmentedButtonRow",
+          "import": "androidx.compose.material3.SingleChoiceSegmentedButtonRow",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "SingleChoiceSegmentedButtonRow {\n    SegmentedButton(selected = selected == 0, onClick = { selected = 0 }, shape = SegmentedButtonDefaults.itemShape(index = 0, count = 2)) { Text(\"Day\") }\n    SegmentedButton(selected = selected == 1, onClick = { selected = 1 }, shape = SegmentedButtonDefaults.itemShape(index = 1, count = 2)) { Text(\"Week\") }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (segmented-buttons); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "M3 no longer recommends segmented buttons in Expressive; the Compose API is still present but audit_components.py flags it when Expressive is available."
+      }
+    },
+    {
+      "id": "date-pickers",
+      "name": "Date pickers",
+      "snapshot_slug": "date-pickers",
+      "category": "selection",
+      "expressive_status": "baseline",
+      "intent": "Select a date or a range of dates.",
+      "when_to_use": ["Selecting a specific date or date range", "Docked, modal, or modal input variants", "Forms and scheduling flows"],
+      "contraindications": ["Free-form date entry where a text field is faster", "Selecting a time (use time-pickers)"],
+      "alternatives": ["time-pickers", "text-fields"],
+      "states": ["enabled", "disabled", "selected", "invalid", "focused"],
+      "semantics": {"role": "DatePicker / Calendar", "state": "Selected date and range state", "notes": "Clearly indicate important dates and selected days; provide accessible month navigation."},
+      "tokens": {"color": ["primary", "onPrimary", "surfaceContainerHigh", "onSurface"], "shape": ["shapes.extraLarge", "shapes.cornerLarge"], "typography": ["titleLarge", "bodyLarge", "labelLarge"], "size": ["calendar grid cells"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for selection color", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Month navigation fades/resolves; keep selection state visible without motion."},
+      "sources": [
+        {"title": "M3 Date pickers overview (read 2026-12-15)", "url": "https://m3.material.io/components/date-pickers/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "DatePickerDialog",
+        "import": "androidx.compose.material3.DatePickerDialog",
+        "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+        "minimal_snippet": "DatePickerDialog(\n    onDismissRequest = { /* close */ },\n    confirmButton = { TextButton(onClick = { /* confirm */ }) { Text(\"OK\") } }\n) {\n    DatePicker(state = rememberDatePickerState())\n}",
+        "fallback": {
+          "symbol": "DatePickerDialog",
+          "import": "androidx.compose.material3.DatePickerDialog",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "DatePickerDialog(\n    onDismissRequest = { /* close */ },\n    confirmButton = { TextButton(onClick = { /* confirm */ }) { Text(\"OK\") } }\n) {\n    DatePicker(state = rememberDatePickerState())\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (date-pickers); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Date pickers were not listed as graduated in 1.5.0 release notes; confirm exact opt-in annotation in Phase 4."
+      }
+    },
+    {
+      "id": "time-pickers",
+      "name": "Time pickers",
+      "snapshot_slug": "time-pickers",
+      "category": "selection",
+      "expressive_status": "expressive_variant",
+      "intent": "Select a time using a dial, scroll wheel, or input field.",
+      "when_to_use": ["Selecting a clock time in 12h/24h format", "Scheduling or alarm flows", "Expressive vibrant styling or scroll time picker on 1.5.0"],
+      "contraindications": ["Choosing a date (use date-pickers)", "Simple duration entry where numeric text fields are clearer"],
+      "alternatives": ["date-pickers", "text-fields"],
+      "states": ["enabled", "disabled", "focused", "selected", "invalid"],
+      "semantics": {"role": "TimePicker", "state": "Selected hour/minute and period", "notes": "Expose AM/PM and scroll field selection to TalkBack; keep keyboard navigation working."},
+      "tokens": {"color": ["primary", "onPrimary", "surfaceContainerHighest", "onSurface"], "shape": ["shapes.extraLarge", "vibrant shapes"], "typography": ["displayLarge", "titleMedium"], "size": ["dial/scroll/input variants"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for dial/field selection color", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "M3 Expressive calls the Compose styling 'vibrant'."},
+      "sources": [
+        {"title": "M3 Time pickers overview (read 2026-12-15)", "url": "https://m3.material.io/components/time-pickers/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["VibrantTimePickerDialog", "scrollable TimePicker", "ScrollField"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "VibrantTimePickerDialog",
+        "import": "androidx.compose.material3.VibrantTimePickerDialog",
+        "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+        "minimal_snippet": "VibrantTimePickerDialog(\n    onDismissRequest = { /* close */ },\n    onConfirm = { /* time chosen */ }\n) {\n    TimePicker(state = rememberTimePickerState())\n}",
+        "fallback": {
+          "symbol": "TimePicker",
+          "import": "androidx.compose.material3.TimePicker",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "TimePicker(state = rememberTimePickerState(initialHour = 9, initialMinute = 30))"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (time-pickers); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "M3 page availability table rendered empty in Phase 1; AndroidX 1.5.0 release notes list VibrantTimePickerDialog, scrollable TimePicker, and ScrollField. Opt-in annotation must be verified in Phase 4."
+      }
+    },
+    {
+      "id": "loading-indicator",
+      "name": "Loading indicator",
+      "snapshot_slug": "loading-indicator",
+      "category": "communication",
+      "expressive_status": "expressive_only",
+      "intent": "Show that a wait under about 5 seconds is in progress.",
+      "when_to_use": ["Indeterminate short waits under ~5 seconds", "Pull-to-refresh indicator", "Replacement for most indeterminate circular progress indicators"],
+      "contraindications": ["Determinate progress that transitions from indeterminate to determinate", "Decorative animation", "Long-running tasks that need determinate progress (use progress-indicators)"],
+      "alternatives": ["progress-indicators", "wavy-progress-indicators"],
+      "states": ["indeterminate", "determinate", "hidden"],
+      "semantics": {"role": "ProgressBar", "state": "Indeterminate or progress value", "notes": "Announce loading text or use a progress semantics role; never convey loading only through motion."},
+      "tokens": {"color": ["primary", "secondary", "tertiary", "surfaceContainerHighest"], "shape": ["MaterialShapes morph polygons"], "size": ["default loading indicator", "contained loading indicator"], "elevation": "contained variant"},
+      "motion": {"type": "spatial", "speeds": ["default", "slow"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for shape morph; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Morphs across RoundedPolygon shapes; provide static loading text/indicator when reduced motion is on."},
+      "sources": [
+        {"title": "M3 Loading indicator overview (read 2026-12-15)", "url": "https://m3.material.io/components/loading-indicator/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "LoadingIndicator",
+        "import": "androidx.compose.material3.LoadingIndicator",
+        "opt_in": "@OptIn(ExperimentalMaterial3ExpressiveApi::class)",
+        "minimal_snippet": "LoadingIndicator()",
+        "fallback": {
+          "symbol": "CircularProgressIndicator",
+          "import": "androidx.compose.material3.CircularProgressIndicator",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "CircularProgressIndicator()"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (loading-indicator); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Remains experimental in 1.5.0 (reverted promotion). Exact opt-in annotation to be compile-verified in Phase 4."
+      }
+    },
+    {
+      "id": "progress-indicators",
+      "name": "Progress indicators",
+      "snapshot_slug": "progress-indicators",
+      "category": "communication",
+      "expressive_status": "expressive_variant",
+      "intent": "Communicate determinate or indeterminate progress over time.",
+      "when_to_use": ["Determinate progress (downloads, uploads, multi-step tasks)", "Indeterminate progress for longer operations", "Linear or circular layouts"],
+      "contraindications": ["Very brief waits under ~5 seconds where loading-indicator is recommended on Expressive", "Decorative use with no real process"],
+      "alternatives": ["loading-indicator", "wavy-progress-indicators"],
+      "states": ["determinate", "indeterminate", "disabled", "indeterminate-nan"],
+      "semantics": {"role": "ProgressBar", "state": "Progress value or range", "notes": "Pair with a visible label or content description for what is progressing."},
+      "tokens": {"color": ["primary", "surfaceContainerHighest", "secondary"], "shape": ["track and indicator shapes", "rounded caps"], "size": ["linear height 4dp", "circular sizes"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast", "default"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.defaultEffectsSpec() for progress color/sweep", "fallback": "spring(dampingRatio = 1.0f, stiffness = 1600f)", "notes": "Progress animation never overshoots; wavy variant is recorded separately."},
+      "sources": [
+        {"title": "M3 Progress indicators overview (read 2026-12-15)", "url": "https://m3.material.io/components/progress-indicators/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "LinearProgressIndicator",
+        "import": "androidx.compose.material3.LinearProgressIndicator",
+        "opt_in": null,
+        "minimal_snippet": "LinearProgressIndicator(progress = { 0.5f })",
+        "fallback": {
+          "symbol": "LinearProgressIndicator",
+          "import": "androidx.compose.material3.LinearProgressIndicator",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "LinearProgressIndicator(progress = 0.5f)"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (progress-indicators); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 uses the progress lambda overload; baseline 1.3.x uses the float overload. Wavy expressive variant is recorded as wavy-progress-indicators."
+      }
+    },
+    {
+      "id": "wavy-progress-indicators",
+      "name": "Wavy progress indicators (Expressive)",
+      "snapshot_slug": "progress-indicators",
+      "category": "communication",
+      "expressive_status": "expressive_variant",
+      "intent": "Apply an expressive wave to the active track of a progress indicator.",
+      "when_to_use": ["Expressive use cases that benefit from additional emphasis", "Media, wellness, or social flows where a wave matches the brand", "Determinate or indeterminate linear/circular progress"],
+      "contraindications": ["Baseline Material3 versions without wavy APIs", "Dense or utilitarian surfaces where plain progress indicators are clearer", "When wave motion could distract from the value"],
+      "alternatives": ["progress-indicators", "loading-indicator"],
+      "states": ["determinate", "indeterminate", "indeterminate-nan"],
+      "semantics": {"role": "ProgressBar", "state": "Progress value or indeterminate state", "notes": "Keep progress text/percentage available; do not rely on wave motion alone."},
+      "tokens": {"color": ["primary", "secondary", "surfaceContainerHighest"], "shape": ["wavy active track", "amplitude/waveSpeed parameters"], "size": ["linear/circular defaults"], "elevation": "none"},
+      "motion": {"type": "spatial", "speeds": ["default", "slow"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for wave travel", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Wave amplitude/waveSpeed animate along the track; respect reduced motion with a plain progress indicator fallback."},
+      "sources": [
+        {"title": "M3 Progress indicators overview (read 2026-12-15)", "url": "https://m3.material.io/components/progress-indicators/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["LinearWavyProgressIndicator", "CircularWavyProgressIndicator"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "LinearWavyProgressIndicator",
+        "import": "androidx.compose.material3.LinearWavyProgressIndicator",
+        "opt_in": null,
+        "minimal_snippet": "LinearWavyProgressIndicator(progress = { 0.6f })",
+        "fallback": {
+          "symbol": "LinearProgressIndicator",
+          "import": "androidx.compose.material3.LinearProgressIndicator",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "LinearProgressIndicator(progress = 0.6f)"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (progress-indicators); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Wavy progress APIs are stable in 1.5.0. Release notes mention both WavyLinearProgressIndicator/WavyCircularProgressIndicator (1.5.0 summary links) and LinearWavyProgressIndicator/CircularWavyProgressIndicator (1.5/1.6 notes); confirm exact symbol names in Phase 4 build."
+      }
+    },
+    {
+      "id": "navigation-bar",
+      "name": "Navigation bar",
+      "snapshot_slug": "navigation-bar",
+      "category": "navigation",
+      "expressive_status": "expressive_variant",
+      "intent": "Switch between 3-5 equal top-level destinations on compact windows.",
+      "when_to_use": ["3-5 equal top-level destinations on compact screens", "Persistent app-level destination switching", "Horizontal items in medium windows (Expressive flexible navigation bar)"],
+      "contraindications": ["More than 5 destinations (use navigation-rail or drawer)", "Actions that are not navigation", "Showing at the same time as a toolbar with duplicate actions"],
+      "alternatives": ["navigation-rail", "tabs"],
+      "states": ["selected", "unselected", "disabled", "hovered", "focused"],
+      "semantics": {"role": "NavigationBar / Tab", "state": "Selected destination", "notes": "Each item needs label and icon; selected state must be programmatically exposed."},
+      "tokens": {"color": ["surfaceContainer", "secondaryContainer", "onSecondaryContainer"], "shape": ["indicator pill"], "typography": ["labelMedium"], "size": ["80dp compact height", "medium-height expressive variant"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "mixed", "speeds": ["fast", "default"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for indicator movement; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Selected indicator transition is spatial; avoid infinite motion."},
+      "sources": [
+        {"title": "M3 Navigation bar overview (read 2026-12-15)", "url": "https://m3.material.io/components/navigation-bar/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "NavigationBar",
+        "import": "androidx.compose.material3.NavigationBar",
+        "opt_in": null,
+        "minimal_snippet": "NavigationBar {\n    NavigationBarItem(\n        selected = true,\n        onClick = {},\n        icon = { Icon(Icons.Default.Home, contentDescription = null) },\n        label = { Text(\"Home\") }\n    )\n}",
+        "fallback": {
+          "symbol": "NavigationBar",
+          "import": "androidx.compose.material3.NavigationBar",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "NavigationBar {\n    NavigationBarItem(\n        selected = true,\n        onClick = {},\n        icon = { Icon(Icons.Default.Home, contentDescription = null) },\n        label = { Text(\"Home\") }\n    )\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (navigation-bar); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 adds flexible/shorter navigation bar and horizontal items in medium windows; verify concrete expressive variant symbols in Phase 4."
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "name": "Navigation drawer (no longer recommended)",
+      "snapshot_slug": "navigation-drawer",
+      "category": "navigation",
+      "expressive_status": "no_longer_recommended",
+      "intent": "Reveal app navigation destinations from a panel.",
+      "when_to_use": ["Legacy baseline projects that cannot upgrade", "Many navigation destinations on older Material3"],
+      "contraindications": ["New M3 Expressive projects (use expanded navigation-rail)", "Fewer than 5 destinations on compact screens (use navigation-bar)"],
+      "alternatives": ["navigation-rail", "tabs"],
+      "states": ["closed", "open", "selected", "disabled"],
+      "semantics": {"role": "NavigationDrawer", "state": "Open/closed and selected destination", "notes": "M3 Expressive replaces navigation drawers with the expanded navigation rail."},
+      "tokens": {"color": ["surfaceContainerLow", "secondaryContainer", "onSecondaryContainer"], "shape": ["drawer sheet shapes"], "typography": ["labelLarge", "titleMedium"], "size": ["standard 360dp modal width"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "spatial", "speeds": ["default"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for drawer slide", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Slide animation is spatial; state must remain visible statically under reduced motion."},
+      "sources": [
+        {"title": "M3 Navigation drawer overview (read 2026-12-15)", "url": "https://m3.material.io/components/navigation-drawer/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "deprecated",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "ModalNavigationDrawer",
+        "import": "androidx.compose.material3.ModalNavigationDrawer",
+        "opt_in": null,
+        "minimal_snippet": "ModalNavigationDrawer(\n    drawerContent = {\n        ModalDrawerSheet {\n            NavigationDrawerItem(label = { Text(\"Home\") }, selected = true, onClick = {})\n        }\n    }\n) { /* content */ }",
+        "fallback": {
+          "symbol": "ModalNavigationDrawer",
+          "import": "androidx.compose.material3.ModalNavigationDrawer",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "ModalNavigationDrawer(\n    drawerContent = {\n        ModalDrawerSheet {\n            NavigationDrawerItem(label = { Text(\"Home\") }, selected = true, onClick = {})\n        }\n    }\n) { /* content */ }"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (navigation-drawer); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "M3 Expressive no longer recommends the navigation drawer; migrate to expanded navigation-rail on 1.5.0."
+      }
+    },
+    {
+      "id": "navigation-rail",
+      "name": "Navigation rail",
+      "snapshot_slug": "navigation-rail",
+      "category": "navigation",
+      "expressive_status": "expressive_variant",
+      "intent": "Provide vertical navigation for 3-7 destinations on medium and larger windows.",
+      "when_to_use": ["3-7 destinations on medium, expanded, large, or extra-large windows", "Collapsed/expanded rail on any device in Expressive", "Replacement for navigation drawer in M3 Expressive"],
+      "contraindications": ["Compact-width windows where a bottom navigation bar is expected", "More than 7 destinations without grouping", "Actions that are not navigation"],
+      "alternatives": ["navigation-bar", "navigation-drawer"],
+      "states": ["selected", "unselected", "disabled", "collapsed", "expanded"],
+      "semantics": {"role": "NavigationRail", "state": "Selected destination and expanded/collapsed state", "notes": "Always place the rail in the same position across screens; expose expanded state to accessibility services."},
+      "tokens": {"color": ["surface", "secondaryContainer", "onSecondaryContainer"], "shape": ["indicator pill"], "typography": ["labelMedium"], "size": ["rail width", "expanded rail width"], "elevation": "none"},
+      "motion": {"type": "mixed", "speeds": ["default"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for expand/collapse; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Expanding/collapsing rail is spatial; rail content opacity uses effects."},
+      "sources": [
+        {"title": "M3 Navigation rail overview (read 2026-12-15)", "url": "https://m3.material.io/components/navigation-rail/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["expanded navigation rail", "WideNavigationRail"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "NavigationRail",
+        "import": "androidx.compose.material3.NavigationRail",
+        "opt_in": null,
+        "minimal_snippet": "NavigationRail {\n    NavigationRailItem(\n        selected = true,\n        onClick = {},\n        icon = { Icon(Icons.Default.Home, contentDescription = null) },\n        label = { Text(\"Home\") }\n    )\n}",
+        "fallback": {
+          "symbol": "NavigationRail",
+          "import": "androidx.compose.material3.NavigationRail",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "NavigationRail {\n    NavigationRailItem(\n        selected = true,\n        onClick = {},\n        icon = { Icon(Icons.Default.Home, contentDescription = null) },\n        label = { Text(\"Home\") }\n    )\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (navigation-rail); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 adds collapsed/expanded rail; WideNavigationRail is referenced in 1.5.0 release notes. Verify concrete expanded-rail API names in Phase 4."
+      }
+    },
+    {
+      "id": "bottom-sheets",
+      "name": "Bottom sheets",
+      "snapshot_slug": "bottom-sheets",
+      "category": "containment",
+      "expressive_status": "baseline",
+      "intent": "Present secondary content or actions from the bottom edge.",
+      "when_to_use": ["Secondary content or contextual actions anchored to the bottom", "Modal or standard sheets", "Share/action sheets"],
+      "contraindications": ["Critical destructive confirmation without dismissal handling", "Full-screen flows (use dialogs or a separate destination)", "Content that must remain visible while interacting elsewhere (unless non-modal)"],
+      "alternatives": ["dialogs", "side-sheets"],
+      "states": ["hidden", "partially-expanded", "expanded", "dragging"],
+      "semantics": {"role": "BottomSheet", "state": "Expanded/partially expanded and drag handle", "notes": "Provide a clear title and accessible drag handle; back must dismiss predictably."},
+      "tokens": {"color": ["surfaceContainerLow", "onSurface", "primary"], "shape": ["top corner large shapes"], "typography": ["titleLarge", "bodyMedium"], "size": ["drag handle 32x4dp"], "elevation": "level1"},
+      "motion": {"type": "mixed", "speeds": ["default", "fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for expand/collapse; fastEffectsSpec() for scrim", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "1.5.0 sheets respect MaterialTheme.motionScheme; keep partially-expanded anchors explicit."},
+      "sources": [
+        {"title": "M3 Bottom sheets overview (read 2026-12-15)", "url": "https://m3.material.io/components/bottom-sheets/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "ModalBottomSheet",
+        "import": "androidx.compose.material3.ModalBottomSheet",
+        "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+        "minimal_snippet": "if (showSheet) {\n    ModalBottomSheet(onDismissRequest = { showSheet = false }) {\n        Text(\"Share options\")\n    }\n}",
+        "fallback": {
+          "symbol": "ModalBottomSheet",
+          "import": "androidx.compose.material3.ModalBottomSheet",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "if (showSheet) {\n    ModalBottomSheet(onDismissRequest = { showSheet = false }) {\n        Text(\"Share options\")\n    }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (bottom-sheets); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 changed PartiallyExpanded anchor handling; opt-in annotation to verify in Phase 4."
+      }
+    },
+    {
+      "id": "side-sheets",
+      "name": "Side sheets",
+      "snapshot_slug": "side-sheets",
+      "category": "containment",
+      "expressive_status": "baseline",
+      "intent": "Present secondary content or actions from a side edge.",
+      "when_to_use": ["Large windows needing supplementary side content", "Custom adaptive surface when no official Compose side sheet API exists"],
+      "contraindications": ["Assuming an official Compose Material3 side sheet composable (snapshot lists Compose as Unavailable)", "Modal critical flows where a dialog is clearer"],
+      "alternatives": ["bottom-sheets", "dialogs", "navigation-drawer"],
+      "states": ["hidden", "open", "dragging", "disabled"],
+      "semantics": {"role": "Complementary / Modal", "state": "Open/closed state", "notes": "No official Compose Material3 side sheet API in the Phase 1 snapshot; custom implementations must expose semantics and focus handling."},
+      "tokens": {"color": ["surfaceContainerLow", "onSurface"], "shape": ["side sheet corner shapes"], "typography": ["titleLarge", "bodyMedium"], "size": ["standard/modal side sheet widths"], "elevation": "level1"},
+      "motion": {"type": "spatial", "speeds": ["default"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for side panel slide", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Use spatial motion for panel slide; ensure state is visible statically under reduced motion."},
+      "sources": [
+        {"title": "M3 Side sheets overview (read 2026-12-15)", "url": "https://m3.material.io/components/side-sheets/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "custom",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Surface",
+        "import": "androidx.compose.material3.Surface",
+        "opt_in": null,
+        "minimal_snippet": "@Composable\nfun SideSheetSurface(modifier: Modifier = Modifier, content: @Composable () -> Unit) {\n    Surface(modifier = modifier, shape = MaterialTheme.shapes.large, tonalElevation = 1.dp) { content() }\n}",
+        "fallback": {
+          "symbol": "Surface",
+          "import": "androidx.compose.material3.Surface",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "@Composable\nfun SideSheetSurface(modifier: Modifier = Modifier, content: @Composable () -> Unit) {\n    Surface(modifier = modifier, shape = MaterialTheme.shapes.large, tonalElevation = 1.dp) { content() }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (side-sheets: Compose Unavailable); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "AndroidX Compose Material3 has no official side sheet composable in the snapshot; this is a custom Surface scaffold, not a verified official API."
+      }
+    },
+    {
+      "id": "app-bars",
+      "name": "Top app bars",
+      "snapshot_slug": "app-bars",
+      "category": "navigation",
+      "expressive_status": "expressive_variant",
+      "intent": "Display screen title, navigation affordance, and 1-2 actions at the top.",
+      "when_to_use": ["Screen title and context", "1-2 key actions or overflow", "Flexible/expressive top app bar variants on 1.5.0"],
+      "contraindications": ["More than a few actions (use a toolbar or overflow menu)", "Showing duplicate navigation chrome with a navigation bar"],
+      "alternatives": ["toolbar-docked", "toolbar-floating", "navigation-bar"],
+      "states": ["collapsed", "expanded", "scrolled", "pinned"],
+      "semantics": {"role": "Header / Navigation", "state": "Collapsed/expanded scroll state", "notes": "Navigation icon needs contentDescription; title should be the screen heading."},
+      "tokens": {"color": ["surface", "surfaceContainer", "onSurface"], "shape": ["none", "expressive flexible shapes"], "typography": ["titleLarge", "titleMedium"], "size": ["small/medium/large flexible heights"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "mixed", "speeds": ["fast", "default"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for scroll offset; fastEffectsSpec() for container color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Scroll behavior uses spatial motion; reduced motion should not hide actions."},
+      "sources": [
+        {"title": "M3 Top app bar overview (read 2026-12-15)", "url": "https://m3.material.io/components/app-bars/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["MediumFlexibleTopAppBar", "LargeTopAppBar", "LargeFlexibleTopAppBar", "TwoRowsTopAppBar", "AppBarWithSearch"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "TopAppBar",
+        "import": "androidx.compose.material3.TopAppBar",
+        "opt_in": null,
+        "minimal_snippet": "TopAppBar(\n    title = { Text(\"Inbox\") },\n    navigationIcon = { IconButton(onClick = {}) { Icon(Icons.Default.Menu, contentDescription = \"Menu\") } }\n)",
+        "fallback": {
+          "symbol": "TopAppBar",
+          "import": "androidx.compose.material3.TopAppBar",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "TopAppBar(\n    title = { Text(\"Inbox\") },\n    navigationIcon = { IconButton(onClick = {}) { Icon(Icons.Default.Menu, contentDescription = \"Menu\") } }\n)"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (app-bars); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "TopAppBar variants graduated to stable in 1.5.0. AppBarWithSearch remains experimental. On 1.3.x TopAppBar requires ExperimentalMaterial3Api."
+      }
+    },
+    {
+      "id": "badges",
+      "name": "Badges",
+      "snapshot_slug": "badges",
+      "category": "communication",
+      "expressive_status": "baseline",
+      "intent": "Show a small status or count attached to an icon or destination.",
+      "when_to_use": ["Unread counts or status on navigation items/icons", "Small or large badge; max 4 characters including +"],
+      "contraindications": ["Long text or critical errors", "Standalone actions", "More than 999 items without compact notation"],
+      "alternatives": ["navigation-bar", "tabs", "snackbar"],
+      "states": ["hidden", "visible", "large"],
+      "semantics": {"role": "Status / text", "state": "Count or status value", "notes": "Include the count in the parent's contentDescription; truncate with + after 999."},
+      "tokens": {"color": ["error", "onError"], "shape": ["shapes.full"], "typography": ["labelSmall"], "size": ["small badge", "large badge"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for appearance/color", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "No bounce; badge visibility changes should be immediate or fast fade."},
+      "sources": [
+        {"title": "M3 Badge overview (read 2026-12-15)", "url": "https://m3.material.io/components/badges/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Badge",
+        "import": "androidx.compose.material3.Badge",
+        "opt_in": null,
+        "minimal_snippet": "Badge { Text(\"3\") }",
+        "fallback": {
+          "symbol": "Badge",
+          "import": "androidx.compose.material3.Badge",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "Badge { Text(\"3\") }"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (badges); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Use BadgedBox around an icon/destination to anchor the badge."
+      }
+    },
+    {
+      "id": "cards",
+      "name": "Cards",
+      "snapshot_slug": "cards",
+      "category": "containment",
+      "expressive_status": "baseline",
+      "intent": "Group related content and actions in a contained surface.",
+      "when_to_use": ["Grouping related content such as media, title, and actions", "Elevated, filled, or outlined emphasis", "Tappable content previews"],
+      "contraindications": ["Dense lists where ListItem is more appropriate", "Nesting cards inside cards", "Multiple primary actions per card"],
+      "alternatives": ["lists", "carousel", "dialogs"],
+      "states": ["enabled", "disabled", "pressed", "focused", "dragged"],
+      "semantics": {"role": "Card / Button (if clickable)", "state": "Clickable/selected state if interactive", "notes": "Whole-card click should have a single clear action and accessible label."},
+      "tokens": {"color": ["surfaceContainerLow", "surfaceContainerHighest", "onSurface", "outlineVariant"], "shape": ["shapes.medium"], "typography": ["titleMedium", "bodyMedium"], "size": ["content padding 16dp"], "elevation": "level1/0/outlined"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for pressed state layer", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Press feedback is effects-only; avoid spatial bounce on color."},
+      "sources": [
+        {"title": "M3 Cards overview (read 2026-12-15)", "url": "https://m3.material.io/components/cards/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Card",
+        "import": "androidx.compose.material3.Card",
+        "opt_in": null,
+        "minimal_snippet": "Card(modifier = Modifier.fillMaxWidth()) {\n    Text(\"Card content\", modifier = Modifier.padding(16.dp))\n}",
+        "fallback": {
+          "symbol": "Card",
+          "import": "androidx.compose.material3.Card",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "Card(modifier = Modifier.fillMaxWidth()) {\n    Text(\"Card content\", modifier = Modifier.padding(16.dp))\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (cards); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "ElevatedCard, FilledCard, and OutlinedCard provide the other variants; clickable cards are stable."
+      }
+    },
+    {
+      "id": "carousel",
+      "name": "Carousel",
+      "snapshot_slug": "carousel",
+      "category": "containment",
+      "expressive_status": "expressive_variant",
+      "intent": "Browse a horizontally scrollable set of visual items such as images or media.",
+      "when_to_use": ["Browsing visual items with optional labels", "Multi-browse, uncontained, multi-aspect, hero, center-aligned hero, or full-screen layouts", "Expressive browsing surfaces with parallax"],
+      "contraindications": ["Text-heavy lists (use lists)", "Critical actions that require all items visible at once", "Large numbers of items without lazy layout"],
+      "alternatives": ["cards", "lists"],
+      "states": ["idle", "dragging", "flung", "focused", "selected"],
+      "semantics": {"role": "Carousel / Collection", "state": "Current item and scroll state", "notes": "Carousels use the Carousel semantic role; expose item positions and keep keyboard/accessibility scrolling working."},
+      "tokens": {"color": ["surface", "surfaceContainer", "onSurface"], "shape": ["shapes.large", "item mask shapes"], "typography": ["titleMedium", "labelMedium"], "size": ["preferredItemWidth", "carousel item spacing"], "elevation": "level0/level1"},
+      "motion": {"type": "spatial", "speeds": ["default"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for fling/settle; carousel parallax via Modifier", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Carousels use spatial fling/settle; enable parallax only when it does not distract; respect reduced motion."},
+      "sources": [
+        {"title": "M3 Carousel overview (read 2026-12-15)", "url": "https://m3.material.io/components/carousel/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "HorizontalMultiBrowseCarousel",
+        "import": "androidx.compose.material3.carousel.HorizontalMultiBrowseCarousel",
+        "opt_in": null,
+        "minimal_snippet": "val state = rememberCarouselState { 6 }\nHorizontalMultiBrowseCarousel(\n    state = state,\n    modifier = Modifier.height(200.dp),\n    preferredItemWidth = 160.dp\n) { index ->\n    Card { Text(\"Item $index\") }\n}",
+        "fallback": {
+          "symbol": "HorizontalMultiBrowseCarousel",
+          "import": "androidx.compose.material3.carousel.HorizontalMultiBrowseCarousel",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "val state = rememberCarouselState { 6 }\nHorizontalMultiBrowseCarousel(\n    state = state,\n    modifier = Modifier.height(200.dp),\n    preferredItemWidth = 160.dp\n) { index ->\n    Card { Text(\"Item $index\") }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (carousel); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Multi-browse and uncontained Carousel APIs are stable in 1.5.0. Modifier.carouselParallaxScrollEffect and multi-aspect support remain experimental. Additional imports (rememberCarouselState) come from androidx.compose.material3.carousel; verify exact signatures in Phase 4."
+      }
+    },
+    {
+      "id": "checkbox",
+      "name": "Checkbox",
+      "snapshot_slug": "checkbox",
+      "category": "selection",
+      "expressive_status": "baseline",
+      "intent": "Select one or more independent items from a list.",
+      "when_to_use": ["Multi-selection from a list", "An item with an indeterminate state", "Explicit confirmation in forms"],
+      "contraindications": ["Single choice from a list (use radio-button)", "Immediate settings that apply instantly (consider switch)", "More than a few options with no list structure"],
+      "alternatives": ["switch", "radio-button", "chips"],
+      "states": ["unchecked", "checked", "indeterminate", "disabled", "hovered", "focused", "pressed"],
+      "semantics": {"role": "Checkbox", "state": "Checked / unchecked / indeterminate", "notes": "Use Modifier.toggleable on the row for a larger target; label must describe the option."},
+      "tokens": {"color": ["primary", "onPrimary", "onSurfaceVariant", "outline"], "shape": ["shapes.extraSmall"], "typography": ["bodyLarge"], "size": ["48dp touch target"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for check/color", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Check mark and color changes are effects-only."},
+      "sources": [
+        {"title": "M3 Checkbox overview (read 2026-12-15)", "url": "https://m3.material.io/components/checkbox/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Checkbox",
+        "import": "androidx.compose.material3.Checkbox",
+        "opt_in": null,
+        "minimal_snippet": "Checkbox(checked = checked, onCheckedChange = { checked = it })",
+        "fallback": {
+          "symbol": "Checkbox",
+          "import": "androidx.compose.material3.Checkbox",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "Checkbox(checked = checked, onCheckedChange = { checked = it })"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (checkbox); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Checkbox remains valid on all tiers; not a deprecated API."
+      }
+    },
+    {
+      "id": "chips",
+      "name": "Chips",
+      "snapshot_slug": "chips",
+      "category": "selection",
+      "expressive_status": "expressive_variant",
+      "intent": "Enable compact filtering, input tokens, or suggestions.",
+      "when_to_use": ["Filter chips for filtering content", "Input chips for user-entered tokens", "Expressive filter/input shape morph in 1.5.0"],
+      "contraindications": ["Primary actions (use buttons; assist/suggestion chips migrate to XS buttons in Expressive)", "Long labels that wrap across lines"],
+      "alternatives": ["segmented-buttons", "button-groups", "checkbox"],
+      "states": ["enabled", "disabled", "selected", "focused", "pressed"],
+      "semantics": {"role": "Checkbox (filter) / Text input token", "state": "Selected state for filter chips", "notes": "Filter chips expose selected state; input chips should provide remove actions."},
+      "tokens": {"color": ["secondaryContainer", "onSecondaryContainer", "surfaceContainerHighest", "outline"], "shape": ["shapes.small", "shapes.full (selected morph)"], "typography": ["labelLarge"], "size": ["32dp height", "min 48dp touch target"], "elevation": "elevated variant only"},
+      "motion": {"type": "mixed", "speeds": ["fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for selected shape morph; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Expressive filter/input chips shape-morph on selection."},
+      "sources": [
+        {"title": "M3 Chips overview (read 2026-12-15)", "url": "https://m3.material.io/components/chips/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["FilterChip", "ElevatedFilterChip", "InputChip"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "FilterChip",
+        "import": "androidx.compose.material3.FilterChip",
+        "opt_in": null,
+        "minimal_snippet": "FilterChip(selected = selected, onClick = { selected = !selected }, label = { Text(\"Unread\") })",
+        "fallback": {
+          "symbol": "FilterChip",
+          "import": "androidx.compose.material3.FilterChip",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "FilterChip(selected = selected, onClick = { selected = !selected }, label = { Text(\"Unread\") })"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (chips); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 expressive chips add shape-morphing selection, padding, and horizontalArrangement. Assist/suggestion chips are no longer recommended in Expressive; use XS buttons."
+      }
+    },
+    {
+      "id": "dialogs",
+      "name": "Dialogs",
+      "snapshot_slug": "dialogs",
+      "category": "containment",
+      "expressive_status": "baseline",
+      "intent": "Interrupt the user to confirm a decision or show brief critical information.",
+      "when_to_use": ["Confirmation before destructive actions", "Short blocking alerts that need a decision", "Full-screen dialogs on compact screens for complex tasks"],
+      "contraindications": ["Non-critical status updates (use snackbar)", "Long forms (use a screen or sheet)", "Stacking dialogs"],
+      "alternatives": ["bottom-sheets", "side-sheets", "snackbar"],
+      "states": ["open", "closed", "focused", "disabled"],
+      "semantics": {"role": "Dialog", "state": "Open state", "notes": "Trap focus within the dialog; title and actions must be reachable; back dismisses when allowed."},
+      "tokens": {"color": ["surfaceContainerHigh", "onSurface", "primary"], "shape": ["shapes.extraLarge"], "typography": ["headlineSmall", "bodyMedium", "labelLarge"], "size": ["min width 280dp", "max width 560dp"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for scrim/content fade", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Keep open/closed state clear without relying on fade."},
+      "sources": [
+        {"title": "M3 Dialogs overview (read 2026-12-15)", "url": "https://m3.material.io/components/dialogs/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "AlertDialog",
+        "import": "androidx.compose.material3.AlertDialog",
+        "opt_in": null,
+        "minimal_snippet": "AlertDialog(\n    onDismissRequest = { /* dismiss */ },\n    confirmButton = { TextButton(onClick = { /* confirm */ }) { Text(\"OK\") } },\n    title = { Text(\"Discard draft?\") },\n    text = { Text(\"This can't be undone.\") }\n)",
+        "fallback": {
+          "symbol": "AlertDialog",
+          "import": "androidx.compose.material3.AlertDialog",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "AlertDialog(\n    onDismissRequest = { /* dismiss */ },\n    confirmButton = { TextButton(onClick = { /* confirm */ }) { Text(\"OK\") } },\n    title = { Text(\"Discard draft?\") },\n    text = { Text(\"This can't be undone.\") }\n)"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (dialogs); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "BasicAlertDialog is stable in 1.5.0 for custom layouts."
+      }
+    },
+    {
+      "id": "divider",
+      "name": "Divider",
+      "snapshot_slug": "divider",
+      "category": "containment",
+      "expressive_status": "baseline",
+      "intent": "Separate groups of content.",
+      "when_to_use": ["Separating groups in lists or menus", "Dividing sections on a surface"],
+      "contraindications": ["Separating items that are already visually distinct with cards or spacing", "Every list row (creates visual noise)"],
+      "alternatives": ["lists", "cards"],
+      "states": ["visible", "inset"],
+      "semantics": {"role": "None (decorative)", "state": "N/A", "notes": "Decorative separators should not be exposed as focusable content."},
+      "tokens": {"color": ["outlineVariant"], "shape": ["none"], "size": ["1dp thickness"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() when divider color animates", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Static component; no motion required."},
+      "sources": [
+        {"title": "M3 Divider overview (read 2026-12-15)", "url": "https://m3.material.io/components/divider/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "HorizontalDivider",
+        "import": "androidx.compose.material3.HorizontalDivider",
+        "opt_in": null,
+        "minimal_snippet": "HorizontalDivider()",
+        "fallback": {
+          "symbol": "HorizontalDivider",
+          "import": "androidx.compose.material3.HorizontalDivider",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "HorizontalDivider()"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (divider); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Use VerticalDivider for vertical grouping."
+      }
+    },
+    {
+      "id": "lists",
+      "name": "Lists",
+      "snapshot_slug": "lists",
+      "category": "containment",
+      "expressive_status": "expressive_variant",
+      "intent": "Display a vertical collection of related items.",
+      "when_to_use": ["Settings, messages, search results, and media lists", "Standard or expressive segmented list items (1.5.0)", "Selection treatment and flexible slots"],
+      "contraindications": ["Small sets that fit in a card", "Grid layouts (use LazyVerticalGrid)", "List items with more than one primary action"],
+      "alternatives": ["cards", "menus", "checkbox", "switch"],
+      "states": ["enabled", "disabled", "selected", "pressed", "focused"],
+      "semantics": {"role": "List / ListItem", "state": "Selected state when selectable", "notes": "Keep headline labels meaningful; supporting text should not repeat the headline."},
+      "tokens": {"color": ["surface", "surfaceContainer", "onSurface", "secondaryContainer"], "shape": ["segmented list item shapes (Expressive)"], "typography": ["bodyLarge", "titleMedium", "labelMedium"], "size": ["56dp+ item heights", "segmented item spacing"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for selection/pressed state", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Segmented expressive list items use shape/selection treatments; selection state must be visible statically."},
+      "sources": [
+        {"title": "M3 Lists overview (read 2026-12-15)", "url": "https://m3.material.io/components/lists/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["SegmentedListItem", "InteractiveListItem"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "ListItem",
+        "import": "androidx.compose.material3.ListItem",
+        "opt_in": null,
+        "minimal_snippet": "ListItem(\n    headlineContent = { Text(\"Wi-Fi\") },\n    supportingContent = { Text(\"Connected\") },\n    trailingContent = { Switch(checked = true, onCheckedChange = {}) }\n)",
+        "fallback": {
+          "symbol": "ListItem",
+          "import": "androidx.compose.material3.ListItem",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "ListItem(\n    headlineContent = { Text(\"Wi-Fi\") },\n    supportingContent = { Text(\"Connected\") },\n    trailingContent = { Switch(checked = true, onCheckedChange = {}) }\n)"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (lists); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Expressive and segmented ListItem variants are stable in 1.5.0; the M3 page availability table rendered empty in Phase 1, so page-level accessibility is unverified."
+      }
+    },
+    {
+      "id": "menus",
+      "name": "Menus",
+      "snapshot_slug": "menus",
+      "category": "actions",
+      "expressive_status": "expressive_variant",
+      "intent": "Show a temporary vertical list of actions or choices.",
+      "when_to_use": ["Overflow actions", "Context actions on an item", "Selectable/checkable menu items with submenus in 1.5.0"],
+      "contraindications": ["Primary navigation between screens", "Critical actions that need an inline explanation", "Long lists that need scrolling search"],
+      "alternatives": ["split-button", "dialogs", "bottom-sheets"],
+      "states": ["closed", "open", "focused", "disabled", "selected"],
+      "semantics": {"role": "Menu / MenuItem", "state": "Expanded state; selectable/checkable item state", "notes": "Use SelectableDropdownMenuItem or CheckableDropdownMenuItem for selection semantics; support submenu navigation and dismissal."},
+      "tokens": {"color": ["surfaceContainer", "onSurface", "secondaryContainer"], "shape": ["shapes.extraSmall", "new expressive menu shapes"], "typography": ["labelLarge", "bodyLarge"], "size": ["48dp item height", "submenu gap"], "elevation": "level2"},
+      "motion": {"type": "spatial", "speeds": ["fast", "default"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for menu/submenu open; fastEffectsSpec() for item highlight", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "1.5.0 refines submenu motion; menus use spatial open/close and effects highlight."},
+      "sources": [
+        {"title": "M3 Menus overview (read 2026-12-15)", "url": "https://m3.material.io/components/menus/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["SelectableDropdownMenuItem", "CheckableDropdownMenuItem", "DropdownMenuPopupPositionProvider"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "DropdownMenu",
+        "import": "androidx.compose.material3.DropdownMenu",
+        "opt_in": null,
+        "minimal_snippet": "DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {\n    DropdownMenuItem(text = { Text(\"Duplicate\") }, onClick = { expanded = false })\n}",
+        "fallback": {
+          "symbol": "DropdownMenu",
+          "import": "androidx.compose.material3.DropdownMenu",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {\n    DropdownMenuItem(text = { Text(\"Duplicate\") }, onClick = { expanded = false })\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (menus); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Expressive menu items and DropdownMenuPopupPositionProvider are stable in 1.5.0. DropdownMenuItem remains valid on baseline versions."
+      }
+    },
+    {
+      "id": "radio-button",
+      "name": "Radio button",
+      "snapshot_slug": "radio-button",
+      "category": "selection",
+      "expressive_status": "baseline",
+      "intent": "Select exactly one option from a mutually exclusive list.",
+      "when_to_use": ["Single selection from a small visible list", "Mutually exclusive choices in forms"],
+      "contraindications": ["Multiple independent selections (use checkbox)", "Independent on/off settings (use switch)", "More than 5 options without a dropdown"],
+      "alternatives": ["switch", "checkbox", "segmented-buttons", "chips"],
+      "states": ["unselected", "selected", "disabled", "hovered", "focused", "pressed"],
+      "semantics": {"role": "RadioButton", "state": "Selected state; group exposes selectableGroup", "notes": "Wrap options in Modifier.selectableGroup() and use Modifier.selectable on each row."},
+      "tokens": {"color": ["primary", "onPrimary", "onSurfaceVariant", "outline"], "shape": ["shapes.full"], "typography": ["bodyLarge"], "size": ["48dp touch target"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for selected color/dot", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Effects-only selection feedback."},
+      "sources": [
+        {"title": "M3 Radio button overview (read 2026-12-15)", "url": "https://m3.material.io/components/radio-button/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "RadioButton",
+        "import": "androidx.compose.material3.RadioButton",
+        "opt_in": null,
+        "minimal_snippet": "RadioButton(selected = selected, onClick = { selected = true })",
+        "fallback": {
+          "symbol": "RadioButton",
+          "import": "androidx.compose.material3.RadioButton",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "RadioButton(selected = selected, onClick = { selected = true })"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (radio-button); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "RadioButton remains valid on all tiers; not a deprecated API."
+      }
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "snapshot_slug": "search",
+      "category": "text_input",
+      "expressive_status": "expressive_variant",
+      "intent": "Enter a query and show suggestions or results.",
+      "when_to_use": ["Searching content within an app", "Contained or divided search styles with suggestions", "Expanded docked/full-screen search on larger windows"],
+      "contraindications": ["Simple single-line text entry (use text-fields)", "When search results are not available"],
+      "alternatives": ["text-fields", "app-bars"],
+      "states": ["collapsed", "expanded", "empty", "typing", "results", "disabled"],
+      "semantics": {"role": "Search / TextField", "state": "Expanded state and query text", "notes": "Expose expanded/collapsed state to accessibility; provide clear button labels and result count announcements."},
+      "tokens": {"color": ["surfaceContainerHighest", "onSurface", "primary"], "shape": ["shapes.full"], "typography": ["bodyLarge"], "size": ["56dp search bar height", "docked/full-screen expanded widths"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "mixed", "speeds": ["default", "fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for expand/collapse; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Expanding search is spatial; keep query/results visible without animation."},
+      "sources": [
+        {"title": "M3 Search overview (read 2026-12-15)", "url": "https://m3.material.io/components/search/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["AppBarWithSearch", "ExpandedDockedSearchBarWithGap", "ExpandedFullScreenContainedSearchBar"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "SearchBar",
+        "import": "androidx.compose.material3.SearchBar",
+        "opt_in": null,
+        "minimal_snippet": "SearchBar(\n    inputField = {\n        SearchBarDefaults.InputField(\n            query = query,\n            onQueryChange = { query = it },\n            onSearch = { /* submit */ },\n            expanded = false,\n            onExpandedChange = {}\n        )\n    }\n) { /* results */ }",
+        "fallback": {
+          "symbol": "SearchBar",
+          "import": "androidx.compose.material3.SearchBar",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "SearchBar(\n    query = query,\n    onQueryChange = { query = it },\n    onSearch = { /* submit */ },\n    active = active,\n    onActiveChange = { active = it }\n) { /* results */ }"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (search); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Slot-based SearchBar is stable in 1.5.0; AppBarWithSearch remains experimental. M3 availability table rendered empty in Phase 1. Verify exact SearchBar signatures in Phase 4."
+      }
+    },
+    {
+      "id": "sliders",
+      "name": "Sliders",
+      "snapshot_slug": "sliders",
+      "category": "selection",
+      "expressive_status": "expressive_variant",
+      "intent": "Select a value or range along a track.",
+      "when_to_use": ["Adjusting continuous or discrete values", "Range selection", "Expressive orientation, shape sizes, and inset icons on 1.5.0"],
+      "contraindications": ["Exact numeric entry where a text field is clearer", "Binary choices"],
+      "alternatives": ["text-fields", "buttons"],
+      "states": ["enabled", "disabled", "focused", "dragging", "pressed"],
+      "semantics": {"role": "Slider", "state": "Current value and range", "notes": "Provide value/range semantics from state; announce min/max and steps."},
+      "tokens": {"color": ["primary", "secondaryContainer", "surfaceContainerHighest"], "shape": ["track/thumb shapes", "expressive size shapes"], "size": ["XS-S-M-L-XL expressive sizes", "48dp touch target"], "elevation": "none"},
+      "motion": {"type": "spatial", "speeds": ["fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for thumb/track size/shape; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Thumb press/inset icon shape changes are spatial; value updates must be visible statically."},
+      "sources": [
+        {"title": "M3 Sliders overview (read 2026-12-15)", "url": "https://m3.material.io/components/sliders/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Slider",
+        "import": "androidx.compose.material3.Slider",
+        "opt_in": null,
+        "minimal_snippet": "val state = remember { SliderState(value = 0.4f) }\nSlider(state = state, onValueChange = { /* optional side effect */ })",
+        "fallback": {
+          "symbol": "Slider",
+          "import": "androidx.compose.material3.Slider",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "var value by remember { mutableFloatStateOf(0.4f) }\nSlider(value = value, onValueChange = { value = it })"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (sliders); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 stateless Slider overloads are deprecated in favor of SliderState/RangeSliderState; onValueChange is required and moved. M3 availability table rendered empty in Phase 1."
+      }
+    },
+    {
+      "id": "snackbar",
+      "name": "Snackbar",
+      "snapshot_slug": "snackbar",
+      "category": "communication",
+      "expressive_status": "baseline",
+      "intent": "Show a short process update or lightweight action feedback.",
+      "when_to_use": ["Brief confirmation or undo after an action", "Non-blocking status messages", "Auto-dismiss or persistent updates"],
+      "contraindications": ["Critical errors requiring a decision (use dialog)", "Long messages or multiple simultaneous snackbars"],
+      "alternatives": ["badges", "dialogs"],
+      "states": ["hidden", "visible", "actioned"],
+      "semantics": {"role": "LiveRegion / Status", "state": "Visible message", "notes": "Use appropriate live region semantics; action button must be reachable; auto-dismiss timing must allow reading."},
+      "tokens": {"color": ["inverseSurface", "inverseOnSurface", "inversePrimary"], "shape": ["shapes.extraSmall"], "typography": ["bodyMedium", "labelLarge"], "size": ["min height 48dp"], "elevation": "level3"},
+      "motion": {"type": "spatial", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for enter/exit", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Enter/exit translation is spatial; keep message readable under reduced motion."},
+      "sources": [
+        {"title": "M3 Snackbar overview (read 2026-12-15)", "url": "https://m3.material.io/components/snackbar/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Snackbar",
+        "import": "androidx.compose.material3.Snackbar",
+        "opt_in": null,
+        "minimal_snippet": "Snackbar(action = { TextButton(onClick = { /* undo */ }) { Text(\"Undo\") } }) {\n    Text(\"Item deleted\")\n}",
+        "fallback": {
+          "symbol": "Snackbar",
+          "import": "androidx.compose.material3.Snackbar",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "Snackbar(action = { TextButton(onClick = { /* undo */ }) { Text(\"Undo\") } }) {\n    Text(\"Item deleted\")\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (snackbar); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Host snackbars in a Scaffold SnackbarHost and prefer a single active snackbar."
+      }
+    },
+    {
+      "id": "switch",
+      "name": "Switch",
+      "snapshot_slug": "switch",
+      "category": "selection",
+      "expressive_status": "baseline",
+      "intent": "Toggle an independent on/off setting.",
+      "when_to_use": ["Independent settings that apply immediately", "Toggling notifications, Wi-Fi, dark mode, or similar options"],
+      "contraindications": ["Mutually exclusive choices (use radio-button)", "Requiring a form submit after toggling", "Multiple selections from a list (use checkbox)"],
+      "alternatives": ["checkbox", "radio-button"],
+      "states": ["off", "on", "disabled", "hovered", "focused", "pressed"],
+      "semantics": {"role": "Switch", "state": "On/off toggleable state", "notes": "Expose toggleable state; label should describe the setting. Switch remains valid on every version tier, including notification toggles."},
+      "tokens": {"color": ["primary", "onPrimary", "surfaceContainerHighest", "outline"], "shape": ["shapes.full", "track/thumb shapes"], "size": ["52x32dp track", "48dp touch target"], "elevation": "none"},
+      "motion": {"type": "mixed", "speeds": ["fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for thumb position/size; fastEffectsSpec() for track/handle color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Thumb slide is spatial; color change uses effects; drag must be interruptible."},
+      "sources": [
+        {"title": "M3 Switch overview (read 2026-12-15)", "url": "https://m3.material.io/components/switch/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "Switch",
+        "import": "androidx.compose.material3.Switch",
+        "opt_in": null,
+        "minimal_snippet": "Switch(checked = notificationsEnabled, onCheckedChange = { notificationsEnabled = it })",
+        "fallback": {
+          "symbol": "Switch",
+          "import": "androidx.compose.material3.Switch",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "Switch(checked = notificationsEnabled, onCheckedChange = { notificationsEnabled = it })"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (switch); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Still-valid traditional component on all tiers; audit_components.py must not flag Switch for notification toggles."
+      }
+    },
+    {
+      "id": "tabs",
+      "name": "Tabs",
+      "snapshot_slug": "tabs",
+      "category": "navigation",
+      "expressive_status": "baseline",
+      "intent": "Switch between related views or content sections at the same level.",
+      "when_to_use": ["2-7 related views within a screen", "Primary or secondary tab rows", "Horizontally scrollable tab sets"],
+      "contraindications": ["Top-level app destinations (use navigation-bar or navigation-rail)", "More than 7 tabs without scrolling", "Sequential workflows that need next/back"],
+      "alternatives": ["navigation-bar", "navigation-rail", "segmented-buttons"],
+      "states": ["selected", "unselected", "disabled", "focused", "pressed"],
+      "semantics": {"role": "Tab / TabList", "state": "Selected tab", "notes": "Tabs expose selected state; use Modifier.tabIndicator or TabRow behavior; keep labels short."},
+      "tokens": {"color": ["primary", "onPrimary", "surfaceContainer", "onSurfaceVariant"], "shape": ["indicator shapes"], "typography": ["titleSmall", "labelLarge"], "size": ["48dp tab height"], "elevation": "none"},
+      "motion": {"type": "spatial", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for indicator movement", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Indicator movement is spatial; content changes should remain readable statically."},
+      "sources": [
+        {"title": "M3 Tabs overview (read 2026-12-15)", "url": "https://m3.material.io/components/tabs/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "TabRow",
+        "import": "androidx.compose.material3.TabRow",
+        "opt_in": null,
+        "minimal_snippet": "TabRow(selectedTabIndex = 0) {\n    Tab(selected = true, onClick = {}, text = { Text(\"Overview\") })\n    Tab(selected = false, onClick = {}, text = { Text(\"Details\") })\n}",
+        "fallback": {
+          "symbol": "TabRow",
+          "import": "androidx.compose.material3.TabRow",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "TabRow(selectedTabIndex = 0) {\n    Tab(selected = true, onClick = {}, text = { Text(\"Overview\") })\n    Tab(selected = false, onClick = {}, text = { Text(\"Details\") })\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (tabs); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "PrimaryTabRow/SecondaryTabRow variants exist in newer Material3; baseline TabRow remains valid."
+      }
+    },
+    {
+      "id": "text-fields",
+      "name": "Text fields",
+      "snapshot_slug": "text-fields",
+      "category": "text_input",
+      "expressive_status": "expressive_variant",
+      "intent": "Accept text input from the user.",
+      "when_to_use": ["Forms, settings, and single/multi-line text entry", "Filled or outlined styles", "Expressive rounded shapes, tonal colors, and inside/cutout labels on 1.5.0"],
+      "contraindications": ["Choosing from a fixed small set (use chips/segmented/radio)", "Search flows where a search bar is expected"],
+      "alternatives": ["search", "date-pickers", "time-pickers"],
+      "states": ["empty", "focused", "filled", "error", "disabled", "read-only"],
+      "semantics": {"role": "TextField", "state": "Text value and error state", "notes": "Associate labels and supporting/error text; expose error state semantics; keep keyboard types appropriate."},
+      "tokens": {"color": ["primary", "onSurface", "surfaceContainerHighest", "outline", "error"], "shape": ["shapes.extraSmall", "TextFieldDefaults.roundedShape (Expressive)"], "typography": ["bodyLarge", "bodySmall"], "size": ["56dp height"], "elevation": "none"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for label/focus color; fastSpatialSpec() for label position/shape", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Expressive label position and shape changes are spatial; color/border changes use effects."},
+      "sources": [
+        {"title": "M3 Text fields overview (read 2026-12-15)", "url": "https://m3.material.io/components/text-fields/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["TextFieldDefaults.roundedShape", "TextFieldDefaults.tonalColors()", "TextFieldLabelPosition.Inside", "TextFieldLabelPosition.Cutout"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "OutlinedTextField",
+        "import": "androidx.compose.material3.OutlinedTextField",
+        "opt_in": null,
+        "minimal_snippet": "OutlinedTextField(\n    value = text,\n    onValueChange = { text = it },\n    label = { Text(\"Email\") }\n)",
+        "fallback": {
+          "symbol": "OutlinedTextField",
+          "import": "androidx.compose.material3.OutlinedTextField",
+          "opt_in": null,
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "OutlinedTextField(\n    value = text,\n    onValueChange = { text = it },\n    label = { Text(\"Email\") }\n)"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (text-fields); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "Expressive styling options are stable in 1.5.0. Stateful/stateless TextField migration notes in 1.6.0-alpha; base OutlinedTextField remains valid."
+      }
+    },
+    {
+      "id": "toolbar-docked",
+      "name": "Docked toolbar (Expressive)",
+      "snapshot_slug": "toolbars",
+      "category": "navigation",
+      "expressive_status": "expressive_only",
+      "intent": "Display frequently used page actions in a short bar docked to an edge.",
+      "when_to_use": ["Replacing bottom app bar in M3 Expressive", "Page-relevant actions paired with buttons, icon buttons, and text fields", "Paired with a FAB when emphasis is needed"],
+      "contraindications": ["Showing at the same time as a navigation bar", "Actions that belong in the top app bar", "Baseline projects without a verified docked toolbar implementation"],
+      "alternatives": ["toolbar-floating", "bottom-app-bar", "app-bars"],
+      "states": ["enabled", "disabled", "pressed", "focused"],
+      "semantics": {"role": "Toolbar", "state": "No selected state", "notes": "Each action needs contentDescription; do not duplicate navigation bar actions."},
+      "tokens": {"color": ["surfaceContainer", "vibrant color styles", "primary"], "shape": ["toolbar container shapes"], "typography": ["labelLarge"], "size": ["shorter than bottom app bar (Expressive)"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "mixed", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastSpatialSpec() for action movement; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.6f, stiffness = 800f)", "notes": "Keep toolbar actions visible statically under reduced motion."},
+      "sources": [
+        {"title": "M3 Toolbars overview (read 2026-12-15)", "url": "https://m3.material.io/components/toolbars/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "unknown",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "BottomAppBar",
+        "import": "androidx.compose.material3.BottomAppBar",
+        "opt_in": null,
+        "minimal_snippet": "BottomAppBar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Search, contentDescription = \"Search\") }\n}",
+        "fallback": {
+          "symbol": "BottomAppBar",
+          "import": "androidx.compose.material3.BottomAppBar",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "BottomAppBar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Search, contentDescription = \"Search\") }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (toolbars); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "M3 page lists Jetpack Compose: Expressive - Docked toolbar as Available, but the Phase 1 release-notes snapshot names only BottomAppBar/FlexibleBottomAppBar, not a dedicated DockedToolbar symbol. Marked unknown until Phase 4 verifies the exact API; BottomAppBar is the safe baseline candidate."
+      }
+    },
+    {
+      "id": "toolbar-floating",
+      "name": "Floating toolbar (Expressive)",
+      "snapshot_slug": "toolbars",
+      "category": "navigation",
+      "expressive_status": "expressive_only",
+      "intent": "Float a versatile toolbar of actions near an edge, optionally with a FAB.",
+      "when_to_use": ["Many page actions with horizontal or vertical layout", "Pairing with a FAB", "Standard or vibrant color styles in M3 Expressive"],
+      "contraindications": ["Showing at the same time as a navigation bar", "Baseline versions without FloatingToolbar (use bottom app bar)", "Actions that require a persistent top app bar context"],
+      "alternatives": ["toolbar-docked", "bottom-app-bar", "fab-menu"],
+      "states": ["collapsed", "expanded", "hidden", "pressed"],
+      "semantics": {"role": "Toolbar", "state": "Expanded/collapsed state", "notes": "Expose expand/collapse actions to accessibility services; keep actions reachable when collapsed."},
+      "tokens": {"color": ["surfaceContainer", "FloatingToolbarColors", "primary"], "shape": ["pill/floating container shapes"], "typography": ["labelLarge"], "size": ["horizontal/vertical layouts"], "elevation": "level3"},
+      "motion": {"type": "mixed", "speeds": ["default"], "shape_morphing": true, "compose_api": "MaterialTheme.motionScheme.defaultSpatialSpec() for expand/collapse; fastEffectsSpec() for color", "fallback": "spring(dampingRatio = 0.8f, stiffness = 380f)", "notes": "Toolbar expansion and FAB attachment are spatial; use scroll behavior to hide on scroll when centered."},
+      "sources": [
+        {"title": "M3 Toolbars overview (read 2026-12-15)", "url": "https://m3.material.io/components/toolbars/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "expressive_variants": ["FloatingToolbar", "HorizontalFloatingToolbar"],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "FloatingToolbar",
+        "import": "androidx.compose.material3.FloatingToolbar",
+        "opt_in": null,
+        "minimal_snippet": "FloatingToolbar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }\n    IconButton(onClick = {}) { Icon(Icons.Default.Delete, contentDescription = \"Delete\") }\n}",
+        "fallback": {
+          "symbol": "BottomAppBar",
+          "import": "androidx.compose.material3.BottomAppBar",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "BottomAppBar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Edit, contentDescription = \"Edit\") }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (toolbars); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "FloatingToolbar and HorizontalFloatingToolbar graduated to stable in 1.5.0. Verify exact slot/parameter names in Phase 4."
+      }
+    },
+    {
+      "id": "bottom-app-bar",
+      "name": "Bottom app bar (no longer recommended)",
+      "snapshot_slug": "toolbars",
+      "category": "navigation",
+      "expressive_status": "no_longer_recommended",
+      "intent": "Display actions in a bar anchored to the bottom edge.",
+      "when_to_use": ["Legacy baseline projects that cannot upgrade to 1.5.0", "Baseline bottom actions when docked toolbar is unavailable"],
+      "contraindications": ["New M3 Expressive projects (use docked or floating toolbar)", "Showing together with a navigation bar"],
+      "alternatives": ["toolbar-docked", "toolbar-floating"],
+      "states": ["enabled", "disabled", "pressed", "focused"],
+      "semantics": {"role": "Toolbar", "state": "No selected state", "notes": "M3 Expressive replaces the bottom app bar with the shorter docked toolbar."},
+      "tokens": {"color": ["surfaceContainer", "onSurface"], "shape": ["toolbar container shapes"], "typography": ["labelLarge"], "size": ["baseline bottom app bar height"], "elevation": "tonal elevation 0"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for color/state layer", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Prefer the docked toolbar's expressive motion when migrating."},
+      "sources": [
+        {"title": "M3 Toolbars overview (read 2026-12-15)", "url": "https://m3.material.io/components/toolbars/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "deprecated",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "BottomAppBar",
+        "import": "androidx.compose.material3.BottomAppBar",
+        "opt_in": null,
+        "minimal_snippet": "BottomAppBar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Search, contentDescription = \"Search\") }\n}",
+        "fallback": {
+          "symbol": "BottomAppBar",
+          "import": "androidx.compose.material3.BottomAppBar",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "BottomAppBar {\n    IconButton(onClick = {}) { Icon(Icons.Default.Search, contentDescription = \"Search\") }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (toolbars); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "M3 no longer recommends the bottom app bar in Expressive; BottomAppBar API became stable in 1.5.0 but audit_components.py flags it when Expressive is available."
+      }
+    },
+    {
+      "id": "tooltips",
+      "name": "Tooltips",
+      "snapshot_slug": "tooltips",
+      "category": "communication",
+      "expressive_status": "baseline",
+      "intent": "Show brief contextual help on hover, focus, or long press.",
+      "when_to_use": ["Explaining an icon button or truncated label", "Plain or rich tooltips", "On web, describe icon-only actions on hover"],
+      "contraindications": ["Critical instructions or long content", "Touch-only flows without a long-press affordance", "Hiding essential actions behind tooltips"],
+      "alternatives": ["menus", "snackbar", "badges"],
+      "states": ["hidden", "visible", "focused", "hovered"],
+      "semantics": {"role": "Tooltip", "state": "Visible state", "notes": "Tooltips supplement, not replace, accessible names; provide contentDescription on the anchor."},
+      "tokens": {"color": ["inverseSurface", "inverseOnSurface", "surfaceContainer"], "shape": ["shapes.extraSmall", "custom caret shape"], "typography": ["bodySmall", "labelLarge"], "size": ["max width 200dp plain tooltip"], "elevation": "level2"},
+      "motion": {"type": "effects", "speeds": ["fast"], "shape_morphing": false, "compose_api": "MaterialTheme.motionScheme.fastEffectsSpec() for fade/alpha", "fallback": "spring(dampingRatio = 1.0f, stiffness = 3800f)", "notes": "Fade only; keep tooltip text accessible to screen readers."},
+      "sources": [
+        {"title": "M3 Tooltips overview (read 2026-12-15)", "url": "https://m3.material.io/components/tooltips/overview", "read_date": "2026-12-15"},
+        {"title": "Compose Material3 release notes 1.5.0 (read 2026-12-15)", "url": "https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0", "read_date": "2026-12-15"}
+      ],
+      "compose": {
+        "status": "official",
+        "artifact": "androidx.compose.material3:material3",
+        "tested_version": "1.5.0",
+        "verification_level": "verified_from_release_notes",
+        "verified_date": "2026-12-15",
+        "symbol": "PlainTooltip",
+        "import": "androidx.compose.material3.PlainTooltip",
+        "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+        "minimal_snippet": "TooltipBox(\n    positionProvider = TooltipDefaults.rememberPlainTooltipPositionProvider(),\n    tooltip = { PlainTooltip { Text(\"Copy\") } },\n    state = rememberTooltipState()\n) {\n    IconButton(onClick = {}) { Icon(Icons.Default.ContentCopy, contentDescription = \"Copy\") }\n}",
+        "fallback": {
+          "symbol": "PlainTooltip",
+          "import": "androidx.compose.material3.PlainTooltip",
+          "opt_in": "@OptIn(ExperimentalMaterial3Api::class)",
+          "tested_version": "1.3.1",
+          "verification_level": "verified_from_release_notes",
+          "minimal_snippet": "TooltipBox(\n    positionProvider = TooltipDefaults.rememberPlainTooltipPositionProvider(),\n    tooltip = { PlainTooltip { Text(\"Copy\") } },\n    state = rememberTooltipState()\n) {\n    IconButton(onClick = {}) { Icon(Icons.Default.ContentCopy, contentDescription = \"Copy\") }\n}"
+        },
+        "evidence_ref": "evidence/baseline/m3-components-inventory.md (tooltips); androidx-compose-material3.md.txt#1.5.0",
+        "notes": "1.5.0 adds caret shape configuration and expanded position provider. Tooltip opt-in annotation to verify in Phase 4."
+      }
+    }
+  ]
+}
