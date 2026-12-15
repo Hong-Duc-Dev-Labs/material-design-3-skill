@@ -1,0 +1,10 @@
+test_dry_run_writes_nothing (test_install_essentials_ui.InstallTest.test_dry_run_writes_nothing) ... ok
+test_installs_and_substitutes (test_install_essentials_ui.InstallTest.test_installs_and_substitutes) ... ok
+test_no_overwrite_without_force (test_install_essentials_ui.InstallTest.test_no_overwrite_without_force) ... ok
+test_rejects_bad_module (test_install_essentials_ui.InstallTest.test_rejects_bad_module) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.245s
+
+OK
+EXIT=0

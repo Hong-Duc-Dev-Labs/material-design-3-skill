@@ -1,0 +1,487 @@
+{
+  "generated_at": "2026-12-15",
+  "roots": {
+    "gemini": {
+      "path": "C:\\Users\\hongducdev\\.gemini\\skills\\md3-design",
+      "real_path": "C:\\Users\\hongducdev\\.gemini\\skills\\md3-design",
+      "is_symlink": false,
+      "files": 30,
+      "total_bytes": 4128125,
+      "tree_sha256": "74788de980f7a1892ae3ea94c6b9e541d1d3d753d240f38e400852e50074fba5"
+    },
+    "agents": {
+      "path": "C:\\Users\\hongducdev\\.agents\\skills\\md3-design",
+      "real_path": "C:\\Users\\hongducdev\\.agents\\skills\\md3-design",
+      "is_symlink": false,
+      "files": 30,
+      "total_bytes": 4128125,
+      "tree_sha256": "74788de980f7a1892ae3ea94c6b9e541d1d3d753d240f38e400852e50074fba5"
+    }
+  },
+  "trees_identical": true,
+  "file_count": 30,
+  "kotlin_file_count": 23,
+  "classification_legend": {
+    "keep": "Ship as-is in new skill package",
+    "extract": "Rewrite values/patterns into attributed English references; do not ship source",
+    "drop": "Do not carry forward"
+  },
+  "files": [
+    {
+      "path": "SKILL.md",
+      "size": 4324,
+      "sha256": "299c976004e2dbcdaf988c8347a457d5ad1117d1e9899dacbca58ec237569e48",
+      "classification": "drop",
+      "rationale": "Essentials-clone scope conflicts with Phase 2-4 purpose-driven workflow; identical in both installs. Rewrite in Phase 2+."
+    },
+    {
+      "path": "assets/kotlin/ui/app/AppShell.kt",
+      "size": 4321,
+      "sha256": "bad020713e62e38c245465fdee82a454a1dccbe4adadf7f35e927fc2ad72d47e",
+      "classification": "drop",
+      "rationale": "Forces EssentialsAppShell (pager + floating toolbar) on every screen/task; plan requires task-driven layouts."
+    },
+    {
+      "path": "assets/kotlin/ui/components/DeviceHeroCard.kt",
+      "size": 7151,
+      "sha256": "05e383b50d846a0d2e21b31eb63fcac240b3ecb64280305ace982beb5dae2118",
+      "classification": "extract",
+      "rationale": "Device/storage hero card example (uses StatFs/Environment); domain-specific, not a default."
+    },
+    {
+      "path": "assets/kotlin/ui/components/EssentialsFloatingToolbar.kt",
+      "size": 20277,
+      "sha256": "df6afda09992291ed214e8750804b82991ea24c6251ac207008f8e7fe4342e3e",
+      "classification": "extract",
+      "rationale": "HorizontalFloatingToolbar + sharedBounds pattern; extract notes, note hardcoded Vietnamese content descriptions and no reduced-motion handling check."
+    },
+    {
+      "path": "assets/kotlin/ui/components/FavoriteCarousel.kt",
+      "size": 4792,
+      "sha256": "a1b38d96045feaf7386ac8b8ff07b1cfabdb19bf2c0261387645f9f06ed69f01",
+      "classification": "extract",
+      "rationale": "Carousel example; verify M3 carousel API/version before reuse."
+    },
+    {
+      "path": "assets/kotlin/ui/components/PullTitleHeader.kt",
+      "size": 6758,
+      "sha256": "b6665f221a15d7bc0e4fbce2ec2b74a2d317ef054c7275a27c6c934ef89d0f09",
+      "classification": "extract",
+      "rationale": "Pull-to-expand header behavior (haptic detent, variable font axes) as one optional pattern, not default."
+    },
+    {
+      "path": "assets/kotlin/ui/components/menus/SegmentedMenu.kt",
+      "size": 2791,
+      "sha256": "fa8452d7186d59c920daddb86a3de4e06d5ca14ddb49a63b5b643a8bc4225534",
+      "classification": "extract",
+      "rationale": "Menu composition example; rewrite with M3 1.5 menus."
+    },
+    {
+      "path": "assets/kotlin/ui/core/cards/FeatureCard.kt",
+      "size": 12507,
+      "sha256": "62160864c9c134c8f4320f3d138894b7819f363a33fa04dc29de9c277e116169",
+      "classification": "extract",
+      "rationale": "ListItem + trailing switch pattern; use as settings-row precedent only."
+    },
+    {
+      "path": "assets/kotlin/ui/core/cards/FeatureTagIcon.kt",
+      "size": 1788,
+      "sha256": "141ed5694c8490e011aec68ffbbfa648f66c57838a09b4339115095a1a442eb7",
+      "classification": "extract",
+      "rationale": "Badge/tag chip-like component example; check contrast."
+    },
+    {
+      "path": "assets/kotlin/ui/core/cards/HeroBannerCard.kt",
+      "size": 5940,
+      "sha256": "8b4bc361b391d3de1d071cea63b3ed9d585598cbae53985cfc803d60afab5a4b",
+      "classification": "extract",
+      "rationale": "Hero banner example; domain-specific."
+    },
+    {
+      "path": "assets/kotlin/ui/core/cards/IconToggleItem.kt",
+      "size": 6604,
+      "sha256": "089b9ffbeaff363e3cdb560c85cc71c0173a8427d4a4b86e4560f43f226ca776",
+      "classification": "extract",
+      "rationale": "Icon toggle row example; redundant with FeatureCard."
+    },
+    {
+      "path": "assets/kotlin/ui/core/cards/SettingsItem.kt",
+      "size": 6017,
+      "sha256": "136060a14aa9e0683534161122d0e5fc1e5785a2fa132148c8cb8ece35289ec3",
+      "classification": "extract",
+      "rationale": "Settings row example; keep only as notes for settings brief."
+    },
+    {
+      "path": "assets/kotlin/ui/core/containers/RoundedCardContainer.kt",
+      "size": 2019,
+      "sha256": "9f4c51cc85ca826a3d6795a67753e6a5610dd2234c48d711ad639907dd16ad5c",
+      "classification": "extract",
+      "rationale": "24dp grouped container with 2dp gaps; referenced by plan as over-applied layout tendency."
+    },
+    {
+      "path": "assets/kotlin/ui/core/pickers/ColorPickerRow.kt",
+      "size": 3611,
+      "sha256": "409a316a994b4eac686934f78acb46018b4bd9e8fe2cf1b52bc197401bcec271",
+      "classification": "extract",
+      "rationale": "Color swatch picker example."
+    },
+    {
+      "path": "assets/kotlin/ui/core/pickers/SegmentedPicker.kt",
+      "size": 3546,
+      "sha256": "a03b0852756708678b2bd3026c3d23f51c7510f128006a9d5ae8bceb531113a5",
+      "classification": "extract",
+      "rationale": "Segmented picker example; M3 notes segmented buttons no longer recommended in Expressive - use connected ButtonGroup."
+    },
+    {
+      "path": "assets/kotlin/ui/core/sliders/ExpressiveSlider.kt",
+      "size": 5940,
+      "sha256": "82cc3c546e2df6689366c1ce2c58acbec52f5deb13abf4f2370f9bb3c87260db",
+      "classification": "extract",
+      "rationale": "Slider with value badge and -/+ steppers; note 36dp buttons below 48dp target unless touch bounds expanded."
+    },
+    {
+      "path": "assets/kotlin/ui/screens/SampleScreen.kt",
+      "size": 2785,
+      "sha256": "8f2fbfaef88951652a7c1eea25e8f760358ecb6ff0e7e2d284540cdd48fac7e5",
+      "classification": "drop",
+      "rationale": "Single template screen cited in plan as cause of repeated layout; do not carry into new skill."
+    },
+    {
+      "path": "assets/kotlin/ui/state/MenuStateManager.kt",
+      "size": 356,
+      "sha256": "d9341c484bc6461fe8a816cbeac49d94022b995692d6ff3bef1e615f99dbd908",
+      "classification": "drop",
+      "rationale": "Tiny essentials-only state holder, not a general pattern."
+    },
+    {
+      "path": "assets/kotlin/ui/theme/Color.kt",
+      "size": 1061,
+      "sha256": "472bb9c5ac12542c1020d2d8dfc42fa73edf8ae08ed2a61aa5345e074e116974",
+      "classification": "extract",
+      "rationale": "Static baseline seed colors for fallback; example only."
+    },
+    {
+      "path": "assets/kotlin/ui/theme/Shape.kt",
+      "size": 917,
+      "sha256": "a72cdd56943a12e8fa54166284071e33b871bc6bdc3306f23c10e1b091ed2b01",
+      "classification": "extract",
+      "rationale": "Corner radii 4/12/16/20/28dp are essentials-specific overrides, not the full M3 10-step shape scale; extract only as an example with caveat."
+    },
+    {
+      "path": "assets/kotlin/ui/theme/Theme.kt",
+      "size": 2892,
+      "sha256": "c081df84a172467685c0ac6d9a9ee1245346c563d8bfeeba30f3da56b9efe7dd",
+      "classification": "extract",
+      "rationale": "Dynamic color API 31+ fallback and pitch-black overrides are useful reference behavior; rewrite as attributed guidance, not a mandatory theme."
+    },
+    {
+      "path": "assets/kotlin/ui/theme/Type.kt",
+      "size": 5804,
+      "sha256": "8b3c7cde5b30cd9d2943ed88fab1fa45fa502d7533e53e26c8859022f1076ff7",
+      "classification": "extract",
+      "rationale": "Google Sans Flex ROND=100 variable-font setup and baseline type scale values; document as option with font-license caveat."
+    },
+    {
+      "path": "assets/kotlin/utils/ColorUtil.kt",
+      "size": 1826,
+      "sha256": "4f0e1ba8ed7b29b1dddc83d4bcfbb646ef3231846bcce823ea37850de0853570",
+      "classification": "extract",
+      "rationale": "Pastel/vibrant color-pair helper; example only, check accessibility contrast before reuse."
+    },
+    {
+      "path": "assets/kotlin/utils/HapticUtil.kt",
+      "size": 4192,
+      "sha256": "f7d8fabcb1372f6d1ed074d1e5fe46ba87f32248af6d5469c0841335957a0ccc",
+      "classification": "extract",
+      "rationale": "Gated haptics + stronger-mode vibration pattern; extract as behavior guidance, note API 30+ VIBRATE permission."
+    },
+    {
+      "path": "assets/res/font/google_sans_flex.ttf",
+      "size": 3997148,
+      "sha256": "2510a8b7a24beb1fe8163e9a49813ccfe96b5453444b9443d42665ca4fa320c9",
+      "classification": "drop",
+      "rationale": "4.0 MB OFL 1.1 font; embedded font metadata states OFL 1.1 but old package ships no OFL.txt notice. Keep link-only until license notice is packaged."
+    },
+    {
+      "path": "references/design-contract.md",
+      "size": 1892,
+      "sha256": "be07a1860ec4e29d24b9cefbf57049edc2ea7a4ce4a9540da78c4e413421110f",
+      "classification": "extract",
+      "rationale": "Useful essentials parity numbers and behaviors; convert to attributed inspiration notes, do not ship as universal contract."
+    },
+    {
+      "path": "references/integration-checklist.md",
+      "size": 1829,
+      "sha256": "3117bdae4b8d187afdd36dec007cd97934fbfdac755b77def61847285aadafd8",
+      "classification": "extract",
+      "rationale": "Dependency/font/haptics wiring hints; dependency version (material3 1.4.0-alpha08) is outdated vs current stable 1.5.0."
+    },
+    {
+      "path": "references/kit-contents.md",
+      "size": 1847,
+      "sha256": "d9248ffcb2656f7292bc9eeaf95e684396c71d27f9bb68a43b56affceeb9d1a8",
+      "classification": "extract",
+      "rationale": "Upstream coverage gap table for sameerasw/essentials (MIT); verify current upstream before reuse."
+    },
+    {
+      "path": "scripts/install_essentials_ui.py",
+      "size": 4939,
+      "sha256": "06f1dc0c8187eb70dd6ddf4399a405e5315a920f3e291e1beaef966e60d2dd8b",
+      "classification": "drop",
+      "rationale": "Installs a fixed essentials kit only; --force writes through existing links (no temp+os.replace); replaced by Phase 4 installer design."
+    },
+    {
+      "path": "scripts/tests/test_install_essentials_ui.py",
+      "size": 2251,
+      "sha256": "6c675542336e4208b13b379346d5df53d1ecfb24e72e3181c1045f4c00c7e7fb",
+      "classification": "drop",
+      "rationale": "Tests the old essentials-only installer; replaced with Phase 4 tests."
+    }
+  ],
+  "files_by_root": {
+    "gemini": [
+      {
+        "path": "SKILL.md",
+        "sha256": "299c976004e2dbcdaf988c8347a457d5ad1117d1e9899dacbca58ec237569e48"
+      },
+      {
+        "path": "assets/kotlin/ui/app/AppShell.kt",
+        "sha256": "bad020713e62e38c245465fdee82a454a1dccbe4adadf7f35e927fc2ad72d47e"
+      },
+      {
+        "path": "assets/kotlin/ui/components/DeviceHeroCard.kt",
+        "sha256": "05e383b50d846a0d2e21b31eb63fcac240b3ecb64280305ace982beb5dae2118"
+      },
+      {
+        "path": "assets/kotlin/ui/components/EssentialsFloatingToolbar.kt",
+        "sha256": "df6afda09992291ed214e8750804b82991ea24c6251ac207008f8e7fe4342e3e"
+      },
+      {
+        "path": "assets/kotlin/ui/components/FavoriteCarousel.kt",
+        "sha256": "a1b38d96045feaf7386ac8b8ff07b1cfabdb19bf2c0261387645f9f06ed69f01"
+      },
+      {
+        "path": "assets/kotlin/ui/components/PullTitleHeader.kt",
+        "sha256": "b6665f221a15d7bc0e4fbce2ec2b74a2d317ef054c7275a27c6c934ef89d0f09"
+      },
+      {
+        "path": "assets/kotlin/ui/components/menus/SegmentedMenu.kt",
+        "sha256": "fa8452d7186d59c920daddb86a3de4e06d5ca14ddb49a63b5b643a8bc4225534"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/FeatureCard.kt",
+        "sha256": "62160864c9c134c8f4320f3d138894b7819f363a33fa04dc29de9c277e116169"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/FeatureTagIcon.kt",
+        "sha256": "141ed5694c8490e011aec68ffbbfa648f66c57838a09b4339115095a1a442eb7"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/HeroBannerCard.kt",
+        "sha256": "8b4bc361b391d3de1d071cea63b3ed9d585598cbae53985cfc803d60afab5a4b"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/IconToggleItem.kt",
+        "sha256": "089b9ffbeaff363e3cdb560c85cc71c0173a8427d4a4b86e4560f43f226ca776"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/SettingsItem.kt",
+        "sha256": "136060a14aa9e0683534161122d0e5fc1e5785a2fa132148c8cb8ece35289ec3"
+      },
+      {
+        "path": "assets/kotlin/ui/core/containers/RoundedCardContainer.kt",
+        "sha256": "9f4c51cc85ca826a3d6795a67753e6a5610dd2234c48d711ad639907dd16ad5c"
+      },
+      {
+        "path": "assets/kotlin/ui/core/pickers/ColorPickerRow.kt",
+        "sha256": "409a316a994b4eac686934f78acb46018b4bd9e8fe2cf1b52bc197401bcec271"
+      },
+      {
+        "path": "assets/kotlin/ui/core/pickers/SegmentedPicker.kt",
+        "sha256": "a03b0852756708678b2bd3026c3d23f51c7510f128006a9d5ae8bceb531113a5"
+      },
+      {
+        "path": "assets/kotlin/ui/core/sliders/ExpressiveSlider.kt",
+        "sha256": "82cc3c546e2df6689366c1ce2c58acbec52f5deb13abf4f2370f9bb3c87260db"
+      },
+      {
+        "path": "assets/kotlin/ui/screens/SampleScreen.kt",
+        "sha256": "8f2fbfaef88951652a7c1eea25e8f760358ecb6ff0e7e2d284540cdd48fac7e5"
+      },
+      {
+        "path": "assets/kotlin/ui/state/MenuStateManager.kt",
+        "sha256": "d9341c484bc6461fe8a816cbeac49d94022b995692d6ff3bef1e615f99dbd908"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Color.kt",
+        "sha256": "472bb9c5ac12542c1020d2d8dfc42fa73edf8ae08ed2a61aa5345e074e116974"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Shape.kt",
+        "sha256": "a72cdd56943a12e8fa54166284071e33b871bc6bdc3306f23c10e1b091ed2b01"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Theme.kt",
+        "sha256": "c081df84a172467685c0ac6d9a9ee1245346c563d8bfeeba30f3da56b9efe7dd"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Type.kt",
+        "sha256": "8b3c7cde5b30cd9d2943ed88fab1fa45fa502d7533e53e26c8859022f1076ff7"
+      },
+      {
+        "path": "assets/kotlin/utils/ColorUtil.kt",
+        "sha256": "4f0e1ba8ed7b29b1dddc83d4bcfbb646ef3231846bcce823ea37850de0853570"
+      },
+      {
+        "path": "assets/kotlin/utils/HapticUtil.kt",
+        "sha256": "f7d8fabcb1372f6d1ed074d1e5fe46ba87f32248af6d5469c0841335957a0ccc"
+      },
+      {
+        "path": "assets/res/font/google_sans_flex.ttf",
+        "sha256": "2510a8b7a24beb1fe8163e9a49813ccfe96b5453444b9443d42665ca4fa320c9"
+      },
+      {
+        "path": "references/design-contract.md",
+        "sha256": "be07a1860ec4e29d24b9cefbf57049edc2ea7a4ce4a9540da78c4e413421110f"
+      },
+      {
+        "path": "references/integration-checklist.md",
+        "sha256": "3117bdae4b8d187afdd36dec007cd97934fbfdac755b77def61847285aadafd8"
+      },
+      {
+        "path": "references/kit-contents.md",
+        "sha256": "d9248ffcb2656f7292bc9eeaf95e684396c71d27f9bb68a43b56affceeb9d1a8"
+      },
+      {
+        "path": "scripts/install_essentials_ui.py",
+        "sha256": "06f1dc0c8187eb70dd6ddf4399a405e5315a920f3e291e1beaef966e60d2dd8b"
+      },
+      {
+        "path": "scripts/tests/test_install_essentials_ui.py",
+        "sha256": "6c675542336e4208b13b379346d5df53d1ecfb24e72e3181c1045f4c00c7e7fb"
+      }
+    ],
+    "agents": [
+      {
+        "path": "SKILL.md",
+        "sha256": "299c976004e2dbcdaf988c8347a457d5ad1117d1e9899dacbca58ec237569e48"
+      },
+      {
+        "path": "assets/kotlin/ui/app/AppShell.kt",
+        "sha256": "bad020713e62e38c245465fdee82a454a1dccbe4adadf7f35e927fc2ad72d47e"
+      },
+      {
+        "path": "assets/kotlin/ui/components/DeviceHeroCard.kt",
+        "sha256": "05e383b50d846a0d2e21b31eb63fcac240b3ecb64280305ace982beb5dae2118"
+      },
+      {
+        "path": "assets/kotlin/ui/components/EssentialsFloatingToolbar.kt",
+        "sha256": "df6afda09992291ed214e8750804b82991ea24c6251ac207008f8e7fe4342e3e"
+      },
+      {
+        "path": "assets/kotlin/ui/components/FavoriteCarousel.kt",
+        "sha256": "a1b38d96045feaf7386ac8b8ff07b1cfabdb19bf2c0261387645f9f06ed69f01"
+      },
+      {
+        "path": "assets/kotlin/ui/components/PullTitleHeader.kt",
+        "sha256": "b6665f221a15d7bc0e4fbce2ec2b74a2d317ef054c7275a27c6c934ef89d0f09"
+      },
+      {
+        "path": "assets/kotlin/ui/components/menus/SegmentedMenu.kt",
+        "sha256": "fa8452d7186d59c920daddb86a3de4e06d5ca14ddb49a63b5b643a8bc4225534"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/FeatureCard.kt",
+        "sha256": "62160864c9c134c8f4320f3d138894b7819f363a33fa04dc29de9c277e116169"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/FeatureTagIcon.kt",
+        "sha256": "141ed5694c8490e011aec68ffbbfa648f66c57838a09b4339115095a1a442eb7"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/HeroBannerCard.kt",
+        "sha256": "8b4bc361b391d3de1d071cea63b3ed9d585598cbae53985cfc803d60afab5a4b"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/IconToggleItem.kt",
+        "sha256": "089b9ffbeaff363e3cdb560c85cc71c0173a8427d4a4b86e4560f43f226ca776"
+      },
+      {
+        "path": "assets/kotlin/ui/core/cards/SettingsItem.kt",
+        "sha256": "136060a14aa9e0683534161122d0e5fc1e5785a2fa132148c8cb8ece35289ec3"
+      },
+      {
+        "path": "assets/kotlin/ui/core/containers/RoundedCardContainer.kt",
+        "sha256": "9f4c51cc85ca826a3d6795a67753e6a5610dd2234c48d711ad639907dd16ad5c"
+      },
+      {
+        "path": "assets/kotlin/ui/core/pickers/ColorPickerRow.kt",
+        "sha256": "409a316a994b4eac686934f78acb46018b4bd9e8fe2cf1b52bc197401bcec271"
+      },
+      {
+        "path": "assets/kotlin/ui/core/pickers/SegmentedPicker.kt",
+        "sha256": "a03b0852756708678b2bd3026c3d23f51c7510f128006a9d5ae8bceb531113a5"
+      },
+      {
+        "path": "assets/kotlin/ui/core/sliders/ExpressiveSlider.kt",
+        "sha256": "82cc3c546e2df6689366c1ce2c58acbec52f5deb13abf4f2370f9bb3c87260db"
+      },
+      {
+        "path": "assets/kotlin/ui/screens/SampleScreen.kt",
+        "sha256": "8f2fbfaef88951652a7c1eea25e8f760358ecb6ff0e7e2d284540cdd48fac7e5"
+      },
+      {
+        "path": "assets/kotlin/ui/state/MenuStateManager.kt",
+        "sha256": "d9341c484bc6461fe8a816cbeac49d94022b995692d6ff3bef1e615f99dbd908"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Color.kt",
+        "sha256": "472bb9c5ac12542c1020d2d8dfc42fa73edf8ae08ed2a61aa5345e074e116974"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Shape.kt",
+        "sha256": "a72cdd56943a12e8fa54166284071e33b871bc6bdc3306f23c10e1b091ed2b01"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Theme.kt",
+        "sha256": "c081df84a172467685c0ac6d9a9ee1245346c563d8bfeeba30f3da56b9efe7dd"
+      },
+      {
+        "path": "assets/kotlin/ui/theme/Type.kt",
+        "sha256": "8b3c7cde5b30cd9d2943ed88fab1fa45fa502d7533e53e26c8859022f1076ff7"
+      },
+      {
+        "path": "assets/kotlin/utils/ColorUtil.kt",
+        "sha256": "4f0e1ba8ed7b29b1dddc83d4bcfbb646ef3231846bcce823ea37850de0853570"
+      },
+      {
+        "path": "assets/kotlin/utils/HapticUtil.kt",
+        "sha256": "f7d8fabcb1372f6d1ed074d1e5fe46ba87f32248af6d5469c0841335957a0ccc"
+      },
+      {
+        "path": "assets/res/font/google_sans_flex.ttf",
+        "sha256": "2510a8b7a24beb1fe8163e9a49813ccfe96b5453444b9443d42665ca4fa320c9"
+      },
+      {
+        "path": "references/design-contract.md",
+        "sha256": "be07a1860ec4e29d24b9cefbf57049edc2ea7a4ce4a9540da78c4e413421110f"
+      },
+      {
+        "path": "references/integration-checklist.md",
+        "sha256": "3117bdae4b8d187afdd36dec007cd97934fbfdac755b77def61847285aadafd8"
+      },
+      {
+        "path": "references/kit-contents.md",
+        "sha256": "d9248ffcb2656f7292bc9eeaf95e684396c71d27f9bb68a43b56affceeb9d1a8"
+      },
+      {
+        "path": "scripts/install_essentials_ui.py",
+        "sha256": "06f1dc0c8187eb70dd6ddf4399a405e5315a920f3e291e1beaef966e60d2dd8b"
+      },
+      {
+        "path": "scripts/tests/test_install_essentials_ui.py",
+        "sha256": "6c675542336e4208b13b379346d5df53d1ecfb24e72e3181c1045f4c00c7e7fb"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "2026-12-15",
+  "frozen": true,
+  "briefs": [
+    {"id": "B1", "slug": "music-player", "title": "Music Player (Pulse)", "file": "music-player.md", "primary_action": "play_pause_toggle"},
+    {"id": "B2", "slug": "clock-timer", "title": "Clock & Timer (Tempo)", "file": "clock-timer.md", "primary_action": "start_pause_active_timer"},
+    {"id": "B3", "slug": "file-manager", "title": "File Manager (Local Files)", "file": "file-manager.md", "primary_action": "open_folder_or_file"},
+    {"id": "B4", "slug": "weather", "title": "Weather (Skyline)", "file": "weather.md", "primary_action": "switch_saved_city"},
+    {"id": "B5", "slug": "settings", "title": "Settings (Studio Settings)", "file": "settings.md", "primary_action": "save_with_menu_both_branches"}
+  ],
+  "targets": [
+    {"id": "compact-light", "viewport_dp": [412, 892], "emulator_avd": "wp_pixel_7_pro", "theme": "light", "dynamic_color": true, "font_scale": 1.0, "breakpoint": "compact"},
+    {"id": "compact-dark-large-font", "viewport_dp": [412, 892], "emulator_avd": "wp_pixel_7_pro", "theme": "dark", "dynamic_color": true, "font_scale": 2.0, "breakpoint": "compact"},
+    {"id": "wide-light", "viewport_dp": [1280, 800], "emulator_avd": "wp_pixel_tablet", "theme": "light", "dynamic_color": true, "font_scale": 1.0, "breakpoint": "expanded-large"}
+  ],
+  "motion_pass": {"animator_duration_scale": 0, "required": true},
+  "models": [
+    {"id": "deepseek-mid-text", "model": "opencode-go/deepseek-v4.1-flash", "input": "text-only", "role": "primary_gate"},
+    {"id": "gpt-strong-text", "model": "openai-codex/gpt-5.6-sol", "input": "text-only", "role": "secondary_comparison", "fallback": "strongest available text-only reference"}
+  ],
+  "rubric": {
+    "m3_conformance": 15,
+    "component_selection": 15,
+    "hierarchy": 15,
+    "product_identity": 15,
+    "typography_color": 10,
+    "shape_layout": 10,
+    "motion": 10,
+    "accessibility": 5,
+    "adaptive": 5,
+    "pass_threshold": 85
+  },
+  "blockers": [
+    "build_failure",
+    "missing_primary_action",
+    "obscured_content",
+    "serious_accessibility_failure",
+    "five_generic_identical_screens"
+  ]
+}

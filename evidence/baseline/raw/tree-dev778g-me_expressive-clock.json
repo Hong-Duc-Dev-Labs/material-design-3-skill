@@ -1,0 +1,1665 @@
+{
+  "sha": "b37741010c132428602c18cc91d26f9683251e73",
+  "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/b37741010c132428602c18cc91d26f9683251e73",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c48233253abe30dbc87fbc4529a0b16a95dcea0c",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/c48233253abe30dbc87fbc4529a0b16a95dcea0c"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "183f57d07c17e07aba80316cb4a8c53b29d076a6",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/183f57d07c17e07aba80316cb4a8c53b29d076a6"
+    },
+    {
+      "path": ".github/workflows/release-ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25ea7cd3447b144d8dda869fd031aa3c06fa03a9",
+      "size": 3315,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/25ea7cd3447b144d8dda869fd031aa3c06fa03a9"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43e2be6c8dca0fe0638fbf78e0320be639074df2",
+      "size": 198,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/43e2be6c8dca0fe0638fbf78e0320be639074df2"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2582f49ec49262b8695e5ada37fb9ade81a7dc6c",
+      "size": 5280,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2582f49ec49262b8695e5ada37fb9ade81a7dc6c"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6729b49aea4157eab6225f76f3522d86cd63d63a",
+      "size": 1312,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/6729b49aea4157eab6225f76f3522d86cd63d63a"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "630704179224ea55cfa4fcef19ea98023298ea38",
+      "size": 3309,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/630704179224ea55cfa4fcef19ea98023298ea38"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d776e3cee1c03895f734b14e259fb32a806182c",
+      "size": 3882,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/9d776e3cee1c03895f734b14e259fb32a806182c"
+    },
+    {
+      "path": "app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "96d465554a184a0c5e65fb012e59c2c50385f985",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/96d465554a184a0c5e65fb012e59c2c50385f985"
+    },
+    {
+      "path": "app/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "796b96d1c402326528b4ba3c12ee9d92d0e212e9",
+      "size": 7,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/796b96d1c402326528b4ba3c12ee9d92d0e212e9"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21983f2345f492adc0efabb07f0c36ef3abea7eb",
+      "size": 4442,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/21983f2345f492adc0efabb07f0c36ef3abea7eb"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbbaf9d82f12adf48fce0abb220d328850855730",
+      "size": 187,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/cbbaf9d82f12adf48fce0abb220d328850855730"
+    },
+    {
+      "path": "app/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22edb98ee281ab1edcd08c78141d7841594fd8aa",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/22edb98ee281ab1edcd08c78141d7841594fd8aa"
+    },
+    {
+      "path": "app/src/main",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aef23a113634ff9478e4fbbc9781bb5800db3673",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/aef23a113634ff9478e4fbbc9781bb5800db3673"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "808565db16abe8df91b01fd0ef05b71471731a87",
+      "size": 10313,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/808565db16abe8df91b01fd0ef05b71471731a87"
+    },
+    {
+      "path": "app/src/main/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "37a88c24bdfb5bd343b336782edd0330bc9a05df",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/37a88c24bdfb5bd343b336782edd0330bc9a05df"
+    },
+    {
+      "path": "app/src/main/assets/licenses",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dd7ffe9cfc357be1c245401f81828d22251fdd17",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/dd7ffe9cfc357be1c245401f81828d22251fdd17"
+    },
+    {
+      "path": "app/src/main/assets/licenses/world-map-notices.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c98bdadf1e7b4c14328b55190fd4a9101761de1",
+      "size": 1475,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/0c98bdadf1e7b4c14328b55190fd4a9101761de1"
+    },
+    {
+      "path": "app/src/main/java",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af0e2785d15419da6c03a6a07f585b9423d9a50e",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/af0e2785d15419da6c03a6a07f585b9423d9a50e"
+    },
+    {
+      "path": "app/src/main/java/com",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fea2b08944c97df54aee12159b80baa3738935dd",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/fea2b08944c97df54aee12159b80baa3738935dd"
+    },
+    {
+      "path": "app/src/main/java/com/dev",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9bfe8ab9527c91aa6c3d3bb22bf4ce4e7fe799c2",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/9bfe8ab9527c91aa6c3d3bb22bf4ce4e7fe799c2"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e1f26f9bb8afcd20840dfdc1dc3f8ce91350faec",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/e1f26f9bb8afcd20840dfdc1dc3f8ce91350faec"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ClockApplication.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d25d339b36a90a5589691813660550323aa80fc",
+      "size": 170,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2d25d339b36a90a5589691813660550323aa80fc"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/MainActivity.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b21223237a795df56cc53eba033d3baa92e8bc78",
+      "size": 1032,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/b21223237a795df56cc53eba033d3baa92e8bc78"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a0eeb7d6ca85cdefe8b53b80c904faef81e3b392",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/a0eeb7d6ca85cdefe8b53b80c904faef81e3b392"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/AlarmReceiver.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24992b764238e930451bbb90853311610b550bb8",
+      "size": 2385,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/24992b764238e930451bbb90853311610b550bb8"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/AlarmRingActivity.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3086b3b67f0db8717cf7e8c9d5490e1847335da7",
+      "size": 6405,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/3086b3b67f0db8717cf7e8c9d5490e1847335da7"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/AlarmScheduler.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27f68e8fad3fd4ef42408566f9c7ae9a17fc02de",
+      "size": 2272,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/27f68e8fad3fd4ef42408566f9c7ae9a17fc02de"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/AlarmService.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd83e3ae7242123f310121b4ebbd96660ad281a2",
+      "size": 7604,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/cd83e3ae7242123f310121b4ebbd96660ad281a2"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/BootReceiver.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a1041004b6c295819647301823e08509d01e0fa",
+      "size": 960,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/1a1041004b6c295819647301823e08509d01e0fa"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/ClockActionReceiver.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "510a221c0949764a746609a12a0dd32b1c953f05",
+      "size": 5375,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/510a221c0949764a746609a12a0dd32b1c953f05"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/ClockNotifications.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fad6eac05f6b4a6c6586f7e8b296bb6821baa18",
+      "size": 10552,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/7fad6eac05f6b4a6c6586f7e8b296bb6821baa18"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/alarm/TimerScheduler.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e526891eb769223f9b113c4d0d989d219c1ad3c0",
+      "size": 1969,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e526891eb769223f9b113c4d0d989d219c1ad3c0"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22a0970526b66106583cf5dec3d44320b0db2b88",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/22a0970526b66106583cf5dec3d44320b0db2b88"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/core/Model.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab807f6df8865742b8187130df202a058e450aba",
+      "size": 6901,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ab807f6df8865742b8187130df202a058e450aba"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ac5d5d8bf2ac77aa9b74673a79e812ea04e275a",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/5ac5d5d8bf2ac77aa9b74673a79e812ea04e275a"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/data/ClockStore.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "100ce6572ea2a35b39f5c2ccd0c1c11e81a92709",
+      "size": 20606,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/100ce6572ea2a35b39f5c2ccd0c1c11e81a92709"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/data/Settings.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f53faa3a6b2689228f302c7044c7e22a7b1812f7",
+      "size": 3646,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f53faa3a6b2689228f302c7044c7e22a7b1812f7"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/data/WidgetConfig.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d22b7945f1b933fe6a518266067e0f0f7e9aa9a",
+      "size": 8604,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/9d22b7945f1b933fe6a518266067e0f0f7e9aa9a"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/data/WidgetPreset.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7182d6e899f3e55f5506ee24e09c97ad2138e8d1",
+      "size": 2383,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/7182d6e899f3e55f5506ee24e09c97ad2138e8d1"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/quicksettings",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8e133f9cf3b66eb70644b3a1d425082c76acc7b0",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/8e133f9cf3b66eb70644b3a1d425082c76acc7b0"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/quicksettings/LaunchTileServices.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2dd43a25c3abc57e554e9af7484c67ca45fe93f",
+      "size": 1570,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/c2dd43a25c3abc57e554e9af7484c67ca45fe93f"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/service",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c2928a3af07fcd0dfd705c83b966e1cf09fa5109",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/c2928a3af07fcd0dfd705c83b966e1cf09fa5109"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/service/TimerLiveUpdateService.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d02e447bfdad3b7bd95549cec715f5c0f45e3505",
+      "size": 5306,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d02e447bfdad3b7bd95549cec715f5c0f45e3505"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dc5ff0444ce57aa9d8b5039a81de1e21398a80d6",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/dc5ff0444ce57aa9d8b5039a81de1e21398a80d6"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/AnimatedTopAppBar.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3d952b1221bc231001cd0f13b4071c11b28fadd",
+      "size": 4241,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d3d952b1221bc231001cd0f13b4071c11b28fadd"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/ClockApp.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00dcc28d7ab68618d96fbdd336add06e0ad74410",
+      "size": 30176,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/00dcc28d7ab68618d96fbdd336add06e0ad74410"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/ClockDock.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff93197ea23798afeb440ffcd3978fd7cbdf6be2",
+      "size": 9328,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ff93197ea23798afeb440ffcd3978fd7cbdf6be2"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/ClockViewModel.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0db03d97795b7b6e81b746a66b577f659de39cad",
+      "size": 11008,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/0db03d97795b7b6e81b746a66b577f659de39cad"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/Glass.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b93f7d81f9b5129056d72489bd20f0d822365597",
+      "size": 5792,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/b93f7d81f9b5129056d72489bd20f0d822365597"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/WorldMapData.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "177f6439540f7bfcb2e0f18d96543a3015f4a7eb",
+      "size": 476291,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/177f6439540f7bfcb2e0f18d96543a3015f4a7eb"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/ZoneCoordinates.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0c0b0e7a598641196bb2e4feb5a9c4278d1fd65",
+      "size": 15965,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f0c0b0e7a598641196bb2e4feb5a9c4278d1fd65"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/responsive",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1934398e8dde9ae78cb1f664cfbdc36747c291ca",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/1934398e8dde9ae78cb1f664cfbdc36747c291ca"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/responsive/AppWindowSizeInfo.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e883439ef4d3155143cb8b3d30b67b90db8585c1",
+      "size": 1780,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e883439ef4d3155143cb8b3d30b67b90db8585c1"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/responsive/TwoPaneLayout.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "921a7a084415f30e93e88ebe05fffae8e02c108a",
+      "size": 1655,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/921a7a084415f30e93e88ebe05fffae8e02c108a"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "930bcd1b2a12c386a8b64b66b11fdc3c5466356c",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/930bcd1b2a12c386a8b64b66b11fdc3c5466356c"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/OnboardingScreen.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96e314286bd1224f8e802fd6c8161f4bf9e13645",
+      "size": 17874,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/96e314286bd1224f8e802fd6c8161f4bf9e13645"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/StackedDigits.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12892089fe9eda2759fc28b14f38fb36ef4d26ab",
+      "size": 7265,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/12892089fe9eda2759fc28b14f38fb36ef4d26ab"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/ThemePresetPicker.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4931737c999377d8fe89f4d6636421f26337a2c",
+      "size": 11413,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d4931737c999377d8fe89f4d6636421f26337a2c"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/Winder.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fd7a0e0823ea587643e907394c0cfb1d15336f2",
+      "size": 5623,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2fd7a0e0823ea587643e907394c0cfb1d15336f2"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/WorldClockPanel.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e286c76a7f5f0d6838cf84cc7c21a625d9cc8cea",
+      "size": 27333,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e286c76a7f5f0d6838cf84cc7c21a625d9cc8cea"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/WorldClockScreen.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cbe61cb354ee1d84d6aecc72a782583364679c8",
+      "size": 12241,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/0cbe61cb354ee1d84d6aecc72a782583364679c8"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/alarms",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b672fb28ce418b3b2e5c3ef5fd336935007eadf9",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/b672fb28ce418b3b2e5c3ef5fd336935007eadf9"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/alarms/AlarmsComponents.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "093bced95251d2de57c2b95841d0751919005e0c",
+      "size": 58435,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/093bced95251d2de57c2b95841d0751919005e0c"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/alarms/AlarmsScreen.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a124698dcd93b24f65b2240ed441fd6200d43375",
+      "size": 19394,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/a124698dcd93b24f65b2240ed441fd6200d43375"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/settings",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c1ba84c61b302675b742595cc541009e09c39835",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/c1ba84c61b302675b742595cc541009e09c39835"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/settings/SettingsComponents.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ded3f87fe8751d80552a173c4f4c9d527bbc9fb6",
+      "size": 29245,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ded3f87fe8751d80552a173c4f4c9d527bbc9fb6"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/settings/SettingsScreen.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cf1720bd81bc907578253dddec6b74a60d5de38",
+      "size": 22669,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2cf1720bd81bc907578253dddec6b74a60d5de38"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/settings/githubIcon.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3927712a0d4420dbd723c255ae343f3914fa257",
+      "size": 9462,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f3927712a0d4420dbd723c255ae343f3914fa257"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/stopwatch",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ab41cf6d0ca47686b5a7d06fbafcab9d34b7118c",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/ab41cf6d0ca47686b5a7d06fbafcab9d34b7118c"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/stopwatch/StopwatchComponents.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05316cac98392c439936490de18e06ba21a6e38a",
+      "size": 39916,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/05316cac98392c439936490de18e06ba21a6e38a"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/stopwatch/StopwatchScreen.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01f7ec911bbec2ac2dddbb0dbacfa1b470b79b15",
+      "size": 11609,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/01f7ec911bbec2ac2dddbb0dbacfa1b470b79b15"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/timers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "23b7ad5eab3a072f3ac261b94f772474479d5f49",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/23b7ad5eab3a072f3ac261b94f772474479d5f49"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/timers/TimersComponents.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae503c4accba4edad6dcaf5211b9bb4462466bfb",
+      "size": 54833,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ae503c4accba4edad6dcaf5211b9bb4462466bfb"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/screens/timers/TimersScreen.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "511239881d9230121fbc42249384d85ac9aa2f7b",
+      "size": 11737,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/511239881d9230121fbc42249384d85ac9aa2f7b"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "17c8ad6d76c82fde96848eea3d238a100dfb021c",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/17c8ad6d76c82fde96848eea3d238a100dfb021c"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/About.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cab12d43b6e27f78f06ef58528ec41723617c801",
+      "size": 6893,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/cab12d43b6e27f78f06ef58528ec41723617c801"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/AddCitySheet.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63d25c9b38c4394df5f3783eb398c1cff40c7b51",
+      "size": 7318,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/63d25c9b38c4394df5f3783eb398c1cff40c7b51"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/AlarmEditSheet.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4963d576b243be650f97410f421c198997b29a48",
+      "size": 5856,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4963d576b243be650f97410f421c198997b29a48"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/AlarmPickerUi.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d06d29573657d027b5806ee837fcd0d16ef4c1da",
+      "size": 21815,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d06d29573657d027b5806ee837fcd0d16ef4c1da"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/NewAlarmPickerSheet.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efa7b6c06b7b00a75917c77d76dd97af73e81422",
+      "size": 5599,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/efa7b6c06b7b00a75917c77d76dd97af73e81422"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/PillDial.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90413fda0918d0d3e953197f8880ee92d0f2ee44",
+      "size": 7750,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/90413fda0918d0d3e953197f8880ee92d0f2ee44"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/Rows.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cb7631ded1c20669ef5049f2210edfbda2cb4c1",
+      "size": 4514,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/0cb7631ded1c20669ef5049f2210edfbda2cb4c1"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/SettingsSheets.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4898491e8ec89842729cfee390121a99c0104e7",
+      "size": 24939,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/b4898491e8ec89842729cfee390121a99c0104e7"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/ThemePresetSheet.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d44cc85e269994bf25db11160b9095baeedb6704",
+      "size": 2215,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d44cc85e269994bf25db11160b9095baeedb6704"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/sheets/TimerPresetsSheet.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9923c4cbf32a610c26079b04e9d123b10c015617",
+      "size": 9282,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/9923c4cbf32a610c26079b04e9d123b10c015617"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/theme",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dee3e0be659e4a35c6cab55c06d50c8f1a378c76",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/dee3e0be659e4a35c6cab55c06d50c8f1a378c76"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/theme/ClockFace.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef47ec3f06b73e8f21edd00d13975f6b2cf638a1",
+      "size": 8976,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ef47ec3f06b73e8f21edd00d13975f6b2cf638a1"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/theme/Palettes.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "836d716ea64179bfe902d41bef3352a0421c2f96",
+      "size": 39980,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/836d716ea64179bfe902d41bef3352a0421c2f96"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/theme/Theme.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1689b6f959bda2d861e9fc932059b0c8e5c6f4c1",
+      "size": 4218,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/1689b6f959bda2d861e9fc932059b0c8e5c6f4c1"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/ui/theme/Type.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ceca521b3069fd0c157bc7e4f9ef2ec37f4c14f4",
+      "size": 3204,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ceca521b3069fd0c157bc7e4f9ef2ec37f4c14f4"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "396bf03c4415500d764745ae6520d12219535e67",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/396bf03c4415500d764745ae6520d12219535e67"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/WidgetColours.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d30c94c6480ef15b467e287aa7208d50f4178d6",
+      "size": 2972,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4d30c94c6480ef15b467e287aa7208d50f4178d6"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/WidgetPickers.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b60db29a8977f2ed2437e0d33962f525cd531fba",
+      "size": 7063,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/b60db29a8977f2ed2437e0d33962f525cd531fba"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/config",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "afed075abc093de5cb0c6b44029908cba0ea85c3",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/afed075abc093de5cb0c6b44029908cba0ea85c3"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/config/WidgetConfigComponents.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69a98d71e7d5b7088c61399ac5f65fc12b481f19",
+      "size": 46261,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/69a98d71e7d5b7088c61399ac5f65fc12b481f19"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/config/WidgetConfigScreen.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4eda5371784c0658d17504de0bf352e8055373d4",
+      "size": 10928,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4eda5371784c0658d17504de0bf352e8055373d4"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/provider",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c34b11ec957b8de6069babf4adece0e0f1ba1d15",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/c34b11ec957b8de6069babf4adece0e0f1ba1d15"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/provider/ClockWidgetConfigActivity.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c4f3223794ca2a28e95299b8182505b4e5b0cec",
+      "size": 3417,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/0c4f3223794ca2a28e95299b8182505b4e5b0cec"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/provider/ClockWidgetProvider.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1e6df73f07de7d3129f259086ec416773b2d47e",
+      "size": 3718,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f1e6df73f07de7d3129f259086ec416773b2d47e"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/provider/DigitalClockWidgetProvider.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc945e040869de88b43993b878c63f3a7607c422",
+      "size": 3122,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/cc945e040869de88b43993b878c63f3a7607c422"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/provider/WidgetEntryPoints.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e36296f2522e6dea1c8bac5165a5ad7d0f57ccab",
+      "size": 2207,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e36296f2522e6dea1c8bac5165a5ad7d0f57ccab"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f4947895eb9158204d391c30192808fb70ff4912",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/f4947895eb9158204d391c30192808fb70ff4912"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/ClockWidgetRenderer.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "588fd993e98f5eba22952f955dbcdd22250dd011",
+      "size": 7766,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/588fd993e98f5eba22952f955dbcdd22250dd011"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/DialGeometry.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09ec6f3564040084d1eea20b4039835f611c1b01",
+      "size": 1257,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/09ec6f3564040084d1eea20b4039835f611c1b01"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/DigitalClockWidgetRenderer.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5da2dd35db81b899ec2a8cd9c9a27ad603b6f8f3",
+      "size": 11929,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/5da2dd35db81b899ec2a8cd9c9a27ad603b6f8f3"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/FaceOutline.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24ae3c0662c6702bd7c7c89375b237bfb1fbd156",
+      "size": 4388,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/24ae3c0662c6702bd7c7c89375b237bfb1fbd156"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/FaceRenderer.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44cf88714326aa43dc6e9b715c63eb5393ad5432",
+      "size": 9381,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/44cf88714326aa43dc6e9b715c63eb5393ad5432"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/HandRenderer.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2415d6072e00ddc1d5f1ce7ad98cd53e713cf853",
+      "size": 5346,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2415d6072e00ddc1d5f1ce7ad98cd53e713cf853"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/ShapeFit.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b3e16abfac72f3933ee8faf0550908659182058",
+      "size": 5372,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/9b3e16abfac72f3933ee8faf0550908659182058"
+    },
+    {
+      "path": "app/src/main/java/com/dev/expressiveclock/widget/render/TextInk.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2209b39749132722a395c0e2b9e91fecbf8c1a8b",
+      "size": 3733,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2209b39749132722a395c0e2b9e91fecbf8c1a8b"
+    },
+    {
+      "path": "app/src/main/res",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6f13789d3879ed065f44160354af56793c982270",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/6f13789d3879ed065f44160354af56793c982270"
+    },
+    {
+      "path": "app/src/main/res/animator",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6dc2d95fd5303c7cd5d2d6a12ef39bd6bb44a83d",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/6dc2d95fd5303c7cd5d2d6a12ef39bd6bb44a83d"
+    },
+    {
+      "path": "app/src/main/res/animator/play_pause_avd.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f16231b0b320ec229755f75f58176217b1fc2985",
+      "size": 1342,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f16231b0b320ec229755f75f58176217b1fc2985"
+    },
+    {
+      "path": "app/src/main/res/animator/splash_hour_reveal_rotate.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a120c3326e381ec3fa1a19ac9638e31566163a64",
+      "size": 732,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/a120c3326e381ec3fa1a19ac9638e31566163a64"
+    },
+    {
+      "path": "app/src/main/res/animator/splash_hub_pop.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f7e11ec69f276d4d2aa794d62d8436afaf0f1ad",
+      "size": 685,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/0f7e11ec69f276d4d2aa794d62d8436afaf0f1ad"
+    },
+    {
+      "path": "app/src/main/res/animator/splash_minute_reveal_rotate.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5e3ce871ec2ef670ec72a94989cd2605fc700ea",
+      "size": 731,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e5e3ce871ec2ef670ec72a94989cd2605fc700ea"
+    },
+    {
+      "path": "app/src/main/res/animator/splash_outer_pop.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96816910a8e2e20dad7cc21db6f7b6cc5a3cd1dd",
+      "size": 1337,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/96816910a8e2e20dad7cc21db6f7b6cc5a3cd1dd"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "594fa3a162a130075677e52c28065a789b7e8266",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/594fa3a162a130075677e52c28065a789b7e8266"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_adaptive_background.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49b295944102ba7cf6e91e95ec195e9a2089d7ca",
+      "size": 1088802,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/49b295944102ba7cf6e91e95ec195e9a2089d7ca"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_adaptive_background_with_face.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35443963863312f1778046b3319f9489d3238cde",
+      "size": 138605,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/35443963863312f1778046b3319f9489d3238cde"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_adaptive_foreground.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dea1d60a7306e387233716895ac782af8355f700",
+      "size": 459773,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/dea1d60a7306e387233716895ac782af8355f700"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_adaptive_foreground_just_hands.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4be63d3f0c00c8d654567931958be92d51798ba8",
+      "size": 151869,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4be63d3f0c00c8d654567931958be92d51798ba8"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_adaptive_foreground_with_face.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2b8ece45e2a975f6703ad18e36d449cd3cf1eb3",
+      "size": 678687,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/a2b8ece45e2a975f6703ad18e36d449cd3cf1eb3"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_app_icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01f5418f430e4e861b43fa0d396eb6eed27074e1",
+      "size": 93685,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/01f5418f430e4e861b43fa0d396eb6eed27074e1"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_app_icon_old.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3a02c99f81e2b71d4ef44eb4e2a65eb260d13f7",
+      "size": 3239725,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e3a02c99f81e2b71d4ef44eb4e2a65eb260d13f7"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_minimal.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "182526ba51f17533e7d2cac19f73b88c30795e05",
+      "size": 32951,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/182526ba51f17533e7d2cac19f73b88c30795e05"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_monochrome.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8da1eb37e3e518afa693cb6b9466c27163842170",
+      "size": 17555,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/8da1eb37e3e518afa693cb6b9466c27163842170"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_monochrome_old.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edc8193dd6dfa93f308bf02e05ea72eeab4bc962",
+      "size": 112700,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/edc8193dd6dfa93f308bf02e05ea72eeab4bc962"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/expressive_clock_precomposed_icon_v2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d2f22d9df8ae0ce16e0665d933e10c62c6490a6",
+      "size": 204808,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/5d2f22d9df8ae0ce16e0665d933e10c62c6490a6"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/ic_launcher_foreground.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0d4f6fad49790a783d1c51f84d11010e18faebf",
+      "size": 28652,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f0d4f6fad49790a783d1c51f84d11010e18faebf"
+    },
+    {
+      "path": "app/src/main/res/drawable",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8a8d112f4c15c21f4b9df3623d41a14e5ed40535",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/8a8d112f4c15c21f4b9df3623d41a14e5ed40535"
+    },
+    {
+      "path": "app/src/main/res/drawable/expressive_clock_splash_animated.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4db92780d617d724682e8088afb3ef14606ae272",
+      "size": 639,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4db92780d617d724682e8088afb3ef14606ae272"
+    },
+    {
+      "path": "app/src/main/res/drawable/expressive_clock_splash_vector.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f823c9c4660e0eae41e461d27c8fc23c0f7d01d3",
+      "size": 3473,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f823c9c4660e0eae41e461d27c8fc23c0f7d01d3"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_adaptive_background_with_face.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96b688210871d156303814d9745fab6d9f55d11e",
+      "size": 276,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/96b688210871d156303814d9745fab6d9f55d11e"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_chooser_foreground.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "775927f24420830140ab1ee053b98d652fda2293",
+      "size": 163,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/775927f24420830140ab1ee053b98d652fda2293"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "775927f24420830140ab1ee053b98d652fda2293",
+      "size": 163,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/775927f24420830140ab1ee053b98d652fda2293"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground_2.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8020b4fa5ac0dad0cf70217e9181ce7f1ef38070",
+      "size": 1966,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/8020b4fa5ac0dad0cf70217e9181ce7f1ef38070"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_launcher_foreground.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "775927f24420830140ab1ee053b98d652fda2293",
+      "size": 163,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/775927f24420830140ab1ee053b98d652fda2293"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_monochrome.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c6dd2df060bd0dc303e830561799b4e21b369b8",
+      "size": 165,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/8c6dd2df060bd0dc303e830561799b4e21b369b8"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_round_foreground.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "775927f24420830140ab1ee053b98d652fda2293",
+      "size": 163,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/775927f24420830140ab1ee053b98d652fda2293"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_stat_alarm.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11cc2a2c190fef629543a038451394e61f10a99c",
+      "size": 545,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/11cc2a2c190fef629543a038451394e61f10a99c"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_stat_stopwatch.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "556c0cf26b42815e4c1374f91435cd8165320454",
+      "size": 555,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/556c0cf26b42815e4c1374f91435cd8165320454"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_stat_timer.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efd21b4da42a42fbe6b499357eab5b92bf90ee19",
+      "size": 549,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/efd21b4da42a42fbe6b499357eab5b92bf90ee19"
+    },
+    {
+      "path": "app/src/main/res/drawable/stopwatch.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aef693b5fac211ef3afc51c86cd7c6de254cb4a",
+      "size": 500,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/7aef693b5fac211ef3afc51c86cd7c6de254cb4a"
+    },
+    {
+      "path": "app/src/main/res/drawable/stopwatch_pause.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74f4c2908095a5a2f396ab008504bb8e7d061085",
+      "size": 788,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/74f4c2908095a5a2f396ab008504bb8e7d061085"
+    },
+    {
+      "path": "app/src/main/res/drawable/timer_pause.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0700c3aaa45ac2eea815d5578696369c1c32436a",
+      "size": 627,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/0700c3aaa45ac2eea815d5578696369c1c32436a"
+    },
+    {
+      "path": "app/src/main/res/font",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3175bf23bdcdf2c480fe19b7763066e1d07be379",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/3175bf23bdcdf2c480fe19b7763066e1d07be379"
+    },
+    {
+      "path": "app/src/main/res/font/google_sans_flex.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfc9e7d4e1fc6eb550ff00ece9bb8c08339315fd",
+      "size": 3411704,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/cfc9e7d4e1fc6eb550ff00ece9bb8c08339315fd"
+    },
+    {
+      "path": "app/src/main/res/font/noto_sans_arabic_digits.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f187715e4296d7e74c70538ef5aacd49497d1b5d",
+      "size": 8264,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f187715e4296d7e74c70538ef5aacd49497d1b5d"
+    },
+    {
+      "path": "app/src/main/res/layout",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "07fc30f510cb708a64cabab610b66828728322d1",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/07fc30f510cb708a64cabab610b66828728322d1"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_clock.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52dbf45c9073a723a11bfb9d4b3d4c6110bd3ad4",
+      "size": 1872,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/52dbf45c9073a723a11bfb9d4b3d4c6110bd3ad4"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_clock_placeholder.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a62b80cf0e468e15c5b77baca308939cc54730ec",
+      "size": 331,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/a62b80cf0e468e15c5b77baca308939cc54730ec"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_clock.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a654b8e4d3c3c125b6d412761c39cc4c5df2634a",
+      "size": 2041,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/a654b8e4d3c3c125b6d412761c39cc4c5df2634a"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_horizontal.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "479644fec21ee70003f7e747881c3fada0b7fc15",
+      "size": 2003,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/479644fec21ee70003f7e747881c3fada0b7fc15"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_horizontal_cursive.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3ce4b524d992557ae9c9c2517af7fef7ddc4208",
+      "size": 1927,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/f3ce4b524d992557ae9c9c2517af7fef7ddc4208"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_horizontal_flex.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cbe412e5d66ce57c3d9f5b831935dc515b9327f",
+      "size": 1972,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/9cbe412e5d66ce57c3d9f5b831935dc515b9327f"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_horizontal_mono.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb6f58f493f43082ad32c408d8f88bcb8d427463",
+      "size": 1925,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/bb6f58f493f43082ad32c408d8f88bcb8d427463"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_horizontal_sans.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac47befe8f387fa8352f4043f953d7ca6bd4519b",
+      "size": 1924,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ac47befe8f387fa8352f4043f953d7ca6bd4519b"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_horizontal_serif.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5e84a959687c78855cec72b174ac272e684f1a9",
+      "size": 1909,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d5e84a959687c78855cec72b174ac272e684f1a9"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_stacked.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74367fd00865f520c8343e937135771679d8073a",
+      "size": 1305,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/74367fd00865f520c8343e937135771679d8073a"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_stacked_cursive.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2239800cee05fa904d5c2723d38a57054483c416",
+      "size": 1282,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2239800cee05fa904d5c2723d38a57054483c416"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_stacked_flex.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a158c9aa346f7086c994a8cc6c242a4cdb12f5b",
+      "size": 1315,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4a158c9aa346f7086c994a8cc6c242a4cdb12f5b"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_stacked_mono.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4af093dfc93e409cef3b5352d846a5bbcd179b8",
+      "size": 1281,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/a4af093dfc93e409cef3b5352d846a5bbcd179b8"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_stacked_sans.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b111b3f9a86f26c51f041a2ba1085d4f433486c",
+      "size": 1279,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/1b111b3f9a86f26c51f041a2ba1085d4f433486c"
+    },
+    {
+      "path": "app/src/main/res/layout/widget_digital_stacked_serif.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "006f535126329e70095c306b83b81151e2c73eb7",
+      "size": 1268,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/006f535126329e70095c306b83b81151e2c73eb7"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "85e9ee9f2bb213fd772b9ae845c8f388b107e60f",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/85e9ee9f2bb213fd772b9ae845c8f388b107e60f"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a0df2ead2cbd8840897895bced7065d7b7a0b4",
+      "size": 349,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e8a0df2ead2cbd8840897895bced7065d7b7a0b4"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_chooser.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a0df2ead2cbd8840897895bced7065d7b7a0b4",
+      "size": 349,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e8a0df2ead2cbd8840897895bced7065d7b7a0b4"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_launcher.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a0df2ead2cbd8840897895bced7065d7b7a0b4",
+      "size": 349,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e8a0df2ead2cbd8840897895bced7065d7b7a0b4"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a0df2ead2cbd8840897895bced7065d7b7a0b4",
+      "size": 349,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e8a0df2ead2cbd8840897895bced7065d7b7a0b4"
+    },
+    {
+      "path": "app/src/main/res/values-night",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "205159799a45937e71938899990db1e2e01a2054",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/205159799a45937e71938899990db1e2e01a2054"
+    },
+    {
+      "path": "app/src/main/res/values-night/colors.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "045e125f3d8dad8668061d471dd9869e29e4713a",
+      "size": 64,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/045e125f3d8dad8668061d471dd9869e29e4713a"
+    },
+    {
+      "path": "app/src/main/res/values",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9bedc71da54a4e45949b1a7f3439413612dcc9ab",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/9bedc71da54a4e45949b1a7f3439413612dcc9ab"
+    },
+    {
+      "path": "app/src/main/res/values/ic_launcher_background.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4847efd3830229bebf610e46e68fc96db181720c",
+      "size": 121,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4847efd3830229bebf610e46e68fc96db181720c"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e13f3e0af1425fff08595e84ed2bfc40d7026aad",
+      "size": 675,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e13f3e0af1425fff08595e84ed2bfc40d7026aad"
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9c5ea31aa46d0fc879b457626b0cf183b6a24c9",
+      "size": 1168,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d9c5ea31aa46d0fc879b457626b0cf183b6a24c9"
+    },
+    {
+      "path": "app/src/main/res/xml",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5c316c9dc97b48a57bdab3d0004afa1cc4606f9e",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/5c316c9dc97b48a57bdab3d0004afa1cc4606f9e"
+    },
+    {
+      "path": "app/src/main/res/xml/accessibility_service_config.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bac3db3fd4d522f9f8900d3dd91fa2c49e2b9ca1",
+      "size": 423,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/bac3db3fd4d522f9f8900d3dd91fa2c49e2b9ca1"
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd6c89e04a2969aca678d6f7889fbf4dfdb36fe0",
+      "size": 655,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/cd6c89e04a2969aca678d6f7889fbf4dfdb36fe0"
+    },
+    {
+      "path": "app/src/main/res/xml/clock_widget_info.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61f80070ef5a6c4fd78cb18477a924226467f797",
+      "size": 1500,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/61f80070ef5a6c4fd78cb18477a924226467f797"
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4455b4f0a808c88ba339554965c30690b45b7fcb",
+      "size": 450,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4455b4f0a808c88ba339554965c30690b45b7fcb"
+    },
+    {
+      "path": "app/src/main/res/xml/digital_clock_widget_info.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fe39b466e8e8ce04cdf79ea898845c6663ec3a6",
+      "size": 858,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/3fe39b466e8e8ce04cdf79ea898845c6663ec3a6"
+    },
+    {
+      "path": "build.gradle.kts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "020183f6cc39d247cb1ba26932dd788b7b95f5b0",
+      "size": 119,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/020183f6cc39d247cb1ba26932dd788b7b95f5b0"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99df63f8f26a7350afc83be1374f697c35dce97d",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/99df63f8f26a7350afc83be1374f697c35dce97d"
+    },
+    {
+      "path": "docs/screenshots.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af82c2f36c3aa40aad347f94692123d84d92ebb4",
+      "size": 259191,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/af82c2f36c3aa40aad347f94692123d84d92ebb4"
+    },
+    {
+      "path": "docs/screenshots",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7b92e2c40cc9b0fb882568e8a447b90f4c3e0433",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/7b92e2c40cc9b0fb882568e8a447b90f4c3e0433"
+    },
+    {
+      "path": "docs/screenshots/expressive_clock1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e645633ff65e570b6068d2ca2f8ebac8c26bb42a",
+      "size": 3496891,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/e645633ff65e570b6068d2ca2f8ebac8c26bb42a"
+    },
+    {
+      "path": "docs/screenshots/expressive_clock2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55f7e8c24e1f93403d95358e20bde60e82419fb9",
+      "size": 2445175,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/55f7e8c24e1f93403d95358e20bde60e82419fb9"
+    },
+    {
+      "path": "docs/screenshots/expressive_clock3.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d2fc642d137cc44a81f40a8fbcc8635cd1313ff",
+      "size": 2108680,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/4d2fc642d137cc44a81f40a8fbcc8635cd1313ff"
+    },
+    {
+      "path": "docs/screenshots/expressive_clock4.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f645fc12cc087dd5118dbbe102578def9efe90b",
+      "size": 2058972,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/2f645fc12cc087dd5118dbbe102578def9efe90b"
+    },
+    {
+      "path": "docs/screenshots/expressive_clock5.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9ef8b839004cb3a8f0109fd1abec362de0c6fe1",
+      "size": 2587796,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/b9ef8b839004cb3a8f0109fd1abec362de0c6fe1"
+    },
+    {
+      "path": "docs/screenshots/expressive_clock6.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78497d4b6c557f71753a58d54e6c81cdeb534db3",
+      "size": 2606847,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/78497d4b6c557f71753a58d54e6c81cdeb534db3"
+    },
+    {
+      "path": "gradle.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdcb714e1ea2020e3d18fd9d0709a7ce7b1d59e0",
+      "size": 316,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/cdcb714e1ea2020e3d18fd9d0709a7ce7b1d59e0"
+    },
+    {
+      "path": "gradle",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "30f3101e1e489315c9c0567e53ceec6d89921288",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/30f3101e1e489315c9c0567e53ceec6d89921288"
+    },
+    {
+      "path": "gradle/gradle-daemon-jvm.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa4ed510e60d04aa68cf65ecb699f5c9d15b4b15",
+      "size": 1138,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/fa4ed510e60d04aa68cf65ecb699f5c9d15b4b15"
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67a0998fe1fe09797c927696dcdcf48f4aa8adb7",
+      "size": 2755,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/67a0998fe1fe09797c927696dcdcf48f4aa8adb7"
+    },
+    {
+      "path": "gradle/wrapper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "42fcb067893af6d5484bcd7e005178fd0b6dbf63",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/42fcb067893af6d5484bcd7e005178fd0b6dbf63"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d997cfc60f4cff0e7451d19d49a82fa986695d07",
+      "size": 48966,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d997cfc60f4cff0e7451d19d49a82fa986695d07"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e7d24f6f29f0b86e10a92b8660106d628b9c3aa",
+      "size": 252,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/7e7d24f6f29f0b86e10a92b8660106d628b9c3aa"
+    },
+    {
+      "path": "gradlew",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "739907dfd15937f032b5a46390e9d63709e87f7a",
+      "size": 8654,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/739907dfd15937f032b5a46390e9d63709e87f7a"
+    },
+    {
+      "path": "gradlew.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4bdd3ab8e3ccd2ac3a2bc0db0f856f16b79ef39",
+      "size": 2803,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/c4bdd3ab8e3ccd2ac3a2bc0db0f856f16b79ef39"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d39ab31acf2e6a316f112b3502e4f4c4b36164c4",
+      "size": 1838,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/d39ab31acf2e6a316f112b3502e4f4c4b36164c4"
+    },
+    {
+      "path": "licenses",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "296fac06dd7f15cb1e3ef50f4fae68cf6a22dcac",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/296fac06dd7f15cb1e3ef50f4fae68cf6a22dcac"
+    },
+    {
+      "path": "licenses/OFL-1.1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad1f9ac76140a440d2271ac800794aa72926b044",
+      "size": 4129,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/ad1f9ac76140a440d2271ac800794aa72926b044"
+    },
+    {
+      "path": "privacy-policy.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b17c0b815a9e6e42cb6aa984fb4003589e430cf2",
+      "size": 5067,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/b17c0b815a9e6e42cb6aa984fb4003589e430cf2"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a15b749768214ab76974852454518c90118381ae",
+      "size": 896,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/a15b749768214ab76974852454518c90118381ae"
+    },
+    {
+      "path": "terms",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce5b389a0f6662ab6a50c55393fcf3bc8dbc8786",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/ce5b389a0f6662ab6a50c55393fcf3bc8dbc8786"
+    },
+    {
+      "path": "terms/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2ddb510685c57e0a0c922a7114529da7db80a25",
+      "size": 13387,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/b2ddb510685c57e0a0c922a7114529da7db80a25"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e7ba67134969ffe6f01c213b74362b8071dec182",
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/trees/e7ba67134969ffe6f01c213b74362b8071dec182"
+    },
+    {
+      "path": "tools/build_gsflex.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c74b687612db74aa87188d34c4eaf506dd41cf03",
+      "size": 5025,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/c74b687612db74aa87188d34c4eaf506dd41cf03"
+    },
+    {
+      "path": "tools/build_noto_digits.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9974a000fac138463ef071674e84339567cb624",
+      "size": 3590,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/c9974a000fac138463ef071674e84339567cb624"
+    },
+    {
+      "path": "tools/gen_palettes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "beb3e7a7c28a2efb256948daf58013e2cff33090",
+      "size": 8542,
+      "url": "https://api.github.com/repos/dev778g-me/expressive-clock/git/blobs/beb3e7a7c28a2efb256948daf58013e2cff33090"
+    }
+  ],
+  "truncated": false
+}

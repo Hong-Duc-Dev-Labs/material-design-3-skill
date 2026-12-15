@@ -1,0 +1,22 @@
+# Plans stay local and are never pushed to remote/release
+plans/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

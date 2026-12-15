@@ -1,0 +1,84 @@
+{
+  "sha": "7da530c1992fe5295645dd35b2e1316dcc4bf0b5",
+  "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/trees/7da530c1992fe5295645dd35b2e1316dcc4bf0b5",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cb1f03eee05bc6e12f0819d943a48f361af3d62a",
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/trees/cb1f03eee05bc6e12f0819d943a48f361af3d62a"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "63da6bb4eee61da250db7d466ece27bcc5331561",
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/trees/63da6bb4eee61da250db7d466ece27bcc5331561"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/app-add-request.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dd64e94a8a11b7da29cf42650d79f212e3aae5c",
+      "size": 1618,
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/blobs/5dd64e94a8a11b7da29cf42650d79f212e3aae5c"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/app-entry-update.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84e8c45eab2605908ec15e01665c66e9c9bb9eb0",
+      "size": 2404,
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/blobs/84e8c45eab2605908ec15e01665c66e9c9bb9eb0"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6952ed474921af8058a4277c9b240eed1d98771e",
+      "size": 209,
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/blobs/6952ed474921af8058a4277c9b240eed1d98771e"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/general-issue.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4568e509236935d22a076da5636112b9798e7114",
+      "size": 1166,
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/blobs/4568e509236935d22a076da5636112b9798e7114"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa9ef14f2c986d9edfde98e4c95147af0757c18d",
+      "size": 129711,
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/blobs/aa9ef14f2c986d9edfde98e4c95147af0757c18d"
+    },
+    {
+      "path": "images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fde143eb15b4736478218574a0271918c583b7a1",
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/trees/fde143eb15b4736478218574a0271918c583b7a1"
+    },
+    {
+      "path": "images/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "images/material_you.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87b3bf3feceb8d6e32dbd92608ccae22f0b78add",
+      "size": 1292693,
+      "url": "https://api.github.com/repos/nyas1/Material-You-app-list/git/blobs/87b3bf3feceb8d6e32dbd92608ccae22f0b78add"
+    }
+  ],
+  "truncated": false
+}

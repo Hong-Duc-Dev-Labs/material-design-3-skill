@@ -1,0 +1,1778 @@
+{
+  "sha": "05619efc47e53e11476cd6b8869db42e50ae8f43",
+  "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/05619efc47e53e11476cd6b8869db42e50ae8f43",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b8f329958e546c157be5c187e93ed1af55e8f5ba",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/b8f329958e546c157be5c187e93ed1af55e8f5ba"
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02f0afaf60386705c6192f1c22033cfd2ff11a7b",
+      "size": 73,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/02f0afaf60386705c6192f1c22033cfd2ff11a7b"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "006eea6c4f9723187722781a9f89b4e0939264f9",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/006eea6c4f9723187722781a9f89b4e0939264f9"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bc12b929f5a1394e8429de3a5fadfecc781a624",
+      "size": 1472,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/4bc12b929f5a1394e8429de3a5fadfecc781a624"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66ca17337d33751cf1880b7808c679e4d6cd7aba",
+      "size": 375,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/66ca17337d33751cf1880b7808c679e4d6cd7aba"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24ff8a48e5bf1899180d79c61cbf871ed28caf02",
+      "size": 1057,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/24ff8a48e5bf1899180d79c61cbf871ed28caf02"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/part_request.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c42907668e917f4a066e2a7011edd1bfdbb2866",
+      "size": 815,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/9c42907668e917f4a066e2a7011edd1bfdbb2866"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ed91550a6fecf66fc53e4f80c463558c9674177",
+      "size": 577,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/0ed91550a6fecf66fc53e4f80c463558c9674177"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce3054395dd3978b2bc3388834836a6760da636d",
+      "size": 302,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ce3054395dd3978b2bc3388834836a6760da636d"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8bfd1732fc2443e2b87c70a9ce5be1b298343486",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/8bfd1732fc2443e2b87c70a9ce5be1b298343486"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "752cbd07829106b34de25a9e2db600da71af4818",
+      "size": 1132,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/752cbd07829106b34de25a9e2db600da71af4818"
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5de62be397305476b1379c3a6586e9db98656c17",
+      "size": 969,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/5de62be397305476b1379c3a6586e9db98656c17"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ef48b0aa74638a96e89ef1058302691fe0002fc",
+      "size": 732,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/3ef48b0aa74638a96e89ef1058302691fe0002fc"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af3b7c84114bafeee578bf1adff2ef74af2cc6a2",
+      "size": 679,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/af3b7c84114bafeee578bf1adff2ef74af2cc6a2"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3041dccac305b619321d45379c3bb0aa49637a41",
+      "size": 4447,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/3041dccac305b619321d45379c3bb0aa49637a41"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      "size": 11,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/43c994c2d3617f947bcb5adf1933e21dabe46bb5"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd21279b8bd4fa38c7e3b8c89d95fef7e28ca739",
+      "size": 5387,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/bd21279b8bd4fa38c7e3b8c89d95fef7e28ca739"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38e601ec701917c49d098b5594451e3cd2dd619f",
+      "size": 5874,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/38e601ec701917c49d098b5594451e3cd2dd619f"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e3a5f37e2b3dc5afe973089bc239a4eb8898b4a",
+      "size": 1063,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/9e3a5f37e2b3dc5afe973089bc239a4eb8898b4a"
+    },
+    {
+      "path": "NOTICE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c29d423adf8593cddd3a7272c54e90b6bc83fb36",
+      "size": 678,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/c29d423adf8593cddd3a7272c54e90b6bc83fb36"
+    },
+    {
+      "path": "README.ja.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd93473681d336b95d7416fdfd38e428b17ea911",
+      "size": 21139,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/bd93473681d336b95d7416fdfd38e428b17ea911"
+    },
+    {
+      "path": "README.ko.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0755ea141e586d2bc1642f6a4c1fac2d818e11b1",
+      "size": 19894,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/0755ea141e586d2bc1642f6a4c1fac2d818e11b1"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f4b2525d8aa5784befbfe34d7b3899d0a0da0c3",
+      "size": 17774,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7f4b2525d8aa5784befbfe34d7b3899d0a0da0c3"
+    },
+    {
+      "path": "README.zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6de9b5745b427f41da08dee08749044a3b54b7b3",
+      "size": 18041,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6de9b5745b427f41da08dee08749044a3b54b7b3"
+    },
+    {
+      "path": "RELEASING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7acaba3da3f3d3d14d6a43a9ef6c751099ffe56f",
+      "size": 4844,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7acaba3da3f3d3d14d6a43a9ef6c751099ffe56f"
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30e3bc88a9eabdcf26c5363241cd1b7de58623ff",
+      "size": 1224,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/30e3bc88a9eabdcf26c5363241cd1b7de58623ff"
+    },
+    {
+      "path": "app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8052a2a7d915644ec63853bfb4c9b2bc88cdbf4e",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/8052a2a7d915644ec63853bfb4c9b2bc88cdbf4e"
+    },
+    {
+      "path": "app/Editor.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "025822161d098e1b24db0f5c96d78af918beb1f7",
+      "size": 227076,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/025822161d098e1b24db0f5c96d78af918beb1f7"
+    },
+    {
+      "path": "app/apple-icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdf2dff81aae6b4077fc0b4fa9e06f26a9d479af",
+      "size": 3728,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/fdf2dff81aae6b4077fc0b4fa9e06f26a9d479af"
+    },
+    {
+      "path": "app/favicon.ico",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44079a8a04ebce5fd7fd8e33106ba0cf34e458e9",
+      "size": 4041,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/44079a8a04ebce5fd7fd8e33106ba0cf34e458e9"
+    },
+    {
+      "path": "app/globals.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfa9bfa6636792bb5a691c61974f945c3c4e933a",
+      "size": 32515,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/dfa9bfa6636792bb5a691c61974f945c3c4e933a"
+    },
+    {
+      "path": "app/icon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "414fc22e8219888c543dd9cd91e11a7267946808",
+      "size": 2915,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/414fc22e8219888c543dd9cd91e11a7267946808"
+    },
+    {
+      "path": "app/layout.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b8fda475ad488883ffd8a65f84e02874f11a87c",
+      "size": 3125,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/5b8fda475ad488883ffd8a65f84e02874f11a87c"
+    },
+    {
+      "path": "app/manifest.webmanifest",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edbf099ebeb41fd4dd81cc3753f0d310327b460d",
+      "size": 592,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/edbf099ebeb41fd4dd81cc3753f0d310327b460d"
+    },
+    {
+      "path": "app/mcp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "45989c56ad8ab436520f242ba1ca958929a339bd",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/45989c56ad8ab436520f242ba1ca958929a339bd"
+    },
+    {
+      "path": "app/mcp/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74c0938a46716c1d314d3aa4bdfee46b5485eb03",
+      "size": 519,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/74c0938a46716c1d314d3aa4bdfee46b5485eb03"
+    },
+    {
+      "path": "app/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3431b77aa15bd6287270c3ddb844ce66f6effcb4",
+      "size": 8857,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/3431b77aa15bd6287270c3ddb844ce66f6effcb4"
+    },
+    {
+      "path": "app/projects",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "47c2f474d060dd369e73cec6cb09d258a4ccc699",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/47c2f474d060dd369e73cec6cb09d258a4ccc699"
+    },
+    {
+      "path": "app/projects/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02f05455d72fa36d5c58a80a5fb724c14de63e78",
+      "size": 325,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/02f05455d72fa36d5c58a80a5fb724c14de63e78"
+    },
+    {
+      "path": "components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2b97cabfe47a8960b98a96b4d0ef170911f22ef1",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/2b97cabfe47a8960b98a96b4d0ef170911f22ef1"
+    },
+    {
+      "path": "components/AiPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34d6d9f45031d67ac23c9dfc720e58ff9525b721",
+      "size": 8581,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/34d6d9f45031d67ac23c9dfc720e58ff9525b721"
+    },
+    {
+      "path": "components/Bot.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf48ed59b660ab658c2f2b2555e9dd411a93bfcf",
+      "size": 11785,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/bf48ed59b660ab658c2f2b2555e9dd411a93bfcf"
+    },
+    {
+      "path": "components/ButtonInspector.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31f15e85bcf07aea076335a439229bbc2e687a34",
+      "size": 24233,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/31f15e85bcf07aea076335a439229bbc2e687a34"
+    },
+    {
+      "path": "components/CardStage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac735afe9563867ed0a56ee98c1c84609e3350b",
+      "size": 18161,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1ac735afe9563867ed0a56ee98c1c84609e3350b"
+    },
+    {
+      "path": "components/ColorPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8129558ef830cc05fba5942d17811cedb8fcc2d9",
+      "size": 12936,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/8129558ef830cc05fba5942d17811cedb8fcc2d9"
+    },
+    {
+      "path": "components/FramePanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13a7aaff3391070c307434c6cabfe06729fc3d63",
+      "size": 10532,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/13a7aaff3391070c307434c6cabfe06729fc3d63"
+    },
+    {
+      "path": "components/FrameStatic.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74230a9de4165b5ad74d28e5c53b3b915e4db054",
+      "size": 3264,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/74230a9de4165b5ad74d28e5c53b3b915e4db054"
+    },
+    {
+      "path": "components/IconPicker.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c29c41ff219b6f11544db83cb8191e606db652f",
+      "size": 12560,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/0c29c41ff219b6f11544db83cb8191e606db652f"
+    },
+    {
+      "path": "components/Inspector.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f726231ee516a327b3a67360b07abbecd292f48d",
+      "size": 13908,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f726231ee516a327b3a67360b07abbecd292f48d"
+    },
+    {
+      "path": "components/Layers.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8a07b4ac69fc00bd338856fb3437a5318509c01",
+      "size": 12904,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f8a07b4ac69fc00bd338856fb3437a5318509c01"
+    },
+    {
+      "path": "components/Loading.test.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae35dd9f6a7eb2a02fcfd040a572338387e4e128",
+      "size": 4674,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ae35dd9f6a7eb2a02fcfd040a572338387e4e128"
+    },
+    {
+      "path": "components/Loading.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e94fbf82e8ecc7059d9b813bde23e8947f0ba84",
+      "size": 10248,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/5e94fbf82e8ecc7059d9b813bde23e8947f0ba84"
+    },
+    {
+      "path": "components/Logo.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f20c0912283c392d7dca80a297a0454d2046d34f",
+      "size": 3309,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f20c0912283c392d7dca80a297a0454d2046d34f"
+    },
+    {
+      "path": "components/LogoSwap.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28a161f31cef2fe7aca736243824f0220c543224",
+      "size": 1164,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/28a161f31cef2fe7aca736243824f0220c543224"
+    },
+    {
+      "path": "components/M3Node.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b161e036fbf8200592d4653e4d7b43562fbe6b2b",
+      "size": 76986,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/b161e036fbf8200592d4653e4d7b43562fbe6b2b"
+    },
+    {
+      "path": "components/McpGuide.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e12e3ee5366d59ea9f6d63b6a72e99c21dbfab5",
+      "size": 19340,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7e12e3ee5366d59ea9f6d63b6a72e99c21dbfab5"
+    },
+    {
+      "path": "components/Menus.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea0c8119f3be3272cfd40abe26cee7f47b9cbb61",
+      "size": 4614,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ea0c8119f3be3272cfd40abe26cee7f47b9cbb61"
+    },
+    {
+      "path": "components/Mobile.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "763a9e4a6dc320c18981074d3c22e4301c73a113",
+      "size": 21566,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/763a9e4a6dc320c18981074d3c22e4301c73a113"
+    },
+    {
+      "path": "components/PartInspector.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bc714bbc283eda38b51be5080528523134b8a88",
+      "size": 39624,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/0bc714bbc283eda38b51be5080528523134b8a88"
+    },
+    {
+      "path": "components/PartPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd7d7b75b0f723bddb54c517c06c314f0082df03",
+      "size": 50438,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/cd7d7b75b0f723bddb54c517c06c314f0082df03"
+    },
+    {
+      "path": "components/PartsPalette.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f0722df0af7ee692078a2d9042aeb49e5d96b0d",
+      "size": 3977,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1f0722df0af7ee692078a2d9042aeb49e5d96b0d"
+    },
+    {
+      "path": "components/Pickers.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d624cf9659db0638009af153117585fc92530a50",
+      "size": 24398,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/d624cf9659db0638009af153117585fc92530a50"
+    },
+    {
+      "path": "components/Preview.test.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f66125d493bd6521ae9005e38ce2433fe66de7c6",
+      "size": 26838,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f66125d493bd6521ae9005e38ce2433fe66de7c6"
+    },
+    {
+      "path": "components/Preview.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09bed2ac828a1efa1763a41cfc06b91429540004",
+      "size": 78105,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/09bed2ac828a1efa1763a41cfc06b91429540004"
+    },
+    {
+      "path": "components/PreviewSurface.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "868c98333e2fc8b3b8e3632408a06425bbf646dd",
+      "size": 1460,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/868c98333e2fc8b3b8e3632408a06425bbf646dd"
+    },
+    {
+      "path": "components/PreviewSurface.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bad474ffe0c946441738b0266dfc1d9fe5f0d828",
+      "size": 11822,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/bad474ffe0c946441738b0266dfc1d9fe5f0d828"
+    },
+    {
+      "path": "components/Projects.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b71c0dcf2c4ab5ab30c2801602129cf1be84177",
+      "size": 72805,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/9b71c0dcf2c4ab5ab30c2801602129cf1be84177"
+    },
+    {
+      "path": "components/PromptPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eb6842aad7a130d36293337b19100d0fe20abdd",
+      "size": 25453,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/3eb6842aad7a130d36293337b19100d0fe20abdd"
+    },
+    {
+      "path": "components/ShareMenu.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bc5cd525cb4d67e05ea81036621a48ee5d24c0c",
+      "size": 12651,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/8bc5cd525cb4d67e05ea81036621a48ee5d24c0c"
+    },
+    {
+      "path": "components/SizeHandles.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3328c30319693d0d45103ee64afcdfbad2986c1",
+      "size": 7071,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f3328c30319693d0d45103ee64afcdfbad2986c1"
+    },
+    {
+      "path": "components/Skeleton.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6443de3c802284b069270c8d93adbfc60523dc8e",
+      "size": 5709,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6443de3c802284b069270c8d93adbfc60523dc8e"
+    },
+    {
+      "path": "components/TapStage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d77f01cf4801c86468c8c91615d19f5281d5536e",
+      "size": 14345,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/d77f01cf4801c86468c8c91615d19f5281d5536e"
+    },
+    {
+      "path": "components/ThemePanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e950e73368cd8ab0a24799bfb2777cc9fe856c63",
+      "size": 9238,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/e950e73368cd8ab0a24799bfb2777cc9fe856c63"
+    },
+    {
+      "path": "components/Toolbar.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d22e5d5f916f3057c546418896097aa7e1e3faae",
+      "size": 13542,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/d22e5d5f916f3057c546418896097aa7e1e3faae"
+    },
+    {
+      "path": "components/__snapshots__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d0bb20d56362e559519daf11181364a1867d38ed",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/d0bb20d56362e559519daf11181364a1867d38ed"
+    },
+    {
+      "path": "components/__snapshots__/Loading.test.tsx.snap",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7779eb67da70e3fd985276b7b240b88f1036675",
+      "size": 6894,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/b7779eb67da70e3fd985276b7b240b88f1036675"
+    },
+    {
+      "path": "components/focus.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1abd414f09f30fad127b511c5a78bbccc338b17b",
+      "size": 1707,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1abd414f09f30fad127b511c5a78bbccc338b17b"
+    },
+    {
+      "path": "components/ui.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17d3d886bf61f4808692e24217f99e0bc6fec0e7",
+      "size": 65985,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/17d3d886bf61f4808692e24217f99e0bc6fec0e7"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e4336294527048e3e740cd49eee691ae1eb8096",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/7e4336294527048e3e740cd49eee691ae1eb8096"
+    },
+    {
+      "path": "docs/readme",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "52d32460a2a8346beb3adf5610c4c7765049d210",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/52d32460a2a8346beb3adf5610c4c7765049d210"
+    },
+    {
+      "path": "docs/readme/banner-dark.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9518ca37ab9b1161c521bc8f0d28bd223d4dd191",
+      "size": 94453,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/9518ca37ab9b1161c521bc8f0d28bd223d4dd191"
+    },
+    {
+      "path": "docs/readme/banner-light.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6c3e373e22e9bb60be6dd01e4eda7a10a6f2ca2",
+      "size": 89541,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/d6c3e373e22e9bb60be6dd01e4eda7a10a6f2ca2"
+    },
+    {
+      "path": "docs/readme/cards",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "73e6da5608960a4f77df900fdad0760e0152086e",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/73e6da5608960a4f77df900fdad0760e0152086e"
+    },
+    {
+      "path": "docs/readme/cards/features-narrow.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd6a571eca1e740d7e390de0c9d91e9c14ec8f8e",
+      "size": 985018,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/cd6a571eca1e740d7e390de0c9d91e9c14ec8f8e"
+    },
+    {
+      "path": "docs/readme/cards/features-wide.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f5bf35cc6750b7e23c7ec0a33490e8e522d3150",
+      "size": 636286,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6f5bf35cc6750b7e23c7ec0a33490e8e522d3150"
+    },
+    {
+      "path": "docs/readme/cards/how-narrow.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2781f8e5aef0d1cfaa52e205a1c45fb1227e40c3",
+      "size": 314549,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/2781f8e5aef0d1cfaa52e205a1c45fb1227e40c3"
+    },
+    {
+      "path": "docs/readme/cards/how-wide.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4ed5abe1c6eff22c417fc1f9f78322eca74b340",
+      "size": 250964,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/c4ed5abe1c6eff22c417fc1f9f78322eca74b340"
+    },
+    {
+      "path": "docs/readme/demo.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe314b0967b341d4316d1632169da73df337225a",
+      "size": 7317220,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/fe314b0967b341d4316d1632169da73df337225a"
+    },
+    {
+      "path": "docs/readme/demo.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "adb3984a755c9831e5d37d8233f7a6382c542928",
+      "size": 1711947,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/adb3984a755c9831e5d37d8233f7a6382c542928"
+    },
+    {
+      "path": "docs/readme/people",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3984b9093d3d358b8c7e7706883163500c0d6722",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/3984b9093d3d358b8c7e7706883163500c0d6722"
+    },
+    {
+      "path": "docs/readme/people/CQMHV.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b996ea56b076d818d05304e81744f75d0960195",
+      "size": 21628,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/0b996ea56b076d818d05304e81744f75d0960195"
+    },
+    {
+      "path": "docs/readme/people/Cokedog320.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc0b26d1055d914e51b995d92071a0c820cf8b5b",
+      "size": 20725,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/bc0b26d1055d914e51b995d92071a0c820cf8b5b"
+    },
+    {
+      "path": "docs/readme/people/FlyGues2889.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fa987c61c0467eb1c20c47335d8b06c7c76d7a3",
+      "size": 4269,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7fa987c61c0467eb1c20c47335d8b06c7c76d7a3"
+    },
+    {
+      "path": "docs/readme/people/Grenish.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "908e8f8d1b0956f2b1fe88f23c1312b3599fbf55",
+      "size": 13720,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/908e8f8d1b0956f2b1fe88f23c1312b3599fbf55"
+    },
+    {
+      "path": "docs/readme/people/Razshy.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d5643d5ce81dccc28f2bbeb9322a46d1982590a",
+      "size": 18370,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/8d5643d5ce81dccc28f2bbeb9322a46d1982590a"
+    },
+    {
+      "path": "docs/readme/people/YspritanHyzygy.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5aac963d30f6ddb10e167bc010cd503a383849c",
+      "size": 15840,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/a5aac963d30f6ddb10e167bc010cd503a383849c"
+    },
+    {
+      "path": "docs/readme/people/aakash-kharb.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30fd6aeb87a5efab4e5d7e6b07b44b8769516ebd",
+      "size": 11882,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/30fd6aeb87a5efab4e5d7e6b07b44b8769516ebd"
+    },
+    {
+      "path": "docs/readme/people/andrewwbuilds.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d95e1c662fa37eecb5986f66d83cebc741fba01",
+      "size": 19759,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/0d95e1c662fa37eecb5986f66d83cebc741fba01"
+    },
+    {
+      "path": "docs/readme/people/j-token.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7db900d26dd5d75361225b697a4fa83c43184970",
+      "size": 20090,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7db900d26dd5d75361225b697a4fa83c43184970"
+    },
+    {
+      "path": "docs/readme/people/miaoledor.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e682388b606b6a39f4a7fef617f3a67f7e2fda61",
+      "size": 19883,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/e682388b606b6a39f4a7fef617f3a67f7e2fda61"
+    },
+    {
+      "path": "docs/readme/people/rahul05ranjan.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e92877245aa7eccfaf3950fdca360ecf067da1ea",
+      "size": 15953,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/e92877245aa7eccfaf3950fdca360ecf067da1ea"
+    },
+    {
+      "path": "docs/readme/people/rishabhiskawai.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fee2f2345869e598ed093a01657c30fd214accfe",
+      "size": 20770,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/fee2f2345869e598ed093a01657c30fd214accfe"
+    },
+    {
+      "path": "docs/readme/people/solquin.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "979e0307b03a859a817e1850a7db97fc939b0716",
+      "size": 18997,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/979e0307b03a859a817e1850a7db97fc939b0716"
+    },
+    {
+      "path": "docs/readme/people/xiehuanyi.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190ae827018d01fce12633bcdcf68e788d8259cb",
+      "size": 3204,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/190ae827018d01fce12633bcdcf68e788d8259cb"
+    },
+    {
+      "path": "docs/readme/ui",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e83b70041783db8a0371d4a04a2ed0cf85f4c439",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/e83b70041783db8a0371d4a04a2ed0cf85f4c439"
+    },
+    {
+      "path": "docs/readme/ui/contact-mail.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbc60d79209398117b82e07465c8de4f2890be57",
+      "size": 7224,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/cbc60d79209398117b82e07465c8de4f2890be57"
+    },
+    {
+      "path": "docs/readme/ui/contact-x.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9f1920171129da303c81fbd6a6a9e21e9f0725b",
+      "size": 5805,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f9f1920171129da303c81fbd6a6a9e21e9f0725b"
+    },
+    {
+      "path": "docs/readme/ui/feature-ai.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f4a59c258502ec61364b0e60ef3c78ffe073073",
+      "size": 3049,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6f4a59c258502ec61364b0e60ef3c78ffe073073"
+    },
+    {
+      "path": "docs/readme/ui/feature-flow.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61ac70596771d8849f9b15c8774a1c4d05fbd7b2",
+      "size": 2593,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/61ac70596771d8849f9b15c8774a1c4d05fbd7b2"
+    },
+    {
+      "path": "docs/readme/ui/feature-mcp.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1297882a1b83b51b028aa381a3862040821e217",
+      "size": 3474,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/a1297882a1b83b51b028aa381a3862040821e217"
+    },
+    {
+      "path": "docs/readme/ui/feature-parts.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f135e3530201ea4f733805f8d01db11c6cf7485",
+      "size": 2535,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1f135e3530201ea4f733805f8d01db11c6cf7485"
+    },
+    {
+      "path": "docs/readme/ui/feature-projects.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bed3f955fb685d24ba73d87eaa855be24e5081e",
+      "size": 2637,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1bed3f955fb685d24ba73d87eaa855be24e5081e"
+    },
+    {
+      "path": "docs/readme/ui/feature-theme.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72823b48a71eddc11274ada554c41642da32bc1d",
+      "size": 3044,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/72823b48a71eddc11274ada554c41642da32bc1d"
+    },
+    {
+      "path": "docs/readme/ui/icon-contact.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78ed1be798765424d8edb9a4e5bd5c7828f7908d",
+      "size": 2789,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/78ed1be798765424d8edb9a4e5bd5c7828f7908d"
+    },
+    {
+      "path": "docs/readme/ui/icon-contribute.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0937fca0cf1cfc83038638fa34d09a01b577969",
+      "size": 3646,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f0937fca0cf1cfc83038638fa34d09a01b577969"
+    },
+    {
+      "path": "docs/readme/ui/icon-credits.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78eb26f3bb92f06ff9cc702930c10cb080c266fb",
+      "size": 2904,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/78eb26f3bb92f06ff9cc702930c10cb080c266fb"
+    },
+    {
+      "path": "docs/readme/ui/icon-features.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5cafdd438f26760a89f2419b13579cd49de802b",
+      "size": 2630,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/d5cafdd438f26760a89f2419b13579cd49de802b"
+    },
+    {
+      "path": "docs/readme/ui/icon-how.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06838fb2dfe502e91615cd2cab0bcda555a73198",
+      "size": 3114,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/06838fb2dfe502e91615cd2cab0bcda555a73198"
+    },
+    {
+      "path": "docs/readme/ui/icon-keyboard.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41bccce5fd87db32ea2289bdf72a90734625c9fa",
+      "size": 2709,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/41bccce5fd87db32ea2289bdf72a90734625c9fa"
+    },
+    {
+      "path": "docs/readme/ui/icon-license.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c250603936f1db9e0ea5332653721808f5aa7268",
+      "size": 3267,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/c250603936f1db9e0ea5332653721808f5aa7268"
+    },
+    {
+      "path": "docs/readme/ui/icon-run.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c2742ece9ed986f8b5e192816eccbe254db2767",
+      "size": 2647,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/9c2742ece9ed986f8b5e192816eccbe254db2767"
+    },
+    {
+      "path": "docs/readme/ui/icon-seealso.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4daaca0b48abbcb27eb064a8f0cb5c25dc75fad1",
+      "size": 3226,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/4daaca0b48abbcb27eb064a8f0cb5c25dc75fad1"
+    },
+    {
+      "path": "docs/readme/ui/icon-support.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdc7e6780be3fcfb1617699f4fa9bf0b39256992",
+      "size": 2710,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/cdc7e6780be3fcfb1617699f4fa9bf0b39256992"
+    },
+    {
+      "path": "docs/readme/ui/icon-thanks.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34cb071de9bcc4a3a30469938d47d3d5478c2b02",
+      "size": 3259,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/34cb071de9bcc4a3a30469938d47d3d5478c2b02"
+    },
+    {
+      "path": "docs/readme/ui/lang-en-on.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2376e5267617a4329f26c42173856fa1e3091b0d",
+      "size": 3281,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/2376e5267617a4329f26c42173856fa1e3091b0d"
+    },
+    {
+      "path": "docs/readme/ui/lang-en.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96cdf60dbdb181452e46d5df01f424fb7a304c4d",
+      "size": 3174,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/96cdf60dbdb181452e46d5df01f424fb7a304c4d"
+    },
+    {
+      "path": "docs/readme/ui/lang-ja-on.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e7d18c09eea6640e70d518645d429663a4f03ae",
+      "size": 3165,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7e7d18c09eea6640e70d518645d429663a4f03ae"
+    },
+    {
+      "path": "docs/readme/ui/lang-ja.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca2b9d6daf7e579895be05a9db39e1429ac2b9c5",
+      "size": 2371,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ca2b9d6daf7e579895be05a9db39e1429ac2b9c5"
+    },
+    {
+      "path": "docs/readme/ui/lang-ko-on.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53197a7168acc79c19e3b8376f5be8d660948d4b",
+      "size": 3040,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/53197a7168acc79c19e3b8376f5be8d660948d4b"
+    },
+    {
+      "path": "docs/readme/ui/lang-ko.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6d237ae9d1eb94d23eb52f0a4b6116b606f52cf",
+      "size": 2971,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/b6d237ae9d1eb94d23eb52f0a4b6116b606f52cf"
+    },
+    {
+      "path": "docs/readme/ui/lang-zh-on.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26dadc36446e85b3adce98f6cc08e60804c45809",
+      "size": 2720,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/26dadc36446e85b3adce98f6cc08e60804c45809"
+    },
+    {
+      "path": "docs/readme/ui/lang-zh.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "189f9b0c50f57656319fa0bef1bf3e4ca4e3f039",
+      "size": 1943,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/189f9b0c50f57656319fa0bef1bf3e4ca4e3f039"
+    },
+    {
+      "path": "docs/readme/ui/open-en.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eb855cb5135239a6cc38aca9ee7af10759e5286",
+      "size": 6853,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/2eb855cb5135239a6cc38aca9ee7af10759e5286"
+    },
+    {
+      "path": "docs/readme/ui/open-ja.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cc5271e00c6bbae22907e8917b67ec86bc80ed9",
+      "size": 7110,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/5cc5271e00c6bbae22907e8917b67ec86bc80ed9"
+    },
+    {
+      "path": "docs/readme/ui/open-ko.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55f4e1d9f96d70fcd467a7e48ba4a5ae4788622c",
+      "size": 4896,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/55f4e1d9f96d70fcd467a7e48ba4a5ae4788622c"
+    },
+    {
+      "path": "docs/readme/ui/open-zh.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43ef2f60b07a685922276aaf4b48bfd5e280a91c",
+      "size": 5836,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/43ef2f60b07a685922276aaf4b48bfd5e280a91c"
+    },
+    {
+      "path": "docs/readme/ui/sponsor-en.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f39ac057e231eb50ddf3655cf4533c367519dd7f",
+      "size": 7139,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f39ac057e231eb50ddf3655cf4533c367519dd7f"
+    },
+    {
+      "path": "docs/readme/ui/sponsor-ja.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "882d60e538412f5d074180a5343af92097dc8655",
+      "size": 11961,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/882d60e538412f5d074180a5343af92097dc8655"
+    },
+    {
+      "path": "docs/readme/ui/sponsor-ko.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27030210b931a37f007c70ccd7e81d42d2e24d92",
+      "size": 7900,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/27030210b931a37f007c70ccd7e81d42d2e24d92"
+    },
+    {
+      "path": "docs/readme/ui/sponsor-zh.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07dacc35d000b427520359e53a5a3be19146ac03",
+      "size": 6992,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/07dacc35d000b427520359e53a5a3be19146ac03"
+    },
+    {
+      "path": "docs/releases",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6fc51a1329422670220a4e30dac7ea8df27dad2d",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/6fc51a1329422670220a4e30dac7ea8df27dad2d"
+    },
+    {
+      "path": "docs/releases/1.0.0.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e75c29b910815ea443b18bee8e7960515111c3e5",
+      "size": 213095,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/e75c29b910815ea443b18bee8e7960515111c3e5"
+    },
+    {
+      "path": "docs/releases/symbol-notes.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97c45679c08359e64487d7d62c06f0035594989f",
+      "size": 2731,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/97c45679c08359e64487d7d62c06f0035594989f"
+    },
+    {
+      "path": "docs/releases/symbol-prompt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54da8c82df6d576366ac35dc3af7e84081400550",
+      "size": 2272,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/54da8c82df6d576366ac35dc3af7e84081400550"
+    },
+    {
+      "path": "lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5cf62619d418937a53fbd055fc61963563b9b266",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/5cf62619d418937a53fbd055fc61963563b9b266"
+    },
+    {
+      "path": "lib/ai.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba2c5cd04047fe99bd0e22b4dc12ce894835748e",
+      "size": 8563,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ba2c5cd04047fe99bd0e22b4dc12ce894835748e"
+    },
+    {
+      "path": "lib/ai.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c1c46a765e32aaa0b8d6ceae234a68f9a6b1bda",
+      "size": 12440,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1c1c46a765e32aaa0b8d6ceae234a68f9a6b1bda"
+    },
+    {
+      "path": "lib/backup.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c5b90ad2119c2f40eec739c3fa2936e3a4e6888",
+      "size": 7027,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/8c5b90ad2119c2f40eec739c3fa2936e3a4e6888"
+    },
+    {
+      "path": "lib/backup.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "784eb6c5af1a3f8084b6142d6aa3071f3c1d9cb6",
+      "size": 5005,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/784eb6c5af1a3f8084b6142d6aa3071f3c1d9cb6"
+    },
+    {
+      "path": "lib/bot.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b829c7f130dcdd84f0f27273cd7edf29bd94534",
+      "size": 5602,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1b829c7f130dcdd84f0f27273cd7edf29bd94534"
+    },
+    {
+      "path": "lib/bot.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "026c65bb4b8cb00a4f0ea433a55a9fb1c339c383",
+      "size": 6489,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/026c65bb4b8cb00a4f0ea433a55a9fb1c339c383"
+    },
+    {
+      "path": "lib/button.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46430f3b18f49e82d78bcea5064085ff5d5f96ec",
+      "size": 11082,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/46430f3b18f49e82d78bcea5064085ff5d5f96ec"
+    },
+    {
+      "path": "lib/check.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22bfdf1f4da7ab4d0aa8fed199ab00529b414ca5",
+      "size": 10485,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/22bfdf1f4da7ab4d0aa8fed199ab00529b414ca5"
+    },
+    {
+      "path": "lib/check.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b2ffada0a0797620f1ad1f9722b592efd9a4d51",
+      "size": 13016,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1b2ffada0a0797620f1ad1f9722b592efd9a4d51"
+    },
+    {
+      "path": "lib/color.extended.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13f8f8e397be36ac1b2fe751a4782226015d7167",
+      "size": 8176,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/13f8f8e397be36ac1b2fe751a4782226015d7167"
+    },
+    {
+      "path": "lib/color.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c4cead58d523c60165f42381ea0e3788c2c90b4",
+      "size": 5129,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/2c4cead58d523c60165f42381ea0e3788c2c90b4"
+    },
+    {
+      "path": "lib/color.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5537baac270e92a3ac964d55a1d5556fc8985fa0",
+      "size": 9827,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/5537baac270e92a3ac964d55a1d5556fc8985fa0"
+    },
+    {
+      "path": "lib/i18n.parity.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d9965512d6ce7224a2bf18509826c4986587840",
+      "size": 5065,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7d9965512d6ce7224a2bf18509826c4986587840"
+    },
+    {
+      "path": "lib/i18n.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d5ffcca418029688990c46bb50a793e810b1374",
+      "size": 384,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6d5ffcca418029688990c46bb50a793e810b1374"
+    },
+    {
+      "path": "lib/i18n.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79924e50bc96c8a8a8cb630f3642cdbf6200366a",
+      "size": 82040,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/79924e50bc96c8a8a8cb630f3642cdbf6200366a"
+    },
+    {
+      "path": "lib/lang.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6e6c6b676c39aecc86328d958068c8fba31070a",
+      "size": 827,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/b6e6c6b676c39aecc86328d958068c8fba31070a"
+    },
+    {
+      "path": "lib/move.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d4c2e38538aa4e112332e98a85faf21da054430",
+      "size": 7560,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6d4c2e38538aa4e112332e98a85faf21da054430"
+    },
+    {
+      "path": "lib/move.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a33aea9dd16bf809e9b8a37d03cd396729ace50c",
+      "size": 8536,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/a33aea9dd16bf809e9b8a37d03cd396729ace50c"
+    },
+    {
+      "path": "lib/pickers.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0dfb58dbff3ed5ad94f7edfb9cb2e9de0b9c605",
+      "size": 18059,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/c0dfb58dbff3ed5ad94f7edfb9cb2e9de0b9c605"
+    },
+    {
+      "path": "lib/project.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80675ab64e7c9b23634b85a1083b7ef4e3ed9c78",
+      "size": 13545,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/80675ab64e7c9b23634b85a1083b7ef4e3ed9c78"
+    },
+    {
+      "path": "lib/project.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e4a7114c5a506147b0f899f64241520626e33e9",
+      "size": 6001,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/7e4a7114c5a506147b0f899f64241520626e33e9"
+    },
+    {
+      "path": "lib/projects.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4174e06cf32669c90b53823536f73ef50fc67af1",
+      "size": 25029,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/4174e06cf32669c90b53823536f73ef50fc67af1"
+    },
+    {
+      "path": "lib/projects.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "759a54c29b89b531634ec4d3f2ddcee57bd4ff49",
+      "size": 29222,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/759a54c29b89b531634ec4d3f2ddcee57bd4ff49"
+    },
+    {
+      "path": "lib/prompt.extended.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e76a4412ad809b52ed2f0ac7358204564af23f3",
+      "size": 20813,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/1e76a4412ad809b52ed2f0ac7358204564af23f3"
+    },
+    {
+      "path": "lib/prompt.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb09cbbfdd6d914ef108113a11a94d63a840d9d9",
+      "size": 35337,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/fb09cbbfdd6d914ef108113a11a94d63a840d9d9"
+    },
+    {
+      "path": "lib/prompt.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7deb701e07b263655e4f0004b7baca4f0b2a998",
+      "size": 178358,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/a7deb701e07b263655e4f0004b7baca4f0b2a998"
+    },
+    {
+      "path": "lib/promptMarks.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "218568ace640a862c49dd4e84063f95842e8e8d2",
+      "size": 2827,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/218568ace640a862c49dd4e84063f95842e8e8d2"
+    },
+    {
+      "path": "lib/rail.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74a268a4ed3447cb5467635a1536ce38ffdbd66c",
+      "size": 13493,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/74a268a4ed3447cb5467635a1536ce38ffdbd66c"
+    },
+    {
+      "path": "lib/rail.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8743ddae058b22e6f5ddb04136d97de58c90eb4",
+      "size": 3314,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/b8743ddae058b22e6f5ddb04136d97de58c90eb4"
+    },
+    {
+      "path": "lib/railView.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8c964ab1cc959a77f98e940988d37280c73a7ac",
+      "size": 4139,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/a8c964ab1cc959a77f98e940988d37280c73a7ac"
+    },
+    {
+      "path": "lib/railView.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5eaa11d7781a3743590de850ad2c537224a8d586",
+      "size": 886,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/5eaa11d7781a3743590de850ad2c537224a8d586"
+    },
+    {
+      "path": "lib/shapes.extended.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e53279e152dfcbc2b6416d9a3989b10fc2e63e6",
+      "size": 7163,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/4e53279e152dfcbc2b6416d9a3989b10fc2e63e6"
+    },
+    {
+      "path": "lib/shapes.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ac865265aab4ced781e7aec92884595967ef154",
+      "size": 3398,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/0ac865265aab4ced781e7aec92884595967ef154"
+    },
+    {
+      "path": "lib/shapes.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75565104acf66157f8287ddf826b304d8c7853f5",
+      "size": 14648,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/75565104acf66157f8287ddf826b304d8c7853f5"
+    },
+    {
+      "path": "lib/share.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acc57b9df10bffb5316bc65838f5864307aaf290",
+      "size": 11048,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/acc57b9df10bffb5316bc65838f5864307aaf290"
+    },
+    {
+      "path": "lib/share.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "795349f88f73796bd98ea0f41f4e10d97cfa18ed",
+      "size": 3252,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/795349f88f73796bd98ea0f41f4e10d97cfa18ed"
+    },
+    {
+      "path": "lib/theme.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b88d1d77389f1a4617e042a8a676dc916b1206c",
+      "size": 3075,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/8b88d1d77389f1a4617e042a8a676dc916b1206c"
+    },
+    {
+      "path": "lib/theme.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82900721a02ccf6287697a607ab4cc0fc78eb0b6",
+      "size": 2480,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/82900721a02ccf6287697a607ab4cc0fc78eb0b6"
+    },
+    {
+      "path": "lib/tidy.extended.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf36f122126ecf1997ce5fa4ead8497d12b9c572",
+      "size": 15748,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/bf36f122126ecf1997ce5fa4ead8497d12b9c572"
+    },
+    {
+      "path": "lib/tidy.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26b835f7fde15978a4d51926ba4245fa2df7699e",
+      "size": 17607,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/26b835f7fde15978a4d51926ba4245fa2df7699e"
+    },
+    {
+      "path": "lib/tidy.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "783ea5f18668825a6716c5b1f77c12db54ae6590",
+      "size": 39127,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/783ea5f18668825a6716c5b1f77c12db54ae6590"
+    },
+    {
+      "path": "lib/timeLive.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db99888ce2d115abff61f0fcd66bbcb959629a2b",
+      "size": 4387,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/db99888ce2d115abff61f0fcd66bbcb959629a2b"
+    },
+    {
+      "path": "lib/timeLive.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf3ddcf7405d62df2172fa36950ca97989c26585",
+      "size": 4366,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/cf3ddcf7405d62df2172fa36950ca97989c26585"
+    },
+    {
+      "path": "lib/tokens.extended.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d88eea9a217a4a5c685bf570ec711591b8b6e69d",
+      "size": 18468,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/d88eea9a217a4a5c685bf570ec711591b8b6e69d"
+    },
+    {
+      "path": "lib/tokens.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd65708eaaa7044f00dde09170fa313013b3ea62",
+      "size": 7928,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/dd65708eaaa7044f00dde09170fa313013b3ea62"
+    },
+    {
+      "path": "lib/tokens.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65276a22a83c03cddfc9316ac0c58fa837ec7646",
+      "size": 115662,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/65276a22a83c03cddfc9316ac0c58fa837ec7646"
+    },
+    {
+      "path": "lib/widths.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70a127319f1b1e12d7ba44e2afe5510ad2038051",
+      "size": 6146,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/70a127319f1b1e12d7ba44e2afe5510ad2038051"
+    },
+    {
+      "path": "lib/widths.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f69a6f8585bf6c22add759d4e6e4f791329520b1",
+      "size": 6378,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/f69a6f8585bf6c22add759d4e6e4f791329520b1"
+    },
+    {
+      "path": "next.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c436580ddbbdd6341a8b6e4ab44f1f6f8e505c3",
+      "size": 360,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/5c436580ddbbdd6341a8b6e4ab44f1f6f8e505c3"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77269ade303b25faf2728524c1a1470542a7eed8",
+      "size": 98731,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/77269ade303b25faf2728524c1a1470542a7eed8"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c058ed5e82bc5fddba6f71fc6e675606f3f10a06",
+      "size": 1030,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/c058ed5e82bc5fddba6f71fc6e675606f3f10a06"
+    },
+    {
+      "path": "packages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "293c682c237b4b4b906738c5a172f9acc733296b",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/293c682c237b4b4b906738c5a172f9acc733296b"
+    },
+    {
+      "path": "packages/mcp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c0273e0d7e921203243a44f6edf6c25fdb6d376f",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/c0273e0d7e921203243a44f6edf6c25fdb6d376f"
+    },
+    {
+      "path": "packages/mcp/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e3a5f37e2b3dc5afe973089bc239a4eb8898b4a",
+      "size": 1063,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/9e3a5f37e2b3dc5afe973089bc239a4eb8898b4a"
+    },
+    {
+      "path": "packages/mcp/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46c43bb47310af584ad25c9d7bf1f303895e2a06",
+      "size": 4071,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/46c43bb47310af584ad25c9d7bf1f303895e2a06"
+    },
+    {
+      "path": "packages/mcp/build.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27c87cb09e0b47753e639bf6f02d263e4e0d9697",
+      "size": 1685,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/27c87cb09e0b47753e639bf6f02d263e4e0d9697"
+    },
+    {
+      "path": "packages/mcp/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bbbcbf077eb21e3dceedadbb93aa8823872d665",
+      "size": 934,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/3bbbcbf077eb21e3dceedadbb93aa8823872d665"
+    },
+    {
+      "path": "packages/mcp/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fd787554cfce11ed5dba9df99300ec530ec9fa66",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/fd787554cfce11ed5dba9df99300ec530ec9fa66"
+    },
+    {
+      "path": "packages/mcp/src/protocol.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea4c7540c6b3435122a794dc5ff8c0de3047913c",
+      "size": 5641,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ea4c7540c6b3435122a794dc5ff8c0de3047913c"
+    },
+    {
+      "path": "packages/mcp/src/server.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18f572433c45553e8c744b15588a4ed97aec8a77",
+      "size": 31175,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/18f572433c45553e8c744b15588a4ed97aec8a77"
+    },
+    {
+      "path": "packages/mcp/src/server.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2e087640bdbe8743dc746b495bbd553a698c83c",
+      "size": 4238,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/a2e087640bdbe8743dc746b495bbd553a698c83c"
+    },
+    {
+      "path": "packages/mcp/src/setup.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba02c10a5cd1bfe9df2d99fd784e908106e77114",
+      "size": 18023,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ba02c10a5cd1bfe9df2d99fd784e908106e77114"
+    },
+    {
+      "path": "packages/mcp/src/setup.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fe5ded13a536fbffe803a64faad57ab7fcedffe",
+      "size": 23818,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6fe5ded13a536fbffe803a64faad57ab7fcedffe"
+    },
+    {
+      "path": "packages/mcp/src/tools.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1918b804501824014f1149057cacdf0e20bcd26",
+      "size": 28073,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/b1918b804501824014f1149057cacdf0e20bcd26"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61e36849cf7cfa9f1f71b4a3964a4953e3e243d3",
+      "size": 94,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/61e36849cf7cfa9f1f71b4a3964a4953e3e243d3"
+    },
+    {
+      "path": "public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3351bf1fb3151fd1d6b72af8c6faac18bc00f336",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/3351bf1fb3151fd1d6b72af8c6faac18bc00f336"
+    },
+    {
+      "path": "public/.nojekyll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "public/agent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0fbcc3129b9315b98d4bb1dac9a14c596f10dd7",
+      "size": 14996,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/b0fbcc3129b9315b98d4bb1dac9a14c596f10dd7"
+    },
+    {
+      "path": "public/icons",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1fcf0f0fd5afef7dbd8fd34a90f55d47d96aebd1",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/1fcf0f0fd5afef7dbd8fd34a90f55d47d96aebd1"
+    },
+    {
+      "path": "public/icons/icon-192.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f4be6313ef653a7d41473bbbda3dbc85c069605",
+      "size": 3960,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/6f4be6313ef653a7d41473bbbda3dbc85c069605"
+    },
+    {
+      "path": "public/icons/icon-512.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c985ea1cdc4c3cca1323212cbd2f60ee0ec4b7e1",
+      "size": 13127,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/c985ea1cdc4c3cca1323212cbd2f60ee0ec4b7e1"
+    },
+    {
+      "path": "public/logos",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3e4cf5c9cb9b27addf95cadaa96d18914770c7b5",
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/trees/3e4cf5c9cb9b27addf95cadaa96d18914770c7b5"
+    },
+    {
+      "path": "public/logos/claude.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62dc0db12dafd49c6232d9275c671237dea6a10a",
+      "size": 1696,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/62dc0db12dafd49c6232d9275c671237dea6a10a"
+    },
+    {
+      "path": "public/logos/deepseek.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fc2302406e22f064f3efda71d8a7bcf0fc1dd41",
+      "size": 2164,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/3fc2302406e22f064f3efda71d8a7bcf0fc1dd41"
+    },
+    {
+      "path": "public/logos/gemini.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62681dfa7cf3db2940b527ed3cbcee7bacbb1b9b",
+      "size": 2836,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/62681dfa7cf3db2940b527ed3cbcee7bacbb1b9b"
+    },
+    {
+      "path": "public/logos/openai.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78caf4fa20ffb0ae8ebefd74408871c11c1c7fd2",
+      "size": 1687,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/78caf4fa20ffb0ae8ebefd74408871c11c1c7fd2"
+    },
+    {
+      "path": "public/material-symbols.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "355b5a5aea32694be784193e1d2091689231ee7b",
+      "size": 1285355,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/355b5a5aea32694be784193e1d2091689231ee7b"
+    },
+    {
+      "path": "public/og.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab65ad615e4e517ee12e89399660a338945773d8",
+      "size": 121304,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/ab65ad615e4e517ee12e89399660a338945773d8"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9259dba23ceedafdea307bb68e43d62e33d3c0e5",
+      "size": 675,
+      "url": "https://api.github.com/repos/lnkiai/m3e-canvas/git/blobs/9259dba23ceedafdea307bb68e43d62e33d3c0e5"
+    }
+  ],
+  "truncated": false
+}
